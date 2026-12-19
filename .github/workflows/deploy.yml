@@ -8,10 +8,13 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -20,37 +23,38 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
 
-      - name: Install dependencies
-        run: npm ci
+      # The app ships as plain files; no npm dependencies are installed on purpose,
+      # so a registry outage can never block a deployment.
+      - name: Assemble data (manifest, full index, image prompts)
+        run: node scripts/build-data.mjs
 
-      - name: Parse phase documents → events.json / data.json
-        run: |
-          npm run parse-phases
-          cp src/lib/data/events.json data.json
-
-      - name: Run property-based tests
-        run: npm run test:run
+      - name: Validate content and assets
+        run: node scripts/validate-data.mjs
 
       - name: Prepare static site
         run: |
           mkdir -p dist
           cp index.html dist/index.html
-          cp engine.js dist/engine.js
-          cp data.json dist/data.json
-          cp static/favicon.png dist/favicon.png
-          # Create 404.html that redirects to index
-          cp index.html dist/404.html
-          # Required for GitHub Pages to serve _app assets without Jekyll processing
+          cp engine.js  dist/engine.js
+          cp -r static dist/static
+          cp dist/index.html dist/404.html
           touch dist/.nojekyll
+          # keep the plan document and licence alongside the site for transparency
+          cp SOURCES.md dist/SOURCES.md
+          cp LICENSE   dist/LICENSE
 
       - name: Verify build output
         run: |
-          test -f dist/index.html && echo "✓ index.html exists"
-          test -f dist/engine.js  && echo "✓ engine.js exists"
-          test -f dist/data.json  && echo "✓ data.json exists"
-          python3 -c "import json; d=json.load(open('dist/data.json')); print(f'✓ {len(d)} events in data.json')"
+          set -e
+          test -f dist/index.html            && echo "ok index.html"
+          test -f dist/engine.js             && echo "ok engine.js"
+          test -f dist/static/data/manifest.json && echo "ok manifest"
+          test -f dist/static/data/index-full.json && echo "ok index"
+          test -d dist/static/data/curated   && echo "ok curated"
+          test -f dist/404.html              && echo "ok 404"
+          node -e "const m=require('./dist/static/data/manifest.json');console.log('curated files:',m.curated.length,'| journeys:',m.journeys.length,'| plates:',Object.keys(m.plates).length)"
+          du -sh dist
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4

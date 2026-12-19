@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "generated": "2026-12-19T17:38:23.946Z",
+  "curatedCount": 260,
+  "indexCount": 2226,
+  "curated": [
+    "static/data/curated/chrono-cosmic.json",
+    "static/data/curated/chrono-india-ancient.json",
+    "static/data/curated/chrono-modern-future.json",
+    "static/data/curated/chrono-world-ancient.json"
+  ],
+  "index": "static/data/index-full.json",
+  "journeys": [
+    "static/journeys/crossroads-500bce.json",
+    "static/journeys/deep-future.json",
+    "static/journeys/human-origins.json",
+    "static/journeys/monsoon-trade.json",
+    "static/journeys/oxygen.json"
+  ],
+  "plates": {}
+}
