@@ -6,7 +6,7 @@ while these are outstanding. To add one, generate the image, save it as
 `static/images/<id>.webp` at 600-800 px wide (25-45 KB target), then run
 `node scripts/build-data.mjs` so the manifest picks it up. No code change needed.
 
-Generated 2026-12-19 · 260 plates.
+Generated 2026-12-20 · 260 plates.
 
 ## Style prefixes
 

@@ -122,6 +122,29 @@ curated.forEach((e, i) => {
 });
 writeFileSync(join(root, 'IMAGE-PROMPTS.md'), md.join('\n') + '\n');
 
+/* ── 4. machine-readable prompt list, for an IDE agent ──────────── */
+const promptList = curated.map((e, i) => ({
+  n: i + 1,
+  id: e.id,
+  year: e.year,
+  region: e.region,
+  horizon: e.timeHorizon,
+  file: `static/images/${e.id}.webp`,
+  width: 800,
+  height: 600,
+  aspect: '4:3',
+  alt: e.alt || e.title,
+  prompt: `${e.timeHorizon === 'future_model' ? FUTURE : PAST} — ${e.plateSubject || e.title}`
+}));
+writeFileSync(join(root, 'image-prompts.json'), JSON.stringify({
+  style: { measured_history: PAST, projected_horizon: FUTURE },
+  count: promptList.length,
+  output: 'static/images/<id>.webp, 800x600, 4:3, 25-45 KB',
+  after_generating: 'node scripts/build-data.mjs && node scripts/validate-data.mjs',
+  prompts: promptList
+}, null, 1) + '\n');
+console.log(`prompts:  ${promptList.length} written to IMAGE-PROMPTS.md and image-prompts.json`);
+
 console.log(`index:    ${rows.length} legacy rows -> static/data/index-full.json`);
 console.log(`curated:  ${curated.length} entries from ${curatedFiles.length} files`);
 console.log(`plates:   ${Object.keys(plates).length} present, ${curated.length} prompts written`);
