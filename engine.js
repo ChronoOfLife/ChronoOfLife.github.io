@@ -93,12 +93,16 @@ const S = {
 
 /* ── 3. data ─────────────────────────────────────────────────────── */
 const DATA = 'static/data/';
+// Bump DATA_V when the data files change: GitHub Pages caches a URL, including a
+// stale 404, so a versioned manifest URL guarantees a fresh read on first boot.
+const DATA_V = '2';
 async function boot() {
   const bar = $('#boot-bar'), msg = $('#boot-msg');
   const step = p => { bar.style.width = p + '%'; };
   try {
     step(10);
-    const manifest = await fetch(DATA + 'manifest.json', { cache: 'no-cache' }).then(r => r.json());
+    const manifest = await fetch(`${DATA}manifest.json?v=${DATA_V}`, { cache: 'no-cache' })
+      .then(r => { if (!r.ok) throw new Error(`manifest ${r.status}`); return r.json(); });
     S.plates = manifest.plates || {};
     step(30);
     const curated = await Promise.all(
