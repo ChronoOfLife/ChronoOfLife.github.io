@@ -4,7 +4,7 @@ A calm, museum-grade river of time — from the Big Bang, upstream through deep 
 across the present waterline, and downstream into the deep future. Built for curious
 readers aged 12–15 and anyone older who still wonders.
 
-**Live:** <https://chronooflife.github.io/>
+**Live:** <https://chronooflife.github.io/> · **Release:** `v2.1.0`
 
 Static files only. No server, no database, no API keys, no build step, no runtime
 calls to Wikipedia.
@@ -22,6 +22,15 @@ calls to Wikipedia.
   your exact age, your share of the 500 BCE–today band, and your share of cosmic
   time in scientific notation. It is stored in `localStorage` on your device only,
   and a one-tap **Clear date** removes it for shared devices and classrooms.
+- **260 illustrated plates.** Every curated milestone card carries a matching
+  `4:3` editorial WebP plate (`600–800 px` wide, `25–47 KB` each, `~10.8 MB` total)
+  rendered in cohesive mineral gouache and sepia ink — shifting to muted slate-blue
+  for projected future horizons.
+- **First-visit guided tour.** Powered by vendored [Driver.js](https://driverjs.com/)
+  (`1.3.1`, stored locally in `static/vendor/` — zero CDN calls). Runs once on
+  first visit via `localStorage`, adapts smoothly between mobile and desktop,
+  includes an inline water soundscape toggle and Skip option, and can be replayed
+  anytime from **More → Take the tour**.
 - **Two kinds of card, deliberately distinguishable.** Cream cards are measured
   history. Dashed slate cards marked `model` are projections.
 - **Journeys, quiz, listen, passport, postcard.** Guided walks along the river; a
@@ -51,14 +60,16 @@ engine.js               the whole app: scale, layout, render, modes
 static/data/
   manifest.json         generated — lists curated files, index, journeys, plates
   index-full.json       generated — 2,226 milestones as [year, title, region]
-  curated/*.json        hand-written stories in the plan's schema
+  curated/*.json        hand-written stories in the plan's schema (260 entries)
 static/journeys/*.json  guided walks (id, title, blurb, stops[])
-static/images/          plates, when you add them
+static/images/          all 260 4:3 WebP editorial plates (~10.8 MB total)
+static/vendor/          vendored Driver.js (1.3.1, MIT) for the first-visit tour
 data/legacy-events.json source for the full index
 scripts/build-data.mjs  builds manifest + index + IMAGE-PROMPTS.md
 scripts/validate-data.mjs  fails on schema, id, length or asset mistakes
 SOURCES.md              gratitude and content tiers
-IMAGE-PROMPTS.md        generated prompt list for the illustration plates
+IMAGE-PROMPTS.md        generated prompt list for all 260 plates
+image-prompts.json      machine-readable version of the 260 plate prompts
 ```
 
 ## Publishing
@@ -89,16 +100,17 @@ field, a duplicate id, an out-of-range year, a URL or citation marker inside a
 story, a journey stop that does not exist, or a plate listed in the manifest that
 is not on disk.
 
-## Adding an illustration plate
+## Updating an illustration plate
 
-The app draws a deterministic mineral wash for any story without an image, so
-nothing looks broken while plates are outstanding.
+All **260 / 260** curated story cards currently ship with matching plates. If a
+plate is ever missing, the app falls back cleanly to a deterministic mineral wash.
 
-1. Take the prompt for that entry from `IMAGE-PROMPTS.md`.
+1. Take or edit the prompt for that entry in `IMAGE-PROMPTS.md` (and update
+   `plateSubject` in `static/data/curated/*.json` so rebuilds keep the change).
 2. Generate it, export at 600–800 px wide, 4:3, aiming for 25–45 KB.
 3. Save as `static/images/<event-id>.webp`.
 4. Run `node scripts/build-data.mjs` — the manifest picks it up, and the story
-   drawer uses it in place of the procedural plate. No code change.
+   drawer uses it automatically. No code change.
 
 ## Deployment
 
