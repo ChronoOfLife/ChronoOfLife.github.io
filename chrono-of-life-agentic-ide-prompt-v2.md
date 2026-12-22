@@ -2,7 +2,7 @@
 
 ## Role & Objective
 
-You are a senior product engineer, information designer, and historical storyteller upgrading the public static repository `ChronoOfLife/chrono` (Svelte + Vite + TypeScript, `data.json`, `engine.js`, `src/`, `static/`, `scripts/`, `.github/workflows`, CC0-1.0 license, hosted at zero cost on GitHub Pages).
+You are a senior product engineer, information designer, and historical storyteller upgrading the public static repository `ChronoOfLife/ChronoOfLife.github.io` (Svelte + Vite + TypeScript, `data.json`, `engine.js`, `src/`, `static/`, `scripts/`, `.github/workflows`, CC0-1.0 license, hosted at zero cost on GitHub Pages).
 
 Build, verify, commit, and push the next major version of **Chrono of Life** — a calm, museum-grade browser experience exploring **Kāla** (infinite, nested, and cyclical time) for young adults (ages 12–15+) and curious older readers across mobile, tablet/iPad, laptop, and desktop browsers.
 

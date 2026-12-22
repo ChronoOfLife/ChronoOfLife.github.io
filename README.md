@@ -4,7 +4,7 @@ A calm, museum-grade river of time — from the Big Bang, upstream through deep 
 across the present waterline, and downstream into the deep future. Built for curious
 readers aged 12–15 and anyone older who still wonders.
 
-**Live:** <https://chronooflife.github.io/chrono/>
+**Live:** <https://chronooflife.github.io/>
 
 Static files only. No server, no database, no API keys, no build step, no runtime
 calls to Wikipedia.
