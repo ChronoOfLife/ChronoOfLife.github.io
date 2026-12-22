@@ -859,7 +859,7 @@ function openPostcard() {
       }
       g.fillStyle = 'rgba(160,185,205,.55)';
       g.font = '400 18px system-ui, sans-serif';
-      g.fillText('chronooflife.github.io/chrono', 72, H - 56);
+      g.fillText(siteLine(), 72, H - 56);
       if (S.birth) {
         g.fillStyle = 'rgba(160,185,205,.55)';
         g.fillText('anchored to a birth year kept only on this device', 72, H - 30);
@@ -875,6 +875,12 @@ function openPostcard() {
     $('#pcswitch', body).addEventListener('click', () => { mode = mode === 'year' ? 'cosmic' : 'year'; draw(); });
     draw();
   });
+}
+
+function siteLine() {
+  const host = location.hostname.replace(/^www\./, '');
+  const path = location.pathname.replace(/index\.html$/, '');
+  return host + path;
 }
 
 function cosmicRatio() {

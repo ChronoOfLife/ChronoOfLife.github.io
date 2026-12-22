@@ -72,7 +72,6 @@ const journeyFiles = existsSync(journeysDir)
 
 const manifest = {
   version: 2,
-  generated: new Date().toISOString(),
   curatedCount: curated.length,
   indexCount: rows.length,
   curated: curatedFiles.map(f => `static/data/curated/${f}`),
