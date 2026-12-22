@@ -122,7 +122,7 @@ async function boot() {
     build();
     step(100);
     setTimeout(() => $('#boot').classList.add('gone'), 260);
-    setTimeout(() => { $('#boot').style.display = 'none'; }, 900);
+    setTimeout(() => { $('#boot').style.display = 'none'; maybeStartTour(); }, 900);
   } catch (err) {
     msg.textContent = 'The river could not be loaded.';
     const p = document.createElement('p');
@@ -925,6 +925,8 @@ function openMore() {
       <span>Export a clean PNG of where you are floating.</span></span></button>
     <button class="jitem" type="button" data-act="sources"><span><b>Sources &amp; gratitude</b>
       <span>Who made this possible, and how to read a projected card.</span></span></button>
+    <button class="jitem" type="button" data-act="tour"><span><b>Take the tour</b>
+      <span>Replay the quick guide to navigating the river of time.</span></span></button>
     <button class="jitem" type="button" data-act="clear"><span><b>Clear my birth date</b>
       <span>${S.birth ? 'Currently anchored to ' + S.birth.year + '.' : 'No birth date is stored.'}</span></span></button>`,
     body => {
@@ -933,6 +935,7 @@ function openMore() {
         if (a === 'passport') openPassport();
         if (a === 'postcard') openPostcard();
         if (a === 'sources') openSources();
+        if (a === 'tour') { closeSheet(); setTimeout(() => startTour(true), 120); }
         if (a === 'clear') { clearBirth(); closeSheet(); }
       }));
     });
@@ -974,7 +977,14 @@ function toggleSound() {
   S.sound = !S.sound;
   $('#b-sound').setAttribute('aria-pressed', String(S.sound));
   LS.set('sound', S.sound);
+  syncTourSoundButtons();
   if (S.sound) startNoise(); else stopNoise();
+}
+function syncTourSoundButtons() {
+  $$('[data-tour-sound]').forEach(btn => {
+    btn.setAttribute('aria-pressed', String(S.sound));
+    btn.textContent = S.sound ? '🔊 Water sound: On' : '🔇 Water sound: Off';
+  });
 }
 function startNoise() {
   try {
@@ -1186,6 +1196,7 @@ function trapFocus(container, e) {
 }
 function wireKeys() {
   document.addEventListener('keydown', e => {
+    if (document.body.classList.contains('driver-active')) return;
     const inField = /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName);
     const sheetOpen = $('#sheet').classList.contains('open');
     const drawerOpen = $('#drawer').classList.contains('open');
@@ -1281,6 +1292,198 @@ function jstep(d) {
 }
 function debounce(fn, ms) {
   let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); };
+}
+
+/* ── 17. first-visit coach marks (Driver.js) ─────────────────────── */
+let tourInstance = null;
+let tourShownSession = false;
+
+function isElVisible(sel) {
+  const el = $(sel);
+  if (!el) return false;
+  const st = getComputedStyle(el);
+  if (st.display === 'none' || st.visibility === 'hidden' || st.opacity === '0') return false;
+  const r = el.getBoundingClientRect();
+  return r.width > 0 && r.height > 0 && r.right > 0 && r.left < window.innerWidth;
+}
+
+function tourSoundMarkup() {
+  const label = S.sound ? '🔊 Water sound: On' : '🔇 Water sound: Off';
+  return `<button type="button" class="tour-sound" data-tour-sound aria-pressed="${S.sound}">${label}</button>`;
+}
+
+function buildTourSteps() {
+  const isMobile = window.innerWidth <= 640;
+  const regionSel = isElVisible('#laneB-wrap') ? '#laneB-wrap' : '#lanehead-b';
+  const steps = [
+    {
+      popover: {
+        title: 'Welcome to the river of time',
+        description:
+          'A calm journey through 13.8 billion years — celebrating the festival called life. ' +
+          'Take a quick 15-second look around, or skip anytime.' +
+          `<div>${tourSoundMarkup()}</div>`,
+        side: 'over',
+        align: 'center'
+      }
+    }
+  ];
+
+  if (isElVisible('#pills')) {
+    steps.push({
+      element: '#pills',
+      popover: {
+        title: 'Jump across deep time',
+        description: isMobile
+          ? 'Swipe and tap any era pill — 13.8B years ago, 500 BCE, Today, or Future — to leap across billions of years.'
+          : 'Click any era pill — from 13.8B years ago and 500 BCE to Today or Future — to leap instantly without long scrolling.',
+        side: 'bottom',
+        align: 'center'
+      }
+    });
+  }
+
+  if (isElVisible(regionSel)) {
+    steps.push({
+      element: regionSel,
+      popover: {
+        title: 'Two worlds, side by side',
+        description: isMobile
+          ? 'Tap this lane chip to switch the second region and compare India with Mediterranean, East Asia, West Asia, or the Americas.'
+          : 'Switch the second lane to compare India alongside Mediterranean, East Asia, West Asia, or the Americas at the same moment in history.',
+        side: 'bottom',
+        align: isMobile ? 'center' : 'end'
+      }
+    });
+  }
+
+  if (isElVisible('#dock')) {
+    steps.push({
+      element: '#dock',
+      popover: {
+        title: 'Swim upstream & downstream',
+        description: isMobile
+          ? 'Use ↑ Past and ↓ Future to step between stories, Jump to search all 2,226 events, or open Journey and Quiz.'
+          : 'Scroll or tap ↑ Past / ↓ Future to move through time. Press / to search all 2,226 events, J for Journeys, or Q for a quick Quiz.',
+        side: 'top',
+        align: 'center'
+      }
+    });
+  }
+
+  const soundEl = $('#b-sound');
+  const soundFullyVisible = soundEl && isElVisible('#b-sound') && (() => {
+    const r = soundEl.getBoundingClientRect();
+    return r.left >= 0 && r.right <= window.innerWidth;
+  })();
+  if (soundFullyVisible) {
+    steps.push({
+      element: '#b-sound',
+      popover: {
+        title: 'Background sound & narration',
+        description:
+          'Toggle the gentle water soundscape anytime from here, or tap Listen to have the current story read aloud.' +
+          `<div>${tourSoundMarkup()}</div>`,
+        side: 'top',
+        align: 'end'
+      }
+    });
+  } else {
+    steps.push({
+      element: '#dock',
+      popover: {
+        title: 'Background sound & narration',
+        description:
+          'Swipe the bottom dock for Listen (read aloud) and Sound (gentle water soundscape), or toggle it right here.' +
+          `<div>${tourSoundMarkup()}</div>`,
+        side: 'top',
+        align: 'center'
+      }
+    });
+  }
+
+  return steps;
+}
+
+function finishTour() {
+  LS.set('tourDone', true);
+  tourShownSession = true;
+  tourInstance = null;
+  announce('Tour dismissed. You can replay it anytime from More.');
+}
+
+function startTour(force = false) {
+  const driverFactory = window.driver && window.driver.js && window.driver.js.driver;
+  if (!driverFactory) return;
+  if (!force && (LS.get('tourDone', false) || tourShownSession)) return;
+  if ($('#drawer').classList.contains('open') || $('#sheet').classList.contains('open')) return;
+
+  if (tourInstance) {
+    try { tourInstance.destroy(); } catch {}
+    tourInstance = null;
+  }
+
+  const steps = buildTourSteps();
+  if (!steps.length) return;
+
+  tourShownSession = true;
+  tourInstance = driverFactory({
+    animate: !reduce(),
+    allowClose: true,
+    overlayColor: '#040a10',
+    overlayOpacity: 0.72,
+    stagePadding: 6,
+    stageRadius: 10,
+    popoverClass: 'chrono-tour',
+    popoverOffset: 12,
+    smoothScroll: false,
+    disableActiveInteraction: false,
+    showProgress: true,
+    progressText: '{{current}} of {{total}}',
+    nextBtnText: 'Next →',
+    prevBtnText: '← Back',
+    doneBtnText: 'Start exploring',
+    steps,
+    onPopoverRender(popover) {
+      // Wire any inline sound toggle button inside this step
+      $$('[data-tour-sound]', popover.description).forEach(btn => {
+        btn.addEventListener('click', e => {
+          e.stopPropagation();
+          toggleSound();
+        });
+      });
+      syncTourSoundButtons();
+
+      // Add explicit "Skip" button in the footer (not on the final step)
+      const isLast = tourInstance && tourInstance.isLastStep();
+      if (!isLast && popover.footerButtons && !$('.tour-skip', popover.footerButtons)) {
+        const skipBtn = document.createElement('button');
+        skipBtn.type = 'button';
+        skipBtn.className = 'tour-skip';
+        skipBtn.textContent = 'Skip';
+        skipBtn.setAttribute('aria-label', 'Skip the welcome tour');
+        skipBtn.addEventListener('click', () => {
+          if (tourInstance) tourInstance.destroy();
+        });
+        popover.footerButtons.insertBefore(skipBtn, popover.footerButtons.firstChild);
+      }
+    },
+    onDestroyed() {
+      finishTour();
+    }
+  });
+
+  tourInstance.drive();
+}
+
+function maybeStartTour() {
+  if (LS.get('tourDone', false) || tourShownSession) return;
+  if (window.driver && window.driver.js && window.driver.js.driver) {
+    startTour(false);
+  } else {
+    // Wait briefly in case deferred script finishes a tick after boot fade
+    setTimeout(() => startTour(false), 300);
+  }
 }
 
 boot();
