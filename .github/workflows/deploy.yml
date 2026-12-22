@@ -29,6 +29,18 @@ jobs:
       - name: Assemble data (manifest, full index, image prompts)
         run: node scripts/build-data.mjs
 
+      # Pages serves the main branch root, so the committed static/data must
+      # already match what build-data produces. Adding images without rerunning
+      # it would silently leave them out of the live site; this fails loudly.
+      - name: Check committed data is current
+        run: |
+          if ! git diff --quiet -- static/data/manifest.json static/data/index-full.json; then
+            echo "::error::static/data is out of date. Run 'node scripts/build-data.mjs' and commit the result."
+            git --no-pager diff --stat -- static/data
+            exit 1
+          fi
+          echo "ok committed data is current"
+
       - name: Validate content and assets
         run: node scripts/validate-data.mjs
 

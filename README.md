@@ -61,6 +61,22 @@ SOURCES.md              gratitude and content tiers
 IMAGE-PROMPTS.md        generated prompt list for the illustration plates
 ```
 
+## Publishing
+
+GitHub Pages serves this repository's **main branch root**, not the `gh-pages`
+branch, so whatever is committed is what visitors get. That means the generated
+data must be committed too:
+
+```bash
+npm run data      # regenerate manifest, index, prompt lists
+npm run validate  # schema and asset checks
+git add -A && git commit -m "..." && git push
+```
+
+The workflow runs both and then fails if the committed `static/data` differs from
+what `build-data` produces — so a new plate added without regenerating the
+manifest shows up as a red build, not as a silently missing image.
+
 ## Content pipeline
 
 ```bash
