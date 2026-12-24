@@ -1,0 +1,1877 @@
+[
+  {
+    "id": "mod-hagia-sophia",
+    "year": 537,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Hagia Sophia Rises",
+    "hook": "Justinian's dome floats over Constantinople, the widest covered space on Earth for centuries.",
+    "story": "Under Emperor Justinian, builders finished a cathedral whose central dome seemed to hover without support. It gathered the light of the eastern Mediterranean into one room and declared that the empire still mattered. For nearly a thousand years it was the widest covered space in the Christian world, and architects still study how it holds itself up.",
+    "sensoryNote": "Sunlight through forty windows rings the dome's base; the air smells of beeswax candles and wet stone.",
+    "evidence": "The building still stands in Istanbul; its first dome collapsed in 558 and was rebuilt within a few years.",
+    "comparePrompt": "While Constantinople raised its dome, Buddhist monks in western India were carving rock-cut halls at Ajanta.",
+    "narration": "In five hundred and thirty-seven, a dome wider than any built before was finished in Constantinople.",
+    "plateSubject": "A vast brick dome ringed with small windows, seen from inside the nave",
+    "alt": "Interior of a huge brick dome ringed by windows, light falling onto a marble floor",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Hagia Sophia",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Hagia Sophia",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-first-revelation",
+    "year": 610,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "A Message in a Cave",
+    "hook": "A merchant's retreat near Mecca began a movement that would reach three continents.",
+    "story": "Around 610, a Meccan merchant named Muhammad began reporting revelations during retreats in a cave outside the city. His preaching of one God and of judgement unsettled Mecca's powerful families, and his early followers were persecuted. Within a century the community he founded had spread from Arabia across North Africa and into Spain.",
+    "sensoryNote": "Cold rock and coarse wool at a cave mouth, wind over gravel, one small lamp.",
+    "evidence": "The cave at Hira can still be visited, and early Qur'anic manuscripts on parchment are held in libraries worldwide.",
+    "comparePrompt": "While Mecca heard a new message, the Sui dynasty was reunifying China after centuries of division.",
+    "narration": "Around six hundred and ten, a merchant near Mecca began teaching a faith that would spread across three continents.",
+    "plateSubject": "A rocky cave opening on a bare hillside at dusk",
+    "alt": "A dark cave mouth in a stony hillside under a fading sky",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Muhammad",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Islam",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-tang-dynasty",
+    "year": 618,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "The Tang Dynasty Begins",
+    "hook": "A new Chinese dynasty opened a century in which Chang'an was the busiest city on Earth.",
+    "story": "The Tang took power in 618 and built an administration that ran on examinations and standardised law. Chang'an grew into a walled grid of markets and temples where Sogdian traders, Korean students and Christian priests all lived. Poetry, ceramics and printing flourished, and Chinese goods moved along the Silk Roads.",
+    "sensoryNote": "Market bells at dusk, cumin and silk in the air, hoofbeats on packed earth streets.",
+    "evidence": "Tang ceramics, tomb figurines and documents survive in great numbers, including the Dunhuang manuscript cache.",
+    "comparePrompt": "While the Tang consolidated China, Byzantium and Persia were fighting for control of the eastern Mediterranean.",
+    "narration": "In six hundred and eighteen, the Tang dynasty took power and China entered a cosmopolitan era.",
+    "plateSubject": "A walled city grid at dusk with a camel caravan entering a gate",
+    "alt": "A camel caravan passing through the gate of a walled city at dusk",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Tang dynasty",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Chang'an",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-house-of-wisdom",
+    "year": 830,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Baghdad's House of Wisdom",
+    "hook": "Caliphs paid translators to turn Greek, Persian and Indian science into Arabic.",
+    "story": "Around 830 the Abbasid caliph al-Ma'mun expanded a library and translation effort in Baghdad known as the House of Wisdom. Scholars rendered Greek mathematics and medicine, Persian astronomy and Indian numerals into Arabic, then pushed them further. The algebra of al-Khwarizmi came from this world, and his books travelled onward to Europe.",
+    "sensoryNote": "Paper rustling, reed pens scratching, the smell of ink and leather bindings in a cool courtyard.",
+    "evidence": "Copies of al-Khwarizmi's algebra and later Arabic translations survive in libraries from Istanbul to Oxford.",
+    "comparePrompt": "While Baghdad translated, the Tang capital Chang'an was the largest city on Earth, crowded with foreign traders.",
+    "narration": "Around eight thirty, Baghdad's scholars translated Greek, Persian and Indian learning into Arabic.",
+    "plateSubject": "A scholar copying a manuscript by lamplight among stacked books",
+    "alt": "A robed scholar writing at a low desk by lamplight, surrounded by piles of books",
+    "references": [
+      {
+        "label": "Wikipedia contributors — House of Wisdom",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Abbasid caliphate",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-diamond-sutra",
+    "year": 868,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "The Oldest Printed Book",
+    "hook": "A scroll printed in 868 is the earliest dated printed book known to survive.",
+    "story": "A Chinese woodblock printer produced a copy of the Diamond Sutra in 868, adding a printed note that gave the date and the donor's purpose. Each page was carved in reverse on a wooden block, inked and pressed onto paper. Printing made Buddhist texts cheap to copy, and the technique later reached Korea, Japan and eventually Europe.",
+    "sensoryNote": "The smell of pine ink and damp paper, the tap of a rubbing pad against carved wood.",
+    "evidence": "The scroll was found at Dunhuang and is held in the British Library, complete with its printed date.",
+    "comparePrompt": "In the same century, monks in Ireland were copying illuminated gospels by hand in monasteries far to the west.",
+    "narration": "In eight hundred and sixty-eight, a Chinese printer dated a scroll of Buddhist scripture, the oldest printed book we have.",
+    "plateSubject": "A long printed scroll partially unrolled showing columns of characters",
+    "alt": "A long paper scroll unrolled to show neat columns of printed Chinese characters",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Diamond Sutra",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — printing",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-norse-vinland",
+    "year": 1000,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "Norse Reach the Americas",
+    "hook": "Viking crews built turf houses in Newfoundland roughly five centuries before Columbus sailed.",
+    "story": "Around the year 1000 Norse voyagers from Greenland established a small camp at L'Anse aux Meadows in Newfoundland. They worked iron, repaired boats and stayed briefly. The settlement was abandoned, and knowledge of it survived mainly in Icelandic sagas until archaeologists excavated the site in the twentieth century.",
+    "sensoryNote": "Peat smoke, cold wind off the strait, the creak of a wooden hull drawn up on grass.",
+    "evidence": "The turf-walled ruins at L'Anse aux Meadows are a UNESCO World Heritage Site, with iron-working debris found there.",
+    "comparePrompt": "At the same time, the Chola empire was at its height and Baghdad's libraries were still growing.",
+    "narration": "Around the year one thousand, Norse sailors reached North America and built a small camp there.",
+    "plateSubject": "Low turf-walled houses on a grassy shore beside a cold grey strait",
+    "alt": "Low houses built of turf and earth on a grassy shore beside grey water",
+    "references": [
+      {
+        "label": "UNESCO World Heritage Centre — L'Anse aux Meadows",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Norse colonization of North America",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-brihadeeswarar",
+    "year": 1010,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "A Temple of Solid Granite",
+    "hook": "Rajaraja Chola raised a tower of granite in a delta with no granite for hundreds of miles.",
+    "story": "Around 1010 the Chola king Rajaraja I completed a temple to Shiva at Thanjavur, its tower rising some sixty metres. The stone was hauled across flat river country from quarries far away, and the walls carry inscriptions recording grants, dancers and administrators. It stands as a statement of what a South Indian state could organise.",
+    "sensoryNote": "Cool dark corridors, oil lamps, bare feet on warm stone, the smell of jasmine and camphor.",
+    "evidence": "The temple still stands as a UNESCO World Heritage Site, with its inscriptions and a large carved bull.",
+    "comparePrompt": "While Thanjavur's tower rose, cathedral builders in Normandy were beginning their own stone towers.",
+    "narration": "Around ten ten, the Chola king Rajaraja finished a granite temple at Thanjavur in southern India.",
+    "plateSubject": "A tall stepped stone temple tower above a walled courtyard in flat green country",
+    "alt": "A tall tiered granite temple tower rising above a walled courtyard in flat green fields",
+    "references": [
+      {
+        "label": "UNESCO World Heritage Centre — Great Living Chola Temples",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Brihadeeswarar Temple",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-chola-naval-raid",
+    "year": 1025,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Chola Ships Cross the Sea",
+    "hook": "A South Indian fleet sailed east and struck ports in Sumatra and the Malay peninsula.",
+    "story": "Around 1025 Rajendra Chola I sent a naval expedition across the Bay of Bengal against the Srivijaya empire, attacking ports including Kadaram. His inscriptions list the places taken. It is one of the few well-recorded long-range naval campaigns of the medieval Indian Ocean, and it shows how far South Indian shipping reached.",
+    "sensoryNote": "Oars biting water, salt spray on wood, ropes creaking as a fleet pulls out of an estuary.",
+    "evidence": "The campaign is recorded in Chola inscriptions; the ships themselves have not survived.",
+    "comparePrompt": "While Chola ships sailed east, the Fatimid caliphate was ruling Cairo and trading across the same ocean.",
+    "narration": "Around ten twenty-five, a Chola fleet crossed the Bay of Bengal and raided ports in Southeast Asia.",
+    "plateSubject": "A line of wooden ships with oars leaving an estuary at dawn",
+    "alt": "Long wooden ships with rows of oars pulling out of a river mouth at sunrise",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Rajendra I",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Chola dynasty",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-gunpowder-formula",
+    "year": 1044,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Gunpowder Written Down",
+    "hook": "A Song military manual recorded the recipe for a mixture that would change warfare.",
+    "story": "The Wujing Zongyao, compiled in 1044, lists formulas for incendiary mixtures containing saltpetre, sulphur and charcoal. Chinese armies used them in bombs, fire-lances and rockets. The knowledge drifted west along trade routes, and by the fourteenth century cannon were knocking down European walls.",
+    "sensoryNote": "Sulphur and burnt charcoal, the hiss of a fuse, acrid smoke drifting over a rampart.",
+    "evidence": "The Wujing Zongyao survives in later editions, and Song-era bombs and fire-lances have been excavated.",
+    "comparePrompt": "While Song engineers mixed explosives, the Chola empire was expanding its trade across the Bay of Bengal.",
+    "narration": "In ten forty-four, a Chinese military manual recorded the first known formulas for gunpowder.",
+    "plateSubject": "A bamboo fire-lance discharging flame and smoke over a rampart",
+    "alt": "A soldier holding a bamboo tube spouting flame and thick smoke above a city wall",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Gunpowder",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — gunpowder",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-crab-supernova",
+    "year": 1054,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "A Star Bright Enough for Daylight",
+    "hook": "Song astronomers logged a star so bright it was visible by day for weeks.",
+    "story": "In 1054 Chinese and Japanese observers recorded a new star in the constellation Taurus, bright enough to be seen in daylight. It faded after about two years. Nearly a thousand years later, telescopes show the Crab Nebula still expanding from that explosion, a supernova remnant that became one of the most studied objects in the sky.",
+    "sensoryNote": "A clear predawn sky, breath fogging, a point of light where no star should be.",
+    "evidence": "The Crab Nebula's expansion and its central pulsar confirm the 1054 event, which Chinese records describe.",
+    "comparePrompt": "In the same decade, the Norman conquest was about to redraw a kingdom on the far side of Eurasia.",
+    "narration": "In ten fifty-four, Chinese astronomers recorded a star bright enough to be seen in daylight.",
+    "plateSubject": "A brilliant star low over a dark horizon above a walled observatory",
+    "alt": "A very bright star above a dark horizon, with a low stone observatory in silhouette",
+    "references": [
+      {
+        "label": "NASA — Crab Nebula",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — SN 1054",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-angkor-wat",
+    "year": 1150,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Angkor Wat Is Raised",
+    "hook": "A Khmer king built the largest religious monument on Earth, and its moat still holds water.",
+    "story": "Around the middle of the twelfth century, Suryavarman II began a temple complex at Angkor dedicated to the god Vishnu. Its galleries, towers and bas-reliefs were built from millions of sandstone blocks floated down rivers. The city around it grew enormous, fed by reservoirs and canals that later silted up and failed.",
+    "sensoryNote": "Warm stone underfoot, insects loud at dusk, lilies and silt in the wide moat.",
+    "evidence": "Angkor Wat still stands as a UNESCO World Heritage Site; airborne laser surveys have mapped the wider city.",
+    "comparePrompt": "While Angkor's towers rose, the Cholas were building temples of comparable ambition in southern India.",
+    "narration": "Around eleven fifty, Khmer builders raised the largest religious monument in the world at Angkor.",
+    "plateSubject": "Five stone lotus towers rising above a wide rectangular moat",
+    "alt": "Five stone towers shaped like lotus buds above a broad moat reflecting the sky",
+    "references": [
+      {
+        "label": "UNESCO World Heritage Centre — Angkor",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Angkor Wat",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-delhi-sultanate",
+    "year": 1206,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "A Sultanate at Delhi",
+    "hook": "A former slave commander founded a dynasty that would rule northern India for three centuries.",
+    "story": "In 1206 Qutb-ud-din Aibak took power in the lands won by Muhammad of Ghor and made Delhi his capital. The Delhi Sultanate that followed brought Persian administration, new building styles and a standing army to the Gangetic plain. Five dynasties ruled from the city in succession, and the last fell to Babur in 1526.",
+    "sensoryNote": "Dust and horse sweat in a courtyard, the call to prayer, masons cutting stone for a new tower.",
+    "evidence": "The Qutb Minar and the Quwwat-ul-Islam mosque survive at Delhi, with their inscriptions intact.",
+    "comparePrompt": "While Delhi's first sultan took power, Genghis Khan was consolidating power on the Mongolian steppe.",
+    "narration": "In twelve oh six, a new sultanate was founded at Delhi and would rule northern India for three centuries.",
+    "plateSubject": "A tall fluted stone tower rising above a courtyard of carved pillars",
+    "alt": "A tall fluted sandstone tower standing over a courtyard of carved stone pillars",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Delhi Sultanate",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Delhi sultanate",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-baghdad-sacked",
+    "year": 1258,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Baghdad Falls to the Mongols",
+    "hook": "A city of libraries and canals was wrecked in days, and the river ran dark with ink.",
+    "story": "In 1258 Hulagu's Mongol army took Baghdad after a short siege and killed the last Abbasid caliph. Libraries, hospitals and irrigation works were destroyed, and chroniclers describe the Tigris running black with ink from thrown books. The city recovered, but the Abbasid centre of learning never regained its former reach.",
+    "sensoryNote": "Smoke over flat roofs, ash settling on water, the silence of a street after looting.",
+    "evidence": "Contemporary chronicles describe the sack; Baghdad's later rebuilding is traced through surviving architecture.",
+    "comparePrompt": "That same year, the Delhi Sultanate was fighting off Mongol raids on its north-western frontier.",
+    "narration": "In twelve fifty-eight, Mongol forces destroyed Baghdad and ended the Abbasid caliphate.",
+    "plateSubject": "Books floating in a dark river below a burning city wall",
+    "alt": "Scattered books drifting on a dark river beneath smoking walls",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Siege of Baghdad (1258)",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Mongol empire",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-yuan-conquest",
+    "year": 1279,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "The Mongols Take Song China",
+    "hook": "The last Song emperor drowned as Mongol fleets completed the conquest of China.",
+    "story": "In 1279 Mongol forces defeated the Song at sea near Guangdong, and the child emperor died in the water. Kublai Khan's Yuan dynasty then ruled all of China from a capital at Dadu, the site of modern Beijing. The unification reopened trade across Eurasia, and travellers such as Marco Polo later described the wealth they saw.",
+    "sensoryNote": "Salt wind over a crowded estuary, the creak of war junks, smoke rising from burning sails.",
+    "evidence": "Yuan-era documents, coins and buildings survive, and the battle site has been examined by marine archaeologists.",
+    "comparePrompt": "That same year, the Delhi Sultanate was holding off Mongol armies on the other edge of the steppe.",
+    "narration": "In twelve seventy-nine, Mongol forces completed the conquest of Song China and founded the Yuan dynasty.",
+    "plateSubject": "War junks crowded on an estuary with burning sails in the distance",
+    "alt": "Many wooden war ships packed on a wide estuary, one with burning sails and smoke",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Yuan dynasty",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Kublai Khan",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-mansa-musa-hajj",
+    "year": 1324,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Mansa Musa's Golden Pilgrimage",
+    "hook": "A West African king crossed the Sahara with so much gold that Cairo's prices sagged for years.",
+    "story": "Mansa Musa of Mali travelled toward Mecca around 1324 with a caravan of thousands and gave away gold along the way. Cairo's markets absorbed so much metal that its value fell, according to Arab writers who saw the procession. The journey put Mali on maps drawn as far away as Europe.",
+    "sensoryNote": "Camels and dust, a low chant carrying over the dunes; in Cairo, coins changing hands too fast to count.",
+    "evidence": "Arab chronicles describe the visit; Mali's gold trade is traced through coin hoards and trans-Saharan caravan routes.",
+    "comparePrompt": "As Musa crossed the Sahara, builders on a lake in Mexico were raising the island city of Tenochtitlan.",
+    "narration": "Around thirteen twenty-four, a king of Mali carried so much gold to Cairo that prices fell.",
+    "plateSubject": "A camel caravan loaded with sacks crossing dunes, a crowned figure at its head",
+    "alt": "A long camel caravan carrying sacks across orange dunes, led by a robed king",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Mansa Musa",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Mali empire",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-black-death",
+    "year": 1347,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Plague Reaches the Mediterranean",
+    "hook": "Ships docking at Messina carried a sickness that would kill perhaps a third of Europe.",
+    "story": "In 1347 Genoese galleys put in at Sicilian ports with crews already dying. The disease moved along trade roads faster than news of it, and within a few years it had emptied villages from Italy to England. Wages rose for survivors, old certainties about labour and faith cracked, and Europe's economy took a different shape.",
+    "sensoryNote": "Tar, vinegar and smoke in the harbour; bells ringing for the dead at hours nobody expects.",
+    "evidence": "Mass graves across Europe hold DNA of the bacterium Yersinia pestis, confirming the cause six centuries later.",
+    "comparePrompt": "While plague emptied European towns, the Delhi Sultanate was moving its capital south to Daulatabad.",
+    "narration": "In thirteen forty-seven, ships brought plague into Mediterranean ports, and perhaps a third of Europe died.",
+    "plateSubject": "A medieval galley tied at a stone quay, crew slumped on the deck",
+    "alt": "A medieval galley moored at a stone harbour, exhausted crew members lying on its deck",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Black Death",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Black Death",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-brunelleschi-dome",
+    "year": 1436,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Florence Closes Its Dome",
+    "hook": "A goldsmith solved a roof problem that had stood open over Florence for more than a century.",
+    "story": "Filippo Brunelleschi finished the dome of Florence's cathedral in 1436 without the wooden centring that builders thought essential. He used a double shell, herringbone brickwork and hidden stone chains to hold it together. The result proved a medieval city could out-build antiquity, and it set the tone for Renaissance engineering.",
+    "sensoryNote": "Wind at the top of the cupola, mortar dust in the nose, the city small and red-roofed below.",
+    "evidence": "The dome still spans the crossing in Florence; engineers continue to study its brick courses and iron chains.",
+    "comparePrompt": "While Florence roofed its cathedral, the treasure fleets of Ming China were returning from the Indian Ocean.",
+    "narration": "By fourteen thirty-six, Florence had raised a dome without wooden supports, and the Renaissance had a landmark.",
+    "plateSubject": "A terracotta-tiled cathedral dome with visible brick ribs above red rooftops",
+    "alt": "A huge ribbed terracotta dome rising over a city of red roofs",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Florence Cathedral",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Filippo Brunelleschi",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-gutenberg-press",
+    "year": 1450,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Gutenberg Sets Movable Type",
+    "hook": "A German workshop turned book-making from months of copying into days of printing.",
+    "story": "Around 1450 Johannes Gutenberg combined metal type, oil-based ink and a screw press at Mainz. The technique spread quickly through European cities, and by 1500 presses had printed millions of volumes. Cheap text unsettled authorities, fuelled argument, and let a single idea reach thousands of readers at once.",
+    "sensoryNote": "The smell of lampblack ink and hot metal, the thump of the press bar, inked sheets drying on a line.",
+    "evidence": "Roughly four dozen copies of the Gutenberg Bible survive, along with early presses and type in museum collections.",
+    "comparePrompt": "Half a century earlier, Korean and Chinese printers had already set metal and clay type for their own books.",
+    "narration": "Around fourteen fifty, a workshop in Mainz began printing books with movable metal type, and reading changed.",
+    "plateSubject": "A wooden printing press with a forme of metal type and inked pages",
+    "alt": "A wooden screw press with a tray of metal letters and printed sheets hanging to dry",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Printing press",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Johannes Gutenberg",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-columbus-atlantic",
+    "year": 1492,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "Columbus Crosses the Atlantic",
+    "hook": "A voyage looking for Asia made contact between two halves of the world that had been apart for millennia.",
+    "story": "In 1492 Christopher Columbus sailed west under the Spanish crown and reached islands in the Caribbean, believing he had found a route to Asia. What followed was an exchange of crops, animals and diseases that transformed both hemispheres. Smallpox and other infections killed a large share of the American population within decades.",
+    "sensoryNote": "Rope and tar, a following wind, the sudden smell of land after weeks of open water.",
+    "evidence": "Ship logs, letters and early charts survive, along with archaeological evidence of first contact sites.",
+    "comparePrompt": "While Columbus sailed, the Songhai and Mali empires were trading gold and salt across West Africa.",
+    "narration": "In fourteen ninety-two, Christopher Columbus crossed the Atlantic and reached the Caribbean islands.",
+    "plateSubject": "A small wooden ship with billowing sails approaching a green island shore",
+    "alt": "A wooden sailing ship with full sails nearing a low green island on the horizon",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Christopher Columbus",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Columbian Exchange",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-reformation",
+    "year": 1517,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Luther's Challenge Circulates",
+    "hook": "Arguments about church payments split western Christianity within a single generation.",
+    "story": "In 1517 Martin Luther circulated objections to the sale of indulgences, and cheap printed copies carried them far beyond Wittenberg. What began as a dispute about penance became new churches, new wars and wider literacy. Europe's religious map redrew itself, and the printing press showed how fast an argument could travel.",
+    "sensoryNote": "Ink and damp paper, a nailed sheet fluttering on a church door, argument in the square outside.",
+    "evidence": "Thousands of surviving pamphlets from the 1520s show how quickly the dispute spread in print.",
+    "comparePrompt": "While Europe argued over indulgences, Guru Nanak was walking across India teaching a new devotional path.",
+    "narration": "In fifteen seventeen, a monk's objections to church payments were printed and carried across Europe.",
+    "plateSubject": "A single printed sheet fixed to a heavy wooden church door",
+    "alt": "A printed page nailed to a studded wooden door of a stone church",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Reformation",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Martin Luther",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-tenochtitlan-falls",
+    "year": 1521,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "Tenochtitlan Falls",
+    "hook": "A lake city of canals and causeways was taken after a long siege and then pulled down.",
+    "story": "In August 1521 Spanish forces and their Tlaxcalan allies captured Tenochtitlan after months of siege, disease and fighting on the causeways. The Aztec capital had been one of the largest cities in the world, built on islands in a shallow lake. The Spanish built their own city on its ruins.",
+    "sensoryNote": "Canoes and broken causeways, smoke over flat rooftops, water thick with rubble.",
+    "evidence": "Excavations beneath Mexico City keep uncovering the Aztec city, including the main temple precinct.",
+    "comparePrompt": "In the same years, the Mughal empire was taking shape in northern India under Babur.",
+    "narration": "In fifteen twenty-one, Spanish and Tlaxcalan forces captured Tenochtitlan after a long siege.",
+    "plateSubject": "A lake city of causeways and flat-roofed buildings with smoke rising",
+    "alt": "A city of low buildings and straight causeways standing in a wide shallow lake",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Fall of Tenochtitlan",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Tenochtitlan",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-babur-founds-mughal",
+    "year": 1526,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Babur Wins at Panipat",
+    "hook": "A Central Asian prince with cannon and field guns ended the Delhi Sultanate in one morning.",
+    "story": "In 1526 Babur, a descendant of Timur, met the far larger army of Ibrahim Lodi at Panipat and won using field artillery and a fortified wagon line. The victory founded the Mughal empire. His grandson Akbar would later build that empire into one of the richest states on Earth.",
+    "sensoryNote": "Cannon smoke drifting low, horses nervous at the noise, dust kicked up on flat fields.",
+    "evidence": "Babur's own memoir describes the battle; Panipat remains a well-studied battlefield site.",
+    "comparePrompt": "While Panipat was fought, the Portuguese were establishing fortified trading posts along the Indian coast.",
+    "narration": "In fifteen twenty-six, Babur defeated the Delhi Sultan at Panipat and founded the Mughal empire.",
+    "plateSubject": "A line of carts chained together with cannon behind them on a dusty plain",
+    "alt": "Wooden carts roped together in a line with small cannon positioned between them",
+    "references": [
+      {
+        "label": "Wikipedia contributors — First Battle of Panipat",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Babur",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-copernicus-orbits",
+    "year": 1543,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "The Earth Starts Moving",
+    "hook": "A canon published a book placing the Sun at the centre, and astronomy was never the same.",
+    "story": "In 1543 Nicolaus Copernicus published a book arguing that the Earth turns daily and circles the Sun, rather than sitting still at the centre. It appeared as he was dying, and it was cautious in tone. Astronomers kept using older methods for decades, but the idea slowly displaced the Earth from the middle of things.",
+    "sensoryNote": "Quiet rooms, a candle, pages of geometry and the scratch of a quill at a desk.",
+    "evidence": "Copies of the first edition survive in research libraries, along with Copernicus's surviving manuscript notes.",
+    "comparePrompt": "While Copernicus wrote, the Mughal emperor Humayun was struggling to hold northern India.",
+    "narration": "In fifteen forty-three, Nicolaus Copernicus published a book placing the Sun at the centre of the planets.",
+    "plateSubject": "An open book of circular diagrams on a desk beside a burning candle",
+    "alt": "An old book open to a page of concentric circles beside a lit candle",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Nicolaus Copernicus",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "NASA — Copernican model",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-akbar-throne",
+    "year": 1556,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Akbar Takes the Throne",
+    "hook": "A thirteen-year-old inherited a fragile kingdom and built an empire of religious argument.",
+    "story": "Akbar became emperor in 1556 after his father's death and, within months, won the second battle of Panipat. He went on to build an administration that drew Hindus, Persians and Rajputs into service, and he sponsored debates between religions at his court. His policies held a vast, mixed empire together for decades.",
+    "sensoryNote": "Court debates in several languages, incense and lamp oil, the murmur of a crowded hall.",
+    "evidence": "Fatehpur Sikri and the Agra fort survive, along with court chronicles and imperial documents.",
+    "comparePrompt": "While Akbar ruled, Elizabeth the First was consolidating a Protestant England across the world.",
+    "narration": "In fifteen fifty-six, the young emperor Akbar took the Mughal throne and later built a vast mixed empire.",
+    "plateSubject": "A young emperor seated on a low throne in a hall of carved sandstone",
+    "alt": "A young ruler seated on a low platform in a hall of red carved sandstone",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Akbar",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Mughal dynasty",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-vijayanagara-falls",
+    "year": 1565,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Vijayanagara Is Sacked",
+    "hook": "A city of perhaps half a million people was looted for months and never rebuilt.",
+    "story": "In 1565 the armies of several Deccan sultanates defeated Vijayanagara at Talikota, and the capital was plundered over the following months. Travellers had described a city of wide avenues and busy markets beside the Tungabhadra river. Its ruins at Hampi remain among the largest archaeological landscapes in India.",
+    "sensoryNote": "Broken stone columns in dry grass, wind through empty bazaars, a river running shallow.",
+    "evidence": "Hampi's ruins are a UNESCO World Heritage Site, with temples, tanks and market streets still legible.",
+    "comparePrompt": "In the same decade, Spanish galleons were establishing a regular trade route across the Pacific.",
+    "narration": "In fifteen sixty-five, an alliance of Deccan sultanates defeated Vijayanagara and sacked its capital.",
+    "plateSubject": "Broken stone pillars and a long empty market street in dry rocky country",
+    "alt": "Toppled stone columns and an empty colonnaded street among dry boulders",
+    "references": [
+      {
+        "label": "UNESCO World Heritage Centre — Hampi",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Vijayanagara Empire",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-galileo-telescope",
+    "year": 1609,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "Galileo Points a Telescope Up",
+    "hook": "Mountains on the Moon and moons around Jupiter broke the idea of a perfect heaven.",
+    "story": "In 1609 Galileo Galilei turned a small telescope on the night sky and saw craters on the Moon, spots on the Sun and four moons circling Jupiter. He published his observations in 1610. The findings supported a moving Earth, drew him into conflict with church authorities, and made the instrument a tool of science rather than curiosity.",
+    "sensoryNote": "Cold night air, a brass tube on a wooden stand, the scrape of a lens being adjusted.",
+    "evidence": "Galileo's surviving instruments and his annotated observation records are held in museum collections in Florence.",
+    "comparePrompt": "In the same years, Jesuit astronomers in China were reforming the imperial calendar with new calculations.",
+    "narration": "In sixteen oh nine, Galileo used a telescope to observe the Moon and the moons of Jupiter.",
+    "plateSubject": "A long brass telescope on a wooden tripod pointing at a night sky",
+    "alt": "A brass tube mounted on a wooden tripod aimed upward at stars",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Galileo Galilei",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "NASA — Galileo and the telescope",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-qing-conquest",
+    "year": 1644,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "The Qing Enter Beijing",
+    "hook": "A Ming general opened a gate, and a Manchu dynasty ruled China for nearly three centuries.",
+    "story": "In 1644 rebel forces took Beijing and the last Ming emperor died. A Ming general then invited Manchu armies through the Great Wall to help him, and they seized the capital instead. The Qing dynasty that followed kept much of the Ming bureaucracy, expanded the empire's borders, and ruled until 1912.",
+    "sensoryNote": "Dust on the road through a pass, horse tack creaking, banners snapping in the wind.",
+    "evidence": "Qing archives, the Forbidden City and the Great Wall passes document the takeover and its administration.",
+    "comparePrompt": "While the Qing took Beijing, the Mughal empire in India was at the height of its building programme.",
+    "narration": "In sixteen forty-four, Manchu armies entered Beijing and began the Qing dynasty.",
+    "plateSubject": "Manchu cavalry passing through a stone gate in a mountain wall",
+    "alt": "Armoured horsemen riding through a gate in a long stone wall across green mountains",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Qing dynasty",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Manchu",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-newton-principia",
+    "year": 1687,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "Newton Explains Motion",
+    "hook": "One set of laws described falling apples, orbiting moons and tides in the same terms.",
+    "story": "In 1687 Isaac Newton published the Principia, setting out laws of motion and a law of universal gravitation. It showed that the same force pulling an apple down also holds the Moon in orbit and drives the tides. For over two centuries it was the working framework of physics and astronomy.",
+    "sensoryNote": "Paper, ink and chalk dust; a desk crowded with geometry and a window onto an orchard.",
+    "evidence": "First editions of the Principia survive widely, and Newton's manuscripts are held in Cambridge and elsewhere.",
+    "comparePrompt": "While Newton worked, the Mughal empire was at its largest extent under Aurangzeb.",
+    "narration": "In sixteen eighty-seven, Isaac Newton published laws of motion and gravity that guided physics for centuries.",
+    "plateSubject": "A book of geometry diagrams open beside a brass astronomical instrument",
+    "alt": "An open book of geometric diagrams next to a brass measuring instrument",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Newton's Principia",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Isaac Newton",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-encyclopedie",
+    "year": 1751,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "The Encyclopedie Prints Knowledge",
+    "hook": "A French dictionary of trades and sciences put workshop knowledge into ordinary hands.",
+    "story": "The first volumes of the Encyclopedie appeared in 1751, edited by Denis Diderot and Jean d'Alembert. Its plates showed how glass was blown, cloth woven and engines built, treating artisans as sources of real knowledge. It gathered the arguments of the Enlightenment onto one shelf and argued that reason, not inherited authority, should organise understanding.",
+    "sensoryNote": "Copperplate engravings of looms and forges, the smell of leather bindings and printer's glue.",
+    "evidence": "Complete sets survive in research libraries; the plates remain a record of eighteenth-century workshop practice.",
+    "comparePrompt": "While Paris compiled its dictionary, the Qing court was assembling an enormous manuscript library in Beijing.",
+    "narration": "From seventeen fifty-one, French editors began publishing a dictionary of crafts and sciences for ordinary readers.",
+    "plateSubject": "An open folio volume with a detailed engraving of a workshop and its tools",
+    "alt": "An open large book showing an engraved diagram of a workshop with machines and tools",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Encyclopedie",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Enlightenment",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-watt-engine",
+    "year": 1769,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Watt Improves the Steam Engine",
+    "hook": "A separate condenser turned a clumsy pump into the engine that would drive factories.",
+    "story": "In 1769 James Watt patented a condenser kept apart from the cylinder, so steam engines no longer wasted heat reheating metal. With later partners he made engines that turned shafts reliably. Power moved out of watermills and into any building that could store coal, and the shape of industrial cities followed.",
+    "sensoryNote": "Coal smoke, hot iron, the slow clatter of a beam engine and water dripping from a condenser.",
+    "evidence": "Early Watt engines survive in museums, along with working drawings and the patent specification of 1769.",
+    "comparePrompt": "While Watt tinkered in Glasgow, weavers in Bengal were being pressed by machine-made cloth from Britain.",
+    "narration": "In seventeen sixty-nine, James Watt patented a separate condenser that made steam engines far more efficient.",
+    "plateSubject": "An early beam steam engine of iron and brick inside a mill",
+    "alt": "A tall iron beam engine with a flywheel standing inside a brick mill building",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Watt steam engine",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Industrial Revolution",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-jenner-vaccine",
+    "year": 1796,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Jenner Tests Cowpox",
+    "hook": "A country doctor used cowpox to make a boy immune to smallpox, and a word was born.",
+    "story": "In 1796 Edward Jenner took matter from a milkmaid's cowpox sores and introduced it into a boy, who then resisted smallpox. The method was crude and the theory imperfect, but it worked. Vaccination spread through the nineteenth century and became the model for preventing disease rather than treating it after the fact.",
+    "sensoryNote": "A stone farmhouse, animals shifting in the straw below, a lancet laid out on a cloth beside a lamp.",
+    "evidence": "Jenner's published account and case notes survive; smallpox was declared eradicated in 1980.",
+    "comparePrompt": "While Jenner experimented in Gloucestershire, physicians in India had long practised inoculation against smallpox.",
+    "narration": "In seventeen ninety-six, Edward Jenner used cowpox to protect a child from smallpox.",
+    "plateSubject": "An eighteenth-century lancet and glass vial on a wooden table",
+    "alt": "A small metal lancet and glass vial resting on a worn wooden table beside a lamp",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Edward Jenner",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "World Health Organization — Smallpox",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-tambora",
+    "year": 1815,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Tambora Blots Out the Sun",
+    "hook": "An Indonesian volcano's ash cooled the planet and caused a year without a summer.",
+    "story": "Mount Tambora erupted in April 1815 with a force rarely matched in recorded history. Ash and sulphur haze circled the globe, dimming sunlight and dropping temperatures in 1816. Crops failed in Europe and North America, and food prices climbed around the world, showing how one eruption could tighten supplies everywhere.",
+    "sensoryNote": "Grey light at noon, ash on windowsills, rain that will not stop and fields that will not ripen.",
+    "evidence": "Ice cores and tree rings record the 1815 sulphate spike, and the crater and its deposits are still studied.",
+    "comparePrompt": "While the sky dimmed, the East India Company was tightening its grip on Indian trade and territory.",
+    "narration": "In eighteen fifteen, Mount Tambora erupted and its ash cooled the world, bringing a year without a summer.",
+    "plateSubject": "A volcanic crater rim above a sea of cloud with grey light",
+    "alt": "A vast volcanic crater rim above low clouds under a dim grey sky",
+    "references": [
+      {
+        "label": "Wikipedia contributors — 1815 eruption of Mount Tambora",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "NASA — Year Without a Summer",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-slavery-abolished",
+    "year": 1833,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Britain Ends Colonial Slavery",
+    "hook": "An empire that had grown rich on enslaved labour voted to end it in its colonies.",
+    "story": "The Slavery Abolition Act of 1833 ended slavery in most British colonies from the following year, with compensation paid to owners rather than to the enslaved. Abolition came from decades of petitioning, boycotts and resistance on the plantations themselves. It shifted the argument elsewhere and set a benchmark other empires were pressed to meet.",
+    "sensoryNote": "Petitions stacked on a clerk's desk, the rustle of paper in a crowded committee room.",
+    "evidence": "The Act survives in the parliamentary archive, with compensation records naming thousands of slave owners.",
+    "comparePrompt": "At the same time, the East India Company was governing large parts of India under a renewed charter.",
+    "narration": "In eighteen thirty-three, Britain voted to end slavery in most of its colonies.",
+    "plateSubject": "A thick bound Act of Parliament open on a desk with a quill beside it",
+    "alt": "A heavy bound legal document open on a desk with a feather quill and inkwell",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Slavery Abolition Act 1833",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — abolitionism",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-telegraph",
+    "year": 1844,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "The First Telegraph Line",
+    "hook": "A wire between Washington and Baltimore carried messages faster than any horse could run.",
+    "story": "In 1844 Samuel Morse's line between Washington and Baltimore began sending coded electrical pulses along a wire. Within a decade cables and wires linked cities across Europe, India and North America. News stopped travelling at the speed of a rider and started travelling at the speed of electricity, changing markets and newspapers together.",
+    "sensoryNote": "A clicking sounder, the smell of gutta-percha insulation, poles marching along a railway line.",
+    "evidence": "Original instruments and cable samples survive in telegraph and science museum collections.",
+    "comparePrompt": "By the 1850s, telegraph lines were being strung across India alongside the new railways.",
+    "narration": "In eighteen forty-four, the first telegraph line in the United States carried messages between two cities.",
+    "plateSubject": "A wooden telegraph pole with wires stretching along a railway line",
+    "alt": "Wooden poles carrying thin wires beside a railway track running to the horizon",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Electrical telegraph",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — telegraph",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-india-first-railway",
+    "year": 1853,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "India's First Passenger Train",
+    "hook": "Three locomotives hauled four hundred passengers thirty-four kilometres from Bombay to Thane.",
+    "story": "On the sixteenth of April 1853 a train left Bori Bunder in Bombay for Thane, pulled by three engines and carrying several hundred people. The line was built for colonial trade and troop movement, but Indians quickly made it their own. Railways later carried nationalist newspapers, migrant labour and grain across the subcontinent.",
+    "sensoryNote": "Coal smoke, hot iron, brass fittings, a crowd pressing close to the rails.",
+    "evidence": "Locomotives and rolling stock from the early lines survive in Indian railway museums.",
+    "comparePrompt": "That same decade, railway building was spreading across Europe and the eastern United States.",
+    "narration": "On the sixteenth of April eighteen fifty-three, the first passenger train in India ran from Bombay to Thane.",
+    "plateSubject": "A small steam locomotive with wooden carriages packed with passengers",
+    "alt": "A small steam engine pulling wooden carriages crowded with passengers along a new track",
+    "references": [
+      {
+        "label": "Wikipedia contributors — History of rail transport in India",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — railway",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-indian-rebellion",
+    "year": 1857,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "The Uprising of 1857",
+    "hook": "Sepoys turned on their officers, and British rule in India was rebuilt afterwards.",
+    "story": "In May 1857 Indian soldiers at Meerut rose against their commanders, and the revolt spread across northern and central India. It was suppressed within about a year with great loss of life. The East India Company was abolished and the British crown took direct control, changing how India was governed until 1947.",
+    "sensoryNote": "Gunfire in a cantonment, drums, the smell of powder and hot dust in a barrack square.",
+    "evidence": "Buildings, letters and court records from 1857 survive in Indian and British archives.",
+    "comparePrompt": "In the same years, the telegraph was linking Indian cities and speeding news of the revolt to London.",
+    "narration": "In eighteen fifty-seven, Indian soldiers rose against British rule and the uprising spread across the north.",
+    "plateSubject": "Indian soldiers in uniform gathered in a dusty cantonment square with muskets",
+    "alt": "A group of soldiers in old uniforms standing together in a dusty barrack square",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Indian Rebellion of 1857",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Indian Mutiny",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-suez-canal",
+    "year": 1869,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "The Suez Canal Opens",
+    "hook": "A hundred-mile channel joined two seas and cut the voyage from Europe to India by weeks.",
+    "story": "The Suez Canal opened in 1869 after a decade of digging by forced labour and machinery. Ships no longer had to round Africa to reach the Indian Ocean. Trade, troop movements and migration shifted onto the new route, and Britain's interest in Egypt grew until it occupied the country in 1882.",
+    "sensoryNote": "Salt water and engine oil, a dredger's clank, the flat glare of desert beside a green channel.",
+    "evidence": "The canal is still in use; construction photographs and company records survive in national archives.",
+    "comparePrompt": "While the canal opened, the first transcontinental railway across the United States had just been finished.",
+    "narration": "In eighteen sixty-nine, the Suez Canal opened and ships could reach India without sailing around Africa.",
+    "plateSubject": "A steamship passing through a narrow desert canal with dredgers alongside",
+    "alt": "A steamship moving through a narrow desert canal, with dredging equipment on the bank",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Suez Canal",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Suez Canal",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-x-rays",
+    "year": 1895,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Roentgen Sees Inside",
+    "hook": "A physicist noticed a glow that passed through flesh and left bones on a photographic plate.",
+    "story": "In 1895 Wilhelm Roentgen found that a discharge tube produced rays which fogged photographic plates and passed through his hand, casting shadows of the bones. He called them X-rays. Within a year doctors were using them to find fractures and bullets, the first time medicine could look inside a living body without cutting it open.",
+    "sensoryNote": "A darkened laboratory, the faint green glow of a screen, the hum of an induction coil.",
+    "evidence": "Roentgen's first radiograph of a hand survives, and early plates are held in science museum collections.",
+    "comparePrompt": "That same decade, Jagadish Chandra Bose in Calcutta was sending radio waves through matter in his own laboratory.",
+    "narration": "In eighteen ninety-five, Wilhelm Roentgen found rays that could photograph the bones inside a hand.",
+    "plateSubject": "An early glass photographic plate showing the bones of a hand",
+    "alt": "A sepia glass plate showing the finger bones and ring of a human hand",
+    "references": [
+      {
+        "label": "Wikipedia contributors — X-ray",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Wilhelm Conrad Roentgen",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-wright-flight",
+    "year": 1903,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "First Powered Flight",
+    "hook": "Two bicycle makers flew a powered machine for twelve seconds over a North Carolina beach.",
+    "story": "On the seventeenth of December 1903, Orville Wright flew a powered aircraft for about twelve seconds at Kitty Hawk, with his brother Wilbur watching. The machine was built from spruce, muslin and a small petrol engine. Within a decade aircraft were carrying mail, and within four decades they had reshaped war and travel.",
+    "sensoryNote": "Cold sand, wind off the dunes, the rattle of a small engine and the smell of castor oil.",
+    "evidence": "The 1903 Flyer is displayed at the Smithsonian, and the brothers' notebooks and photographs survive.",
+    "comparePrompt": "That same year, the first telegraph message was being sent across the Pacific by undersea cable.",
+    "narration": "On the seventeenth of December nineteen oh three, the Wright brothers made the first powered aeroplane flight.",
+    "plateSubject": "A small fabric-and-wood biplane just above a sandy dune",
+    "alt": "A small wooden biplane covered in fabric flying low over bare sand dunes",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Wright Flyer",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Smithsonian — Wright brothers",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-persian-oil",
+    "year": 1908,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Oil Found in Persia",
+    "hook": "A drill in the Zagros foothills struck oil and redrew the politics of the Gulf.",
+    "story": "In 1908 a prospecting team at Masjid-i-Suleiman in south-western Persia struck a large oil field after years of failure. The Anglo-Persian Oil Company followed, and the British navy soon began converting its ships to oil. Revenue flowed, but so did resentment over how little of the profit stayed in the country.",
+    "sensoryNote": "Sulphur and crude in the air, a drilling rig clanking, dust on every surface.",
+    "evidence": "The original well site survives, and the refinery built at Abadan became one of the largest in the world.",
+    "comparePrompt": "In those same years, Bengal was being partitioned and India's nationalist press was growing fast.",
+    "narration": "In nineteen oh eight, a drilling team in south-western Persia struck a major oil field.",
+    "plateSubject": "A wooden drilling derrick on a dusty plain with black oil pooled nearby",
+    "alt": "A tall wooden oil derrick on a dry plain with dark pools of crude oil around its base",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Anglo-Persian Oil Company",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — petroleum",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-general-relativity",
+    "year": 1915,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Einstein Bends Space and Time",
+    "hook": "Gravity became geometry: mass curves space, and light follows the curve.",
+    "story": "In 1915 Albert Einstein completed general relativity, describing gravity not as a pull but as the shape of space and time around matter. The theory explained an odd wobble in the orbit of Mercury and predicted that starlight would bend near the Sun. When that bending was measured in 1919, Einstein became famous and physics gained a new framework.",
+    "sensoryNote": "Chalk dust and a blackboard crowded with symbols, rain running down the window of a Berlin study.",
+    "evidence": "The 1919 eclipse plates were re-examined for decades; satellite navigation now corrects for relativistic effects daily.",
+    "comparePrompt": "While Einstein worked in Berlin, the First World War was consuming the same European cities he wrote from.",
+    "narration": "In nineteen fifteen, Albert Einstein published a theory describing gravity as the curving of space and time.",
+    "plateSubject": "A blackboard covered in equations beside a window with rain",
+    "alt": "A dark chalkboard filled with handwritten equations next to a rain-streaked window",
+    "references": [
+      {
+        "label": "Wikipedia contributors — General relativity",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "NASA — Testing general relativity",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-penicillin",
+    "year": 1928,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Mould Kills Bacteria",
+    "hook": "A contaminated dish in London revealed a mould that stopped bacteria growing.",
+    "story": "In 1928 Alexander Fleming noticed that a blue-green mould had cleared the bacteria around it in a dish left on his bench. The substance, penicillin, was hard to produce and he moved on to other work. A decade later others purified it in quantity, and by the 1940s infections that had killed routinely became treatable.",
+    "sensoryNote": "A cluttered bench, the sour smell of culture plates, a London laboratory cold in the early morning.",
+    "evidence": "Fleming's original culture plates and notebooks are preserved in museum and library collections.",
+    "comparePrompt": "While Fleming noticed mould, Indian newspapers were reporting on the Simon Commission and the freedom movement.",
+    "narration": "In nineteen twenty-eight, Alexander Fleming noticed a mould that stopped bacteria from growing.",
+    "plateSubject": "A glass petri dish with mould clearing a ring in bacterial growth",
+    "alt": "A round glass dish showing a patch of mould surrounded by a clear ring in cloudy growth",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Penicillin",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Alexander Fleming",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-great-depression",
+    "year": 1929,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "The Markets Crash",
+    "hook": "A stock market collapse in New York pulled factories, banks and farms down with it.",
+    "story": "In October 1929 share prices on Wall Street fell sharply, and the losses spread through banks and businesses. Industrial output and trade shrank worldwide through the early 1930s, and unemployment rose steeply in many countries. The crisis pushed governments toward new economic policies and contributed to political instability in Europe.",
+    "sensoryNote": "Crowds outside a brokerage, ticker tape on the floor, papers blowing along a street.",
+    "evidence": "Newspapers, bank records and photographs from 1929 document the crash and the years that followed.",
+    "comparePrompt": "In India, the depression hit farmers hard as agricultural prices collapsed while rents stayed fixed.",
+    "narration": "In October nineteen twenty-nine, the New York stock market crashed and a global depression followed.",
+    "plateSubject": "A crowd of men in hats standing outside a bank with shuttered windows",
+    "alt": "A crowd of men in hats and coats waiting outside a bank with its windows shuttered",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Wall Street Crash of 1929",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Great Depression",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-war-begins",
+    "year": 1939,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Europe Goes to War",
+    "hook": "An invasion of Poland in September pulled the world's empires into a second great war.",
+    "story": "Germany invaded Poland on the first of September 1939, and Britain and France declared war two days later. The conflict spread across Europe, Africa, Asia and the Pacific, drawing in colonial soldiers from India and elsewhere. By its end in 1945 the war had killed tens of millions and remade the political map of the world.",
+    "sensoryNote": "Air-raid sirens over rooftops, sandbags at a doorway, the rattle of a wireless set.",
+    "evidence": "War records, diaries and film from 1939 survive in national archives across Europe and beyond.",
+    "comparePrompt": "While Europe mobilised, the Indian National Congress was weighing a federation it would never accept.",
+    "narration": "In September nineteen thirty-nine, the invasion of Poland began a war that reached almost every continent.",
+    "plateSubject": "A street of sandbagged doorways under a dark sky with searchlights",
+    "alt": "A city street with sandbags piled against a doorway and searchlight beams in the night sky",
+    "references": [
+      {
+        "label": "Wikipedia contributors — World War II",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — World War II",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-hiroshima",
+    "year": 1945,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "The Atomic Age Opens",
+    "hook": "A single bomb destroyed a city, and the world's idea of power changed in an instant.",
+    "story": "On the sixth of August 1945 an atomic bomb was dropped on Hiroshima, and a second struck Nagasaki three days later. Japan surrendered within weeks, ending the Second World War. Tens of thousands died at once and more later from radiation. The weapons were never used again in war, but they shaped politics for the rest of the century.",
+    "sensoryNote": "Blinding light, then dust and silence, then the slow sound of people calling to each other.",
+    "evidence": "The Hiroshima Peace Memorial preserves the ruined dome; survivor testimony and medical records are archived.",
+    "comparePrompt": "Within months, independence movements in India and Indonesia were pressing colonial governments to leave.",
+    "narration": "In August nineteen forty-five, atomic bombs destroyed Hiroshima and Nagasaki and ended the Second World War.",
+    "plateSubject": "The skeletal iron dome of a ruined building beside a river",
+    "alt": "The bare iron frame of a ruined dome standing beside a calm river",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Hiroshima bombing",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — atomic bomb",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-indian-independence",
+    "year": 1947,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "India Becomes Independent",
+    "hook": "At midnight on the fifteenth of August 1947, a fifth of humanity left colonial rule.",
+    "story": "India became independent in August 1947, ending nearly two centuries of British rule. The country was partitioned at the same time, creating Pakistan and setting off one of the largest migrations in history, with perhaps a million deaths in the violence that followed. Independence reshaped politics across Asia and Africa.",
+    "sensoryNote": "Monsoon air, crowds holding paper flags, the hush before a midnight speech.",
+    "evidence": "Constituent Assembly debates, photographs and the Red Fort ceremonies are preserved in national archives.",
+    "comparePrompt": "In the same months, the transistor was taking shape on a laboratory bench in New Jersey.",
+    "narration": "At midnight on the fifteenth of August nineteen forty-seven, India became an independent nation.",
+    "plateSubject": "A flag being raised above a floodlit fort at night before a crowd",
+    "alt": "A flag rising over a lit stone fort at night with a large crowd gathered below",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Indian independence movement",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — partition of India",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-transistor",
+    "year": 1947,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "The First Transistor Works",
+    "hook": "Two metal contacts on a crystal replaced the fragile glass valve.",
+    "story": "In December 1947 researchers at Bell Laboratories in New Jersey demonstrated a working point-contact transistor. It amplified current with a small solid device instead of a hot, bulky valve. Radios, computers and eventually every pocket device descend from that bench, and the team later shared the Nobel Prize in Physics.",
+    "sensoryNote": "A bench of brass and germanium, the smell of solder, an oscilloscope's green trace.",
+    "evidence": "Early point-contact transistors are held in museum collections, along with the laboratory notebooks.",
+    "comparePrompt": "That same year, India and Pakistan became independent states amid the vast migration of partition.",
+    "narration": "In December nineteen forty-seven, researchers in New Jersey made the first working transistor.",
+    "plateSubject": "A small germanium crystal with two metal contacts on a laboratory bench",
+    "alt": "A tiny crystal with fine metal points touching it, mounted on a wooden lab bench",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Transistor",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — transistor",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-dna-helix",
+    "year": 1953,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "The Shape of DNA",
+    "hook": "A photograph and a model showed how inheritance is physically stored.",
+    "story": "In 1953 James Watson and Francis Crick published a double-helix structure for DNA, relying on X-ray diffraction work by Rosalind Franklin and Maurice Wilkins. The paired bases suggested how the molecule could copy itself. Biology gained a mechanism for heredity, and medicine began a long move toward reading and editing genes.",
+    "sensoryNote": "Metal model clamps clicking together, tobacco smoke, a Cambridge room with rain outside.",
+    "evidence": "Franklin's diffraction photograph and parts of the original model survive in archive and museum collections.",
+    "comparePrompt": "While Cambridge built its model, Indian statisticians were laying groundwork for the country's planned economy.",
+    "narration": "In nineteen fifty-three, two Cambridge scientists described the double helix shape of DNA.",
+    "plateSubject": "A metal model of a twisting double helix on a table",
+    "alt": "A construction of metal plates and rods forming a twisting double spiral",
+    "references": [
+      {
+        "label": "Wikipedia contributors — DNA",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Nature — DNA structure papers",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-green-revolution",
+    "year": 1968,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Wheat Yields Jump",
+    "hook": "Short new wheat varieties turned India from a grain importer into a surplus producer.",
+    "story": "From the mid-1960s Indian farmers planted semi-dwarf wheat bred by Norman Borlaug and adapted locally, alongside irrigation, fertiliser and price support. Harvests climbed sharply, and by the 1970s the country was largely self-sufficient in grain. The gains came with heavy water use and dependence on purchased inputs.",
+    "sensoryNote": "Threshing floors thick with chaff, diesel pumps running, the heat of a Punjab afternoon.",
+    "evidence": "Official yield statistics document the change; Borlaug received the Nobel Peace Prize in 1970.",
+    "comparePrompt": "At the same time, the first photographs of the whole Earth from space were changing how people saw the planet.",
+    "narration": "In the late nineteen sixties, new wheat varieties helped India grow far more grain and stop depending on imports.",
+    "plateSubject": "Farmers threshing wheat on a dusty field with a diesel pump nearby",
+    "alt": "Farmers tossing golden wheat in a dusty field beside an irrigation pump",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Green Revolution",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Green Revolution",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-moon-landing",
+    "year": 1969,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "Humans Walk on the Moon",
+    "hook": "Two astronauts stepped onto another world and left footprints that will not weather.",
+    "story": "On the twentieth of July 1969 the Apollo 11 lunar module landed in the Sea of Tranquility, and Neil Armstrong and Buzz Aldrin walked on the Moon. Some six hundred million people watched the broadcast. The programme produced large gains in computing, materials and management, and the Moon's airless surface keeps the footprints intact.",
+    "sensoryNote": "Radio hiss, a cabin of switches and velcro, dust moving in perfect arcs in low gravity.",
+    "evidence": "Lunar retroreflectors left by Apollo crews still return laser pulses fired from observatories on Earth.",
+    "comparePrompt": "While Apollo flew, Indian engineers were building the first rockets of a much smaller national space programme.",
+    "narration": "In July nineteen sixty-nine, two astronauts landed on the Moon and walked on its surface.",
+    "plateSubject": "An astronaut's boot pressing into grey lunar dust beside a lander leg",
+    "alt": "A boot imprint in grey dust next to the metal leg of a lunar lander",
+    "references": [
+      {
+        "label": "NASA — Apollo 11",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Apollo 11",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-internet-tcp-ip",
+    "year": 1983,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "Networks Learn One Language",
+    "hook": "A switch to a common protocol let separate computer networks join into one.",
+    "story": "On the first of January 1983 the ARPANET adopted TCP/IP, the protocol that let different networks pass data to each other. From that point the internet was a network of networks rather than a single experiment. Email, bulletin boards and later the web grew on one simple idea: any connected machine could address any other.",
+    "sensoryNote": "A machine room of fans and blinking lights, a modem's screech, printer paper on the floor.",
+    "evidence": "Early routers, protocol specifications and archived mailing lists from 1983 remain publicly available.",
+    "comparePrompt": "In the same year, India's space programme launched its first satellite, carried aloft by a Soviet rocket.",
+    "narration": "On the first of January nineteen eighty-three, computer networks adopted a common protocol and the internet began.",
+    "plateSubject": "A rack of early network routers with blinking indicator lights",
+    "alt": "A tall rack of metal computers with small blinking lights in a dim room",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Internet protocol suite",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Internet",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-hubble-launch",
+    "year": 1990,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "Hubble Opens Its Eye",
+    "hook": "A telescope above the atmosphere showed galaxies where astronomers expected empty sky.",
+    "story": "The Hubble Space Telescope was launched in 1990 and, after a mirror flaw was corrected in 1993, began returning sharp images. Its long exposures revealed thousands of galaxies in patches of apparently blank sky. Measurements of distant supernovae later pointed to an accelerating expansion of the universe.",
+    "sensoryNote": "A clean room's hum, gold foil and a white cylinder, the silence of a control room.",
+    "evidence": "Hubble's archived images and spectra are public; the telescope still operates and has been serviced in orbit.",
+    "comparePrompt": "That year, India was liberalising its economy while its space agency prepared ever larger launch vehicles.",
+    "narration": "In nineteen ninety, the Hubble Space Telescope was launched and began showing the deep universe.",
+    "plateSubject": "A cylindrical space telescope with gold foil and an open aperture",
+    "alt": "A long cylindrical telescope wrapped in gold foil with its round aperture open",
+    "references": [
+      {
+        "label": "NASA — Hubble Space Telescope",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Hubble Space Telescope",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-human-genome",
+    "year": 2003,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "The Human Genome Read",
+    "hook": "An international effort finished a working sequence of the three billion letters in human DNA.",
+    "story": "In 2003 the Human Genome Project announced a finished reference sequence, two years ahead of its original plan. Reading the whole instruction set made it possible to compare individuals, trace disease genes and study evolution directly. Costs fell steeply afterwards, and sequencing moved from a decade-long project to a routine laboratory service.",
+    "sensoryNote": "Rows of humming sequencing machines, cold rooms, the smell of clean plastic and buffer solutions.",
+    "evidence": "The reference sequence is a public database, and the project's papers and data are openly archived.",
+    "comparePrompt": "Meanwhile, geneticists in India were beginning to study population variation across the subcontinent.",
+    "narration": "In two thousand and three, scientists finished a reference sequence of the human genome.",
+    "plateSubject": "A row of automated DNA sequencing machines with glowing screens",
+    "alt": "Several white laboratory machines in a row, their small screens glowing in a dim room",
+    "references": [
+      {
+        "label": "Nature — Human Genome Project",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Human Genome Project",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-chandrayaan-one",
+    "year": 2008,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Chandrayaan-1 Reaches the Moon",
+    "hook": "An Indian orbiter helped find water molecules on the Moon's sunlit surface.",
+    "story": "India's Chandrayaan-1 entered lunar orbit in 2008 carrying a NASA instrument that detected water molecules near the surface. The finding changed the picture of a bone-dry Moon and made lunar water a serious target for later missions. The spacecraft also released a small impact probe onto the south polar region.",
+    "sensoryNote": "A control room of consoles and countdown calls, the smell of warm electronics.",
+    "evidence": "Chandrayaan-1 data and the impact probe results are published, and later spacecraft confirmed the water finding.",
+    "comparePrompt": "In the same year, particle physicists in Europe switched on the Large Hadron Collider.",
+    "narration": "In two thousand and eight, India's first lunar orbiter reached the Moon and helped find water there.",
+    "plateSubject": "A small boxy spacecraft orbiting above a grey cratered surface",
+    "alt": "A compact spacecraft with solar panels passing above a grey cratered landscape",
+    "references": [
+      {
+        "label": "ISRO — Chandrayaan-1",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Chandrayaan-1",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-deep-learning",
+    "year": 2012,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "Machines Learn to See",
+    "hook": "A neural network trained on images cut error rates so sharply that the field changed overnight.",
+    "story": "In 2012 a deep convolutional network entered an image-recognition contest and beat the previous best by a wide margin. Training on graphics processors made much larger networks practical. Speech recognition, translation, medical imaging and recommendation systems soon absorbed the approach, and machine learning moved from research labs into daily tools.",
+    "sensoryNote": "Server fans, a warm room of humming graphics cards, screens scrolling with training curves.",
+    "evidence": "The contest results and the network's code were published openly, and the approach is now standard in industry.",
+    "comparePrompt": "In India, a million software engineers were moving into services work that would soon depend on such tools.",
+    "narration": "In two thousand and twelve, a large neural network learned to recognise images far better than earlier systems.",
+    "plateSubject": "A rack of graphics processors with heat sinks and glowing status lights",
+    "alt": "A stack of circuit boards with metal fins and small glowing lights in a server rack",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Deep learning",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Nature — Deep learning",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-mangalyaan",
+    "year": 2013,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "India Reaches Mars",
+    "hook": "A low-cost Indian orbiter reached Mars on its first attempt.",
+    "story": "The Mars Orbiter Mission, launched in 2013, entered Martian orbit in September 2014. It was built and flown on a modest budget and used a series of engine burns around Earth to gain speed. The spacecraft carried cameras and sensors that studied the planet's atmosphere and surface, and it far outlived its designed life.",
+    "sensoryNote": "A control room at dawn, tea in paper cups, engineers watching a screen for a signal.",
+    "evidence": "The orbiter's images and atmospheric measurements are published, and tracking data confirm its long service.",
+    "comparePrompt": "In the same years, the Curiosity rover was drilling rock inside a Martian crater.",
+    "narration": "In two thousand and fourteen, an Indian spacecraft entered orbit around Mars on the country's first attempt.",
+    "plateSubject": "A small spacecraft with a large dish antenna above a rust-coloured planet",
+    "alt": "A compact spacecraft with a dish antenna flying above a rusty red planet",
+    "references": [
+      {
+        "label": "ISRO — Mars Orbiter Mission",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Mars Orbiter Mission",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-gravitational-waves",
+    "year": 2015,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "Ripples in Spacetime Detected",
+    "hook": "Two black holes merged far away, and instruments on Earth felt the stretch.",
+    "story": "In September 2015 the LIGO detectors recorded a brief distortion caused by two black holes colliding over a billion light years away. The signal matched predictions from general relativity closely. Gravitational-wave astronomy began, giving scientists a way to observe black holes and neutron stars that emit no light at all.",
+    "sensoryNote": "A sealed vacuum tube stretching for kilometres through pine forest, lasers humming in a hut.",
+    "evidence": "The detector strain data are public, and the discovery was awarded the Nobel Prize in Physics in 2017.",
+    "comparePrompt": "That year, negotiators in Paris were finishing a climate agreement that governments would sign in December.",
+    "narration": "In twenty fifteen, detectors on Earth measured ripples in space caused by two merging black holes.",
+    "plateSubject": "A long straight vacuum tube running through pine forest toward a low building",
+    "alt": "A long metal tube on concrete supports running through pine trees toward a small building",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Gravitational waves",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "NASA — Gravitational waves",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-covid-pandemic",
+    "year": 2020,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "A Pandemic Closes the World",
+    "hook": "A new virus spread from city to city and shut borders, schools and shops within months.",
+    "story": "In late 2019 a new coronavirus began spreading from Wuhan, and by March 2020 the World Health Organization had declared a pandemic. Countries closed borders and ordered lockdowns. Vaccines were developed and approved with unusual speed, but unequal access meant the disease kept circulating and millions died.",
+    "sensoryNote": "Empty streets, masked faces, the smell of sanitiser, queues marked on pavement in tape.",
+    "evidence": "Genome sequences were shared openly from January 2020, and epidemiological data are held by national agencies.",
+    "comparePrompt": "While the world locked down, carbon emissions fell briefly and then rebounded.",
+    "narration": "In twenty twenty, a new virus spread around the world and shut down ordinary life for months.",
+    "plateSubject": "An empty city street with tape markers on the pavement and shuttered shops",
+    "alt": "A deserted city street with taped lines on the ground and closed shopfronts",
+    "references": [
+      {
+        "label": "World Health Organization — COVID-19 pandemic",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — COVID-19 pandemic",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-james-webb",
+    "year": 2021,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "Webb Sees the First Galaxies",
+    "hook": "A gold-coated mirror unfolded far from Earth and looked back towards the early universe.",
+    "story": "The James Webb Space Telescope launched in December 2021 and reached a gravitational balance point beyond the Moon. Its infrared instruments can see galaxies whose light has travelled for over thirteen billion years, and they sample the atmospheres of planets around other stars. The first images were released in 2022.",
+    "sensoryNote": "A folded mirror opening in vacuum, a sunshield pulled taut like a sail, applause in a control room.",
+    "evidence": "Webb's images and spectra are released publicly, and the telescope continues observing from its orbit.",
+    "comparePrompt": "In the same years, India's Chandrayaan-3 was preparing a landing near the lunar south pole.",
+    "narration": "In twenty twenty-one, the James Webb Space Telescope launched and began studying the earliest galaxies.",
+    "plateSubject": "A honeycomb of gold mirror segments above a silver sunshield",
+    "alt": "A honeycomb arrangement of golden mirror segments above a stretched silver shield",
+    "references": [
+      {
+        "label": "NASA — James Webb Space Telescope",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — James Webb Space Telescope",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "mod-gulf-solar-pivot",
+    "year": 2026,
+    "timeHorizon": "present",
+    "region": "west-asia",
+    "title": "The Gulf Turns to Sunlight",
+    "hook": "Oil states are now building some of the world's largest solar plants on their own deserts.",
+    "story": "Gulf economies are investing heavily in solar fields and in industries that do not depend on oil, while still exporting hydrocarbons. Announced targets and actual construction often differ, and the pace varies from country to country. The shift matters because these states hold a large share of the world's easily extracted oil and gas.",
+    "sensoryNote": "Rows of dark panels shimmering in heat, dust on glass, a distant cooling tower.",
+    "evidence": "Installed capacity figures are tracked by the International Energy Agency and by national utilities.",
+    "comparePrompt": "At the same moment, monsoon forecasts in India are being refined with the same satellite data.",
+    "narration": "By twenty twenty-six, Gulf states were building large solar plants while still exporting oil.",
+    "plateSubject": "Long rows of solar panels in a desert under a pale sky",
+    "alt": "Many rows of dark solar panels stretching across a desert under a pale sky",
+    "references": [
+      {
+        "label": "International Energy Agency — Renewables",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Solar power in the Arab world",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-desert-solar",
+    "year": 2035,
+    "timeHorizon": "future_model",
+    "region": "west-asia",
+    "title": "Deserts Become Power Stations",
+    "hook": "Projections put desert solar among the cheapest electricity ever built.",
+    "story": "This is a projection, not a settled outcome. Many energy models expect solar fields in sunny, thinly populated regions to supply a growing share of electricity by the mid-2030s, supported by storage and long-distance transmission. Real results will depend on policy, materials supply and how fast grids are built.",
+    "sensoryNote": "Heat shimmer above panel rows, the click of tracking motors turning east at dawn.",
+    "evidence": "The projections come from the International Energy Agency and the IPCC; actual capacity is tracked yearly.",
+    "comparePrompt": "On the same timescale, coastal cities in Asia are planning defences for a slower and larger change.",
+    "narration": "Projections for the twenty thirties place desert solar among the cheapest sources of electricity.",
+    "plateSubject": "Rows of tracking solar panels turning toward a low desert sun",
+    "alt": "Rows of tilted solar panels turning toward a low sun over flat desert",
+    "references": [
+      {
+        "label": "International Energy Agency — World Energy Outlook",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "IPCC — Climate change reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-fusion-plants",
+    "year": 2045,
+    "timeHorizon": "future_model",
+    "region": "mediterranean",
+    "title": "Fusion Reaches the Grid",
+    "hook": "Engineers hope a fusion plant will deliver power in the 2040s, though the date keeps slipping.",
+    "story": "This is a projection. Fusion experiments have produced energy from merging nuclei, but rarely more sustained output than their machines consume. International projects aim to demonstrate net electricity in the 2030s or 2040s, with commercial plants later. Timelines in this field have repeatedly run long.",
+    "sensoryNote": "The deep hum of magnets, a hall of yellow warning signs, cold metal and a smell of ozone.",
+    "evidence": "Progress is measured as fusion energy gain, reported by the ITER organisation and national laboratories.",
+    "comparePrompt": "In the same decade, much of the world's new electricity may come from panels and wind rather than reactors.",
+    "narration": "Engineers project that fusion could supply electricity in the twenty forties, though the schedule is uncertain.",
+    "plateSubject": "A ring-shaped fusion reactor vessel inside a large concrete hall",
+    "alt": "A huge ring-shaped metal reactor vessel surrounded by equipment in a concrete hall",
+    "references": [
+      {
+        "label": "ITER Organization — Fusion",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "International Atomic Energy Agency — Fusion",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-monsoon-shift",
+    "year": 2055,
+    "timeHorizon": "future_model",
+    "region": "india",
+    "title": "The Monsoon Moves",
+    "hook": "Models suggest South Asian rainfall will grow more intense and less predictable.",
+    "story": "This is a projection. Climate models generally show a wetter South Asian monsoon overall, with longer dry spells between heavier downpours. Farmers who depend on steady timing would be hit hardest, and groundwater reserves are already falling in many districts. Adaptation may matter as much as cutting emissions.",
+    "sensoryNote": "A dry tank bed cracking, then a wall of rain arriving all at once over a field.",
+    "evidence": "The projections come from IPCC assessment reports, checked against India Meteorological Department records.",
+    "comparePrompt": "At the same time, mountain glaciers feeding the same rivers are projected to shrink for decades.",
+    "narration": "Climate models project that South Asian monsoon rain will become heavier and more erratic by the twenty fifties.",
+    "plateSubject": "A cracked dry reservoir bed with dark storm clouds gathering above",
+    "alt": "A dried reservoir with cracked mud under heavy dark clouds",
+    "references": [
+      {
+        "label": "IPCC — Regional climate projections",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "India Meteorological Department — Monsoon",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-amazon-savanna",
+    "year": 2075,
+    "timeHorizon": "future_model",
+    "region": "americas",
+    "title": "Rainforest Tilts Toward Savanna",
+    "hook": "Beyond a warming threshold, models show parts of the Amazon losing their own rain.",
+    "story": "This is a projection. Forests recycle water into the air, and several models suggest that combined warming and deforestation could push parts of the Amazon past a point where they can no longer sustain rainforest. The result would be drier, more fire-prone vegetation and a large release of stored carbon.",
+    "sensoryNote": "Thin smoke over a green canopy, the drum of rain that no longer comes.",
+    "evidence": "Threshold estimates vary widely; evidence comes from climate models, forest plots and satellite fire data.",
+    "comparePrompt": "On a similar scale, coral reefs in warmer seas face an equivalent risk of repeated bleaching.",
+    "narration": "Some models project that parts of the Amazon could shift toward dry savanna later this century.",
+    "plateSubject": "A thinning forest edge with smoke haze and dry ground",
+    "alt": "A forest edge with bare dry ground and a haze of smoke in the air",
+    "references": [
+      {
+        "label": "IPCC — Land and climate",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Amazon rainforest",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-sea-level-2100",
+    "year": 2100,
+    "timeHorizon": "future_model",
+    "region": "east-asia",
+    "title": "Sea Level by 2100",
+    "hook": "Projections range from a manageable rise to well over half a metre by the year 2100.",
+    "story": "This is a projection. Estimates for global sea level in 2100 vary widely with emissions, ice-sheet behaviour and ocean warming. Low-lying delta cities in Asia, home to hundreds of millions of people, are among the most exposed. Ground sinking from water extraction adds to the rise in several of them.",
+    "sensoryNote": "Salt on a wall, a tide line higher than the old paint, pumps running through the night.",
+    "evidence": "Tide gauges and satellite altimetry give the observed trend; IPCC reports give the projected range.",
+    "comparePrompt": "At the same time, the mountain glaciers that feed Asian rivers are projected to lose mass.",
+    "narration": "Projections for twenty one hundred put global sea level from modest to more than half a metre higher.",
+    "plateSubject": "A coastal street with water at a doorway and a high water mark on the wall",
+    "alt": "A flooded street with water lapping a doorway and a stained waterline on the wall",
+    "references": [
+      {
+        "label": "IPCC — Sea level rise",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "NASA — Sea level change",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-mars-presence",
+    "year": 2150,
+    "timeHorizon": "future_model",
+    "region": "cosmic",
+    "title": "A Settlement on Mars",
+    "hook": "A permanent human presence on Mars is planned by some and doubted by many engineers.",
+    "story": "This is a projection. Several space agencies and private groups have sketched plans for a sustained human presence on Mars, but radiation, dust, water extraction and the cost of resupply remain unsolved. Any settlement would depend on growing food and making fuel locally. No timeline is agreed.",
+    "sensoryNote": "Thin wind over red dust, a pressurised corridor's hum, filtered air that tastes of metal.",
+    "evidence": "Surface radiation and soil chemistry are measured by rovers, and habitat designs have been tested at analogue sites.",
+    "comparePrompt": "Meanwhile, robotic probes will likely map Mars far more cheaply than crews could.",
+    "narration": "Some planners project a permanent human settlement on Mars within the next century, though many obstacles remain.",
+    "plateSubject": "Low pressurised habitat modules half buried in red dust",
+    "alt": "Low cylindrical habitats partly covered in red dust on a rocky plain",
+    "references": [
+      {
+        "label": "NASA — Mars exploration",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Human mission to Mars",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-sun-brightening",
+    "year": 10000,
+    "timeHorizon": "future_model",
+    "region": "cosmic",
+    "title": "The Sun Grows Brighter",
+    "hook": "Every hundred million years the Sun's output climbs, and the clock is already running.",
+    "story": "This is a projection. The Sun brightens by roughly one per cent every hundred million years as hydrogen fuses into helium in its core. Over hundreds of millions of years this raises Earth's temperature, and models suggest the climate will eventually destabilise. The change is slow by human standards but steady in direction.",
+    "sensoryNote": "A hard white noon, dry grass, heat shimmer over a stone plain.",
+    "evidence": "Stellar models checked against other stars predict the Sun's slow brightening; solar physics measures its output today.",
+    "comparePrompt": "On a much shorter scale, human emissions are warming the planet within a few generations.",
+    "narration": "Over hundreds of millions of years, the Sun is projected to brighten and slowly warm the Earth.",
+    "plateSubject": "A white hot sun above cracked dry ground and withered grass",
+    "alt": "An intense white sun over cracked earth and dry grass",
+    "references": [
+      {
+        "label": "NASA — Solar evolution",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Future of Earth",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-next-glaciation",
+    "year": 50000,
+    "timeHorizon": "future_model",
+    "region": "cosmic",
+    "title": "The Next Ice Age",
+    "hook": "Orbital cycles point to another glaciation tens of thousands of years away.",
+    "story": "This is a projection. Earth's ice ages follow slow changes in its orbit and tilt. Left to natural cycles, the next glaciation is expected tens of thousands of years from now. Human carbon emissions may delay it substantially, because the extra heat outlasts the gas in the air.",
+    "sensoryNote": "Wind over ice, the crack of a glacier, blue shadow deep inside a crevasse.",
+    "evidence": "Ice cores and ocean sediments record past cycles, and orbital calculations give the timing of future ones.",
+    "comparePrompt": "Meanwhile, on a scale of decades, the same carbon is warming the planet rather than cooling it.",
+    "narration": "Astronomical cycles suggest that the next ice age lies tens of thousands of years away.",
+    "plateSubject": "A glacier edge above a grey plain under a low cold sun",
+    "alt": "A wall of blue ice at the edge of a grey plain under a low pale sun",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Milankovitch cycles",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "NASA — Ice ages",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-oceans-boil",
+    "year": 1000000000,
+    "timeHorizon": "future_model",
+    "region": "cosmic",
+    "title": "The Oceans Begin to Boil",
+    "hook": "Around a billion years out, models have the seas evaporating under a hotter Sun.",
+    "story": "This is a projection. As the Sun brightens, surface temperatures are expected to rise until the oceans can no longer stay liquid. Water vapour then traps more heat in a runaway greenhouse, and Earth becomes a hot, dry planet. Estimates for the timing vary between roughly one and two billion years.",
+    "sensoryNote": "Steam rising from a shrunken sea, wide salt flats, air too thick to breathe.",
+    "evidence": "The mechanism is modelled in climate and stellar evolution studies, and supported by observations of Venus.",
+    "comparePrompt": "Meanwhile, Mars will be losing its remaining water to space at the same slow pace.",
+    "narration": "In roughly a billion years, models project that Earth's oceans will evaporate as the Sun brightens.",
+    "plateSubject": "Steam rising from a shallow shrinking sea onto white salt flats",
+    "alt": "Thin steam above a shallow sea beside wide white salt flats",
+    "references": [
+      {
+        "label": "NASA — Future of Earth",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Runaway greenhouse effect",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-sun-red-giant",
+    "year": 5000000000,
+    "timeHorizon": "future_model",
+    "region": "cosmic",
+    "title": "The Sun Becomes a Red Giant",
+    "hook": "In about five billion years the Sun will swell and may swallow the inner planets.",
+    "story": "This is a projection. When its core hydrogen runs out, the Sun will expand into a red giant, likely engulfing Mercury and Venus and possibly Earth. Its outer layers will later drift away as a glowing shell, leaving a white dwarf about the size of a planet. The physics is well understood even though the date is approximate.",
+    "sensoryNote": "A vast dull red disc filling the sky, molten rock glowing along the horizon.",
+    "evidence": "The fate of Sun-like stars is inferred from observations of red giants and of planetary nebulae.",
+    "comparePrompt": "Meanwhile, the Andromeda galaxy is drifting closer and will likely merge with our own.",
+    "narration": "In about five billion years, the Sun is expected to swell into a red giant and engulf the inner planets.",
+    "plateSubject": "An enormous dull red sun low over a molten glowing landscape",
+    "alt": "A huge dim red sun above a landscape of glowing molten rock",
+    "references": [
+      {
+        "label": "NASA — Red giant stars",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Sun",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-star-formation-ends",
+    "year": 100000000000,
+    "timeHorizon": "future_model",
+    "region": "cosmic",
+    "title": "Star Formation Winds Down",
+    "hook": "Gas runs out, and galaxies stop making new stars over tens of billions of years.",
+    "story": "This is a projection. The universe's supply of cold gas is being used up and locked away in dead stars and their remnants. Star formation is expected to decline steeply, so that after roughly a hundred billion years most galaxies hold only long-lived small stars. Bright blue stars will be a memory.",
+    "sensoryNote": "A dim sky with few faint points, dust lanes cold and dark between them.",
+    "evidence": "Galaxy surveys show star formation declining with cosmic time, and models extrapolate the trend forward.",
+    "comparePrompt": "Meanwhile, on Earth's scale, a hundred billion years is far beyond the planet's own lifetime.",
+    "narration": "Over tens of billions of years, the gas needed for new stars is projected to run out.",
+    "plateSubject": "A dim galaxy of faint old stars with dark dust lanes",
+    "alt": "A faint spiral of dim stars threaded with dark bands of dust",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Future of an expanding universe",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "NASA — Galaxy evolution",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-last-stars",
+    "year": 1000000000000,
+    "timeHorizon": "future_model",
+    "region": "cosmic",
+    "title": "The Last Stars Burn Out",
+    "hook": "Red dwarfs will keep shining for a trillion years, then the sky goes dark.",
+    "story": "This is a projection. Small red dwarf stars burn their fuel so slowly that they can last for trillions of years. They are expected to be the last stars shining in the universe. When they finally fade, no new light will be produced, and the cosmos will be lit only by the glow of cooling remnants.",
+    "sensoryNote": "Almost nothing: a black sky with a few dim red points and no wind at all.",
+    "evidence": "Stellar lifetimes are calculated from mass and fusion rates, then checked against observed star populations.",
+    "comparePrompt": "Meanwhile, the galaxies themselves will have drifted far apart, each alone in the dark.",
+    "narration": "In a trillion years, the last small stars are expected to be fading out.",
+    "plateSubject": "A nearly black sky with a few faint red stars above a dark plain",
+    "alt": "A nearly black sky with several faint reddish points above a dark flat ground",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Red dwarf",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "NASA — Stellar lifetimes",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-white-dwarf-embers",
+    "year": 100000000000000,
+    "timeHorizon": "future_model",
+    "region": "cosmic",
+    "title": "White Dwarfs Cool to Embers",
+    "hook": "Stellar corpses radiate away their heat over a hundred trillion years.",
+    "story": "This is a projection. After the last stars die, their remnants remain: white dwarfs, neutron stars and black holes. White dwarfs slowly cool and dim, eventually radiating at temperatures close to the cosmic background. Some models expect them to crystallise into dense, cold spheres before fading entirely from view.",
+    "sensoryNote": "A cold black sky, faint warmth from a dim point above frozen ground.",
+    "evidence": "Cooling white dwarfs are observed in old star clusters, where their temperatures help date the population.",
+    "comparePrompt": "Meanwhile, the expansion of the universe keeps stretching the faint light that remains.",
+    "narration": "Over a hundred trillion years, the embers of dead stars are projected to cool and go dark.",
+    "plateSubject": "A single faint cooling sphere against a black sky above frozen ground",
+    "alt": "One dim pale sphere in a black sky above a flat frozen surface",
+    "references": [
+      {
+        "label": "Wikipedia contributors — White dwarf",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "NASA — Stellar remnants",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-stellar-black-holes-gone",
+    "year": 1e+67,
+    "timeHorizon": "future_model",
+    "region": "cosmic",
+    "title": "Black Holes Evaporate",
+    "hook": "Given enough time, even black holes leak away their mass as faint radiation.",
+    "story": "This is a projection. Quantum theory suggests that black holes emit a slow trickle of radiation and lose mass. A black hole formed from a star would take far longer than the present age of the universe to evaporate, on the order of ten to the power of sixty-seven years. The final flash has never been observed.",
+    "sensoryNote": "Nothing to stand in: a black sky and a single point of dim light where mass used to be.",
+    "evidence": "Hawking radiation is a theoretical prediction, and no black hole evaporation has yet been detected.",
+    "comparePrompt": "Meanwhile, on human timescales, the same physics changes almost nothing measurable.",
+    "narration": "Theory projects that stellar black holes will slowly evaporate over vastly longer than the age of the universe.",
+    "plateSubject": "A small dark sphere with a thin ring of faint light around it",
+    "alt": "A dark round shape outlined by a thin ring of dim light against black",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Hawking radiation",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "NASA — Black holes",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "fut-last-black-hole",
+    "year": 1e+100,
+    "timeHorizon": "future_model",
+    "region": "cosmic",
+    "title": "The Final Black Holes Fade",
+    "hook": "The largest black holes are projected to dissolve after about ten to the hundredth power years.",
+    "story": "This is a projection, and the furthest horizon in this timeline. Supermassive black holes hold so much mass that their evaporation would take on the order of ten to the hundredth power years. After that, models describe an almost empty universe of scattered particles, still expanding and cooling. Nothing in this forecast has been observed.",
+    "sensoryNote": "No light, no sound, no reference point, only an imagined emptiness.",
+    "evidence": "The estimate follows from Hawking's formula for evaporation time, so it is a calculation rather than a measurement.",
+    "comparePrompt": "Meanwhile, every human timescale fits inside the first instant of this span.",
+    "narration": "Projections suggest the last supermassive black holes will evaporate after about ten to the hundredth power years.",
+    "plateSubject": "An almost empty black field with one fading point of light",
+    "alt": "An almost entirely black image with a single tiny fading point of light",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Future of an expanding universe",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Black hole",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  }
+]

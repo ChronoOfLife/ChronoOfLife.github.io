@@ -1,0 +1,1627 @@
+[
+  {
+    "id": "was-uruk-first-cities",
+    "year": -3500,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Uruk Becomes a City",
+    "hook": "Thousands of people crowd inside mudbrick walls, and a new kind of life begins.",
+    "story": "Uruk grew from a cluster of villages into a walled settlement of perhaps tens of thousands, fed by irrigated barley fields and organised around a temple. Writing, accounting and specialised crafts followed the crowds. Cities of this scale were a new experiment in how humans lived together, and their problems, from waste to warfare, were new as well.",
+    "sensoryNote": "Dust, animal dung and woodsmoke; the lowing of cattle in narrow lanes; mudbrick walls warm to the touch at midday.",
+    "evidence": "Mudbrick foundations, clay tablets, cylinder seals and pottery from Uruk, held in museums in Berlin, Baghdad and elsewhere.",
+    "comparePrompt": "In Egypt, farming villages along the Nile were growing too, but no walled cities of this size existed yet.",
+    "narration": "Around thirty-five hundred before the common era, the Mesopotamian settlement of Uruk grew into one of the world's first true cities.",
+    "plateSubject": "Mudbrick city wall and stepped temple terrace at Uruk, with date palms and a crowded market lane",
+    "alt": "An illustration of the ancient city of Uruk, showing mudbrick walls, a stepped temple platform and people trading in a lane.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Uruk",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "British Museum collection",
+        "note": "Object background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-cuneiform-tablets",
+    "year": -3200,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "First Marks in Wet Clay",
+    "hook": "The first writing is not poetry; it is barley, beer and counted sheep.",
+    "story": "Scribes at Uruk pressed cut reeds into damp clay to record quantities of grain, livestock and labour owed to a temple. The marks began as pictures and hardened into wedge-shaped signs. Keeping accounts made administration possible, and it also fixed spoken language in place, a technology that outlasted every empire that used it.",
+    "sensoryNote": "The tap of a reed on soft clay, the smell of wet river mud drying in shade, rows of tablets stacked on a mat.",
+    "evidence": "Thousands of baked clay tablets with pictographic and wedge-shaped signs survive from Uruk and nearby Sumerian sites.",
+    "comparePrompt": "Egyptian scribes were developing hieroglyphs at about the same time, painting signs on tomb walls and papyrus.",
+    "narration": "By about thirty-two hundred before the common era, accountants in Uruk were pressing reed styluses into clay to keep records, and writing had begun.",
+    "plateSubject": "Close view of a clay tablet covered in wedge-shaped cuneiform marks, with a cut reed stylus beside it",
+    "alt": "An illustration of a clay tablet covered in wedge-shaped cuneiform signs, with a reed stylus resting beside it.",
+    "references": [
+      {
+        "label": "British Museum collection",
+        "note": "Tablet background, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Cuneiform",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-ebla-archive",
+    "year": -2400,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Ebla's Palace Archive",
+    "hook": "A fire that destroyed a palace baked thousands of clay tablets hard, saving them.",
+    "story": "The royal palace at Ebla in northern Syria stored its records on clay, and when the city was burned the tablets fired like pottery instead of crumbling. Excavators found lists of grain, textiles, metals and treaties written in a Semitic language. The archive shows that literacy and long-distance trade reached far beyond southern Mesopotamia.",
+    "sensoryNote": "Soot and ash on a palace floor, the heat of a burning storeroom, tablets cracking as they harden.",
+    "evidence": "Tablets and fragments from Palace G at Tell Mardikh, now in Syrian and Italian museum collections.",
+    "comparePrompt": "At roughly the same time, Egyptian crews were raising the pyramids at Giza and carving royal names on tomb walls.",
+    "narration": "Around twenty-four hundred before the common era, a palace archive at Ebla in Syria was burned and baked, preserving thousands of clay records.",
+    "plateSubject": "Burned clay tablets scattered on a palace floor beside a fallen wooden shelf",
+    "alt": "An illustration of scorched clay tablets lying on the floor of a ruined palace storeroom.",
+    "references": [
+      {
+        "label": "Encyclopaedia Britannica — Ebla",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Ebla",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-sargon-akkad",
+    "year": -2334,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Sargon Builds an Empire",
+    "hook": "A ruler from the north conquers the Sumerian cities and rules them as one state.",
+    "story": "Sargon of Akkad brought the rival city-states of Mesopotamia under a single ruler and pushed his armies towards the Mediterranean and the Zagros mountains. Later storytellers made him a legendary foundling, but inscriptions and copied accounts confirm a real king. His dynasty showed that many cities could be governed as one empire.",
+    "sensoryNote": "Dust rising from a marching column, copper spearheads glinting, the smell of sheep and river mud.",
+    "evidence": "Royal inscriptions in the Akkadian language, later copies of legends about Sargon, and administrative tablets from Mesopotamian sites.",
+    "comparePrompt": "In Egypt, the Old Kingdom was consolidating under a single pharaoh and building royal tombs near Memphis.",
+    "narration": "Around twenty-three thirty-four before the common era, Sargon of Akkad united the cities of Mesopotamia under one ruler.",
+    "plateSubject": "A column of Akkadian soldiers with copper spears crossing a dusty plain below a walled city",
+    "alt": "An illustration of Akkadian soldiers marching towards a walled Mesopotamian city on a dusty plain.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Sargon of Akkad",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Akkad",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-ur-nammu-ziggurat",
+    "year": -2100,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "The Great Ziggurat at Ur",
+    "hook": "A stepped mountain of mudbrick rises from the plain to bring a god to earth.",
+    "story": "Ur-Nammu, founder of the Third Dynasty of Ur, began a vast stepped platform at Ur for the moon god Nanna, and his son completed it. Courts, storerooms and a long stairway faced with baked brick made the shrine the city's economic heart. Ziggurats were not halls for crowds but raised platforms for a god's house.",
+    "sensoryNote": "Sun on hot brick, the creak of baskets of earth, the smell of bitumen used as mortar.",
+    "evidence": "The partly restored ziggurat still stands at Ur in southern Iraq, with foundation deposits and inscribed bricks.",
+    "comparePrompt": "Egypt's pyramids had stood for centuries, and the Middle Kingdom was building new royal tombs at Dahshur and Lisht.",
+    "narration": "Around twenty-one hundred before the common era, the kings of Ur raised a great stepped ziggurat for the moon god Nanna.",
+    "plateSubject": "Stepped mudbrick ziggurat at Ur with a long central stairway and tiny figures carrying baskets",
+    "alt": "An illustration of the stepped ziggurat of Ur, with a stairway and workers carrying baskets of earth.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Ziggurat of Ur",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "British Museum collection",
+        "note": "Object background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-hammurabi-laws",
+    "year": -1754,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Hammurabi's Laws in Stone",
+    "hook": "Nearly three hundred rulings carved on a stone pillar, set up for anyone to see.",
+    "story": "Hammurabi of Babylon had his judgements carved on a tall diorite stele, with a relief of the king standing before the sun god Shamash. The laws cover debt, marriage, irrigation, wages and injury, and they set different penalties for different social ranks. They are not a modern code, but they show a state claiming to rule by written justice.",
+    "sensoryNote": "The grit of polished black stone under the hand, the smell of the river, a crowd hearing the carved rows read aloud.",
+    "evidence": "The stele itself, carried to Susa as war loot and now in the Louvre, plus clay copies of the laws from other cities.",
+    "comparePrompt": "In Egypt, royal decrees and tomb inscriptions settled disputes, with no published code of this kind.",
+    "narration": "Around seventeen fifty before the common era, King Hammurabi of Babylon had his laws carved on a stone pillar and set up in public.",
+    "plateSubject": "Tall dark stone stele carved with dense rows of wedge-shaped law text and a royal relief at the top",
+    "alt": "An illustration of a tall black stone pillar covered in carved cuneiform law text, with a relief of a king at the top.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Code of Hammurabi",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Hammurabi",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-ugarit-alphabet",
+    "year": -1400,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Ugarit's Short Alphabet",
+    "hook": "A port city writes its myths in about thirty wedges instead of hundreds of signs.",
+    "story": "Scribes at Ugarit on the Syrian coast used a system of roughly thirty wedge-shaped letters to write local myths and accounts, alongside the older syllabic script. The alphabet made writing quicker and far easier to learn. Its idea, if not its exact letters, travelled with traders and reshaped literacy across the Mediterranean.",
+    "sensoryNote": "Salt wind from the harbour, the tap of a stylus, jars of olive oil stacked by a warehouse door.",
+    "evidence": "Clay tablets in the Ugaritic alphabet, including the Baal cycle, found at Ras Shamra and now in Syrian and French museums.",
+    "comparePrompt": "In China, Shang diviners were cutting questions into turtle shells, a script that would grow into Chinese characters.",
+    "narration": "Around fourteen hundred before the common era, scribes at the port of Ugarit were writing in an alphabet of about thirty letters.",
+    "plateSubject": "Clay tablet with a short alphabetic text in wedge-shaped letters, beside a harbour storeroom of oil jars",
+    "alt": "An illustration of a clay tablet with short alphabetic wedge signs, next to stacked jars in a port storeroom.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Ugaritic alphabet",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Ugarit",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-phoenician-alphabet",
+    "year": -1050,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Phoenician Letters Go to Sea",
+    "hook": "Twenty-two letters, carried by traders, became the ancestor of many alphabets.",
+    "story": "After the collapse of the Bronze Age palaces, seafaring cities such as Tyre, Sidon and Byblos prospered. Their scribes used a compact alphabet of twenty-two consonants, written on papyrus and cut into stone. Because it was simple, it spread with Phoenician ships; Greek, Aramaic, Hebrew and eventually Latin scripts descend from it.",
+    "sensoryNote": "Resin and cedar sawdust in a harbour yard, ropes creaking, purple-stained cloth drying in the sun.",
+    "evidence": "Inscribed stone and bronze objects and later Aramaic and Greek inscriptions that show the letter forms changing over centuries.",
+    "comparePrompt": "In Greece, scribes soon adapted the Phoenician letters and added vowels, producing the Greek alphabet.",
+    "narration": "Around ten fifty before the common era, Phoenician traders were carrying a twenty-two letter alphabet across the Mediterranean.",
+    "plateSubject": "Phoenician merchant marking letters on a potsherd beside bolts of purple cloth and cedar planks",
+    "alt": "An illustration of a Phoenician merchant writing letters on a broken pot, with purple cloth and cedar wood nearby.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Phoenician alphabet",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "British Museum collection",
+        "note": "Object background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-nineveh-assyrian-capital",
+    "year": -700,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Nineveh, City of the Assyrian King",
+    "hook": "Assyria's kings moved whole populations and carved their victories on palace walls.",
+    "story": "Under kings such as Sennacherib and Ashurbanipal, Nineveh on the Tigris became the centre of an empire reaching from Egypt to Iran. Its palace reliefs show sieges, tribute bearers and royal lion hunts. Deporting conquered peoples and demanding tribute held the empire together, and made Assyria feared across the Near East.",
+    "sensoryNote": "Lions roaring in a royal park, dust from a chariot yard, the smell of bitumen and roasting meat in a palace kitchen.",
+    "evidence": "Palace reliefs, clay prism annals and the excavated mound of Kuyunjik at Mosul, with finds in the British Museum and the Louvre.",
+    "comparePrompt": "In Greece, the poet Hesiod was writing about gods and farming while Assyrian armies campaigned in the Levant.",
+    "narration": "Around seven hundred before the common era, the Assyrian king Sennacherib made Nineveh the capital of a vast empire.",
+    "plateSubject": "Assyrian palace relief panel showing a chariot and lion hunt, with carved stone walls behind",
+    "alt": "An illustration of an Assyrian palace wall relief showing a royal chariot and a lion hunt.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Nineveh",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "British Museum collection",
+        "note": "Relief background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-library-ashurbanipal",
+    "year": -650,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Ashurbanipal's Tablet Library",
+    "hook": "A king collects thousands of clay books, including the world's oldest long poem.",
+    "story": "Ashurbanipal gathered tablets at Nineveh on medicine, astronomy, divination and literature, including the Epic of Gilgamesh. When the city fell, the burning palace baked the tablets instead of destroying them, preserving them for excavators in the nineteenth century. Much of what we know of Mesopotamian myth and scholarship comes from this one ruined library.",
+    "sensoryNote": "Cool dark storerooms, rows of clay tablets in baskets, the dry smell of dust and old mudbrick.",
+    "evidence": "Tens of thousands of tablet fragments from Nineveh, now mostly in the British Museum, many still being joined and read.",
+    "comparePrompt": "In Egypt, the library of Alexandria would not be founded for another three centuries, under the Ptolemies.",
+    "narration": "Around six fifty before the common era, King Ashurbanipal gathered thousands of clay tablets into a library at Nineveh.",
+    "plateSubject": "Rows of clay tablets in woven baskets on a storeroom shelf, lit by a small oil lamp",
+    "alt": "An illustration of clay tablets stored in baskets on shelves in a dim palace room lit by an oil lamp.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Library of Ashurbanipal",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "British Museum collection",
+        "note": "Tablet background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-babylon-nebuchadnezzar",
+    "year": -600,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Babylon Under Nebuchadnezzar",
+    "hook": "A vast walled city with a blue-glazed gate and a processional street of lions.",
+    "story": "Nebuchadnezzar the Second rebuilt Babylon on a grand scale, with thick double walls, a palace, temples and the Ishtar Gate faced in coloured glazed brick. He deported craftsmen and scholars from Judah, and Babylonian astronomers kept careful records of the night sky. The city became the largest in the world and a byword for wealth.",
+    "sensoryNote": "Lapis-blue brick in sunlight, the drum and flute of a procession, river water and bitumen in the air.",
+    "evidence": "The Ishtar Gate and Processional Way rebuilt in Berlin's Pergamon Museum, plus thousands of clay tablets and foundations in Iraq.",
+    "comparePrompt": "In China, the Zhou capital was losing authority as rival states competed in the Spring and Autumn period.",
+    "narration": "Around six hundred before the common era, King Nebuchadnezzar rebuilt Babylon with great walls and a gate of blue glazed brick.",
+    "plateSubject": "Blue glazed brick gate decorated with rows of lions and bulls, seen from a paved processional street",
+    "alt": "An illustration of a bright blue glazed city gate decorated with lions, standing over a paved street.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Ishtar Gate",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-cyrus-foundation-cylinder",
+    "year": -539,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Cyrus Takes Babylon",
+    "hook": "A Persian king enters Babylon and has his conquest announced on a clay cylinder.",
+    "story": "Cyrus the Great defeated the Neo-Babylonian empire and took Babylon, presenting himself as a restorer of temples and local customs. A clay cylinder records his claims and his return of displaced people to their homes. The Persian empire that followed was the largest the world had yet seen, run through provinces and local officials.",
+    "sensoryNote": "Reeds and river water at a city gate, the smell of dates and sheep, crowds watching a foreign king's officials.",
+    "evidence": "The Cyrus Cylinder in the British Museum, plus Persian palace reliefs at Pasargadae and Babylonian administrative tablets.",
+    "comparePrompt": "In Greece, Athens was moving towards democracy after the reforms of Cleisthenes a few decades earlier.",
+    "narration": "In five thirty-nine before the common era, the Persian king Cyrus took Babylon and recorded his conquest on a clay cylinder.",
+    "plateSubject": "Barrel-shaped clay cylinder densely covered in cuneiform, resting on a stone ledge",
+    "alt": "An illustration of a barrel-shaped clay cylinder covered in cuneiform writing.",
+    "references": [
+      {
+        "label": "British Museum collection",
+        "note": "Cylinder background, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Cyrus Cylinder",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-behistun-inscription",
+    "year": -520,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Darius Carves a Mountain Face",
+    "hook": "Three languages carved high on a cliff gave scholars the key to cuneiform.",
+    "story": "Darius the First had his achievements cut into a limestone cliff at Behistun above a road, in Old Persian, Elamite and Babylonian. The parallel texts let nineteenth-century scholars decipher cuneiform, opening thousands of Mesopotamian tablets. It is a monument to royal self-promotion that accidentally became a dictionary.",
+    "sensoryNote": "Heat on limestone, wind at the cliff edge, the faint tap of masons working from a rope scaffold.",
+    "evidence": "The carved relief and inscriptions at Behistun in western Iran, still in place and listed as a UNESCO World Heritage site.",
+    "comparePrompt": "In India, the Mauryan empire was forming, and its stone edicts would soon be carved in a different script.",
+    "narration": "Around five hundred and twenty before the common era, King Darius had a long inscription carved on a cliff in three languages.",
+    "plateSubject": "High limestone cliff face with a royal relief and dense panels of carved cuneiform inscriptions",
+    "alt": "An illustration of a cliff face carved with a king's relief and long panels of cuneiform text.",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Behistun Inscription",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-darius-royal-road",
+    "year": -500,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "The Royal Road of Persia",
+    "hook": "Couriers on a road of relay stations could carry a message across an empire.",
+    "story": "The Achaemenid kings built and maintained a road from Sardis in western Anatolia to Susa, with relay stations and fresh horses. Greek writers admired the speed of the royal post. Roads, a common coinage and shared weights helped taxes, troops and trade move across a landmass of many languages.",
+    "sensoryNote": "Hooves on packed earth, dust hanging in afternoon light, the smell of horse sweat and leather at a relay station.",
+    "evidence": "Traces of the road, Persian coins and weights, and Greek accounts such as those of Herodotus, written from outside the empire.",
+    "comparePrompt": "In Greece, Athens and Sparta were building rival alliances, and conflict with Persia was about to begin.",
+    "narration": "Around five hundred before the common era, Persian kings ran a road with relay stations from the Aegean coast to Susa.",
+    "plateSubject": "Mudbrick relay station on a dusty road, with a rider handing a sealed message to a groom and fresh horses",
+    "alt": "An illustration of a rider passing a sealed message to a groom at a roadside station with fresh horses.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Royal Road",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Achaemenian dynasty",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-petra-nabataean",
+    "year": -312,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "Petra, City in the Cliffs",
+    "hook": "A trading city carves its tombs and halls directly into red sandstone.",
+    "story": "The Nabataeans, desert traders who controlled routes for incense and spices, built their capital at Petra in a basin reached through a narrow gorge. They cut tombs and halls into the rock and managed flash floods with cisterns and channels. Petra shows a desert people turning scarce water into wealth and architecture.",
+    "sensoryNote": "Cool shade in the gorge, water running along a stone channel, the smell of dust and goats.",
+    "evidence": "Rock-cut facades, water channels and inscriptions at Petra in Jordan, listed as a UNESCO World Heritage site.",
+    "comparePrompt": "In China, the state of Qin was expanding under Shang Yang's reforms, laying the ground for unification.",
+    "narration": "Around three hundred and twelve before the common era, Nabataean traders carved a desert capital into the sandstone cliffs at Petra.",
+    "plateSubject": "Narrow sandstone gorge opening onto a rock-cut tomb facade with columns and a water channel",
+    "alt": "An illustration of a narrow red rock gorge opening onto a carved stone tomb facade with columns.",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Petra",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-sassanian-empire",
+    "year": 224,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "The Sasanians Take Persia",
+    "hook": "A new Persian dynasty makes an ancient faith the religion of an empire.",
+    "story": "Ardashir the First overthrew the last Parthian king and founded the Sasanian empire, recentralising power and promoting Zoroastrian fire temples. His successors fought Rome and later Byzantium for centuries along the frontier. Sasanian art, coinage and administration influenced both their neighbours and, later, early Islamic states.",
+    "sensoryNote": "Smoke rising from a fire altar, the ring of a minting hammer, the smell of cedar and horse in a courtyard.",
+    "evidence": "Silver drachms with ruler portraits, rock reliefs in Fars province, and fire temples such as those near Firuzabad.",
+    "comparePrompt": "In Rome, the empire was emerging from a chaotic third-century crisis under a series of soldier emperors.",
+    "narration": "In two twenty-four of the common era, Ardashir overthrew the Parthian king and founded the Sasanian empire of Persia.",
+    "plateSubject": "Sasanian silver coin showing a crowned king's profile on one side, beside a smoking fire altar",
+    "alt": "An illustration of a Sasanian silver coin with a crowned royal profile, next to a smoking fire altar.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Sasanian Empire",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "British Museum collection",
+        "note": "Coin background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "was-ctesiphon-taq-kisra",
+    "year": 400,
+    "timeHorizon": "past",
+    "region": "west-asia",
+    "title": "The Arch at Ctesiphon",
+    "hook": "A single brick arch spans nearly twenty-five metres without any centring frame.",
+    "story": "Sasanian kings built a palace at Ctesiphon on the Tigris whose great vault, the Taq Kasra, still stands as the largest single-span brick arch of antiquity. It probably dates to somewhere between the third and sixth centuries, so its exact builder is uncertain. The arch shows engineers working at the limit of brick construction.",
+    "sensoryNote": "Echoes under a huge vault, cool air inside, dust and river smell from the Tigris outside.",
+    "evidence": "The surviving vault at Ctesiphon in Iraq, its brickwork still visible despite damage over the centuries.",
+    "comparePrompt": "In China, the Northern Wei were carving cave temples at Yungang, and Buddhism was spreading across East Asia.",
+    "narration": "Around four hundred of the common era, Sasanian builders at Ctesiphon raised a vast brick arch that still stands today.",
+    "plateSubject": "Enormous brick arch vault of a ruined palace hall, with a tiny figure standing beneath it",
+    "alt": "An illustration of a huge brick arch vault in a ruined palace, with a small figure standing underneath.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Taq Kasra",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Ctesiphon",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-great-pyramid-giza",
+    "year": -2560,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "The Great Pyramid Rises",
+    "hook": "Millions of limestone blocks, hauled by organised crews, form a tomb visible for miles.",
+    "story": "Egyptian crews built the tomb of Khufu at Giza from local limestone and granite brought up the Nile. Workers lived in barracks and were fed bread and beer, as excavation of their settlement shows. The pyramid was the tallest structure made by humans for thousands of years, a feat of logistics as much as of faith.",
+    "sensoryNote": "Grit underfoot, the chant of hauling gangs, the smell of bread baking for workers and dust in strong sun.",
+    "evidence": "The pyramid itself, the workers' settlement and bakeries at Giza, and inscriptions in the relieving chambers above the burial room.",
+    "comparePrompt": "In Mesopotamia, cities such as Ur were already walled, and writing on clay was a few centuries old.",
+    "narration": "Around twenty-five sixty before the common era, Egyptian workers completed the Great Pyramid of Khufu at Giza.",
+    "plateSubject": "Great Pyramid of Giza with a long ramp, teams hauling a stone block on a sledge, and a small camp below",
+    "alt": "An illustration of the Great Pyramid with workers dragging a stone block up a ramp past a camp.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Great Pyramid of Giza",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Pyramids of Giza",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-minoan-knossos",
+    "year": -1900,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Palaces of Minoan Crete",
+    "hook": "A sprawling palace with drains, storerooms and painted walls rises on Crete.",
+    "story": "At Knossos and other Cretan sites, large multi-roomed buildings appeared with paved courts, storerooms of oil jars and clay drainage pipes. Their painted frescoes show bulls, plants and processions. The Minoans traded widely across the eastern Mediterranean, and their script, Linear A, still cannot be read.",
+    "sensoryNote": "Cool shaded corridors, olive oil and wet clay, the sound of water running in a stone drain.",
+    "evidence": "Excavated palace remains at Knossos, Phaistos and Zakros, fresco fragments, and clay tablets in Linear A and Linear B.",
+    "comparePrompt": "In Mesopotamia, Babylon was rising to power, and Babylonian scribes were copying law and literature.",
+    "narration": "Around nineteen hundred before the common era, large painted palaces were being built on the island of Crete.",
+    "plateSubject": "Minoan palace courtyard with a fresco of charging bulls, tall oil jars and a stone drainage channel",
+    "alt": "An illustration of a Minoan palace courtyard with a bull fresco, storage jars and a stone drain.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Knossos",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "British Museum collection",
+        "note": "Object background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-mycenaean-palaces",
+    "year": -1350,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Mycenae and Its Gold",
+    "hook": "Shaft graves full of gold masks reveal a warrior elite on mainland Greece.",
+    "story": "Mycenaean rulers built fortified palaces on hilltops, kept records in an early form of Greek written in Linear B, and traded olive oil and pottery across the Mediterranean. Their graves held gold masks, daggers and amber from the north. For a few centuries they were the dominant power in the Aegean, before their palaces burned.",
+    "sensoryNote": "Cyclopean stone walls in heat, bronze striking bronze in a courtyard, the smell of olive oil in storage jars.",
+    "evidence": "The Lion Gate and shaft graves at Mycenae, Linear B tablets from Pylos and Knossos, and grave goods in Athens museums.",
+    "comparePrompt": "In Egypt, the New Kingdom was at its height, with pharaohs building temples at Luxor and Thebes.",
+    "narration": "Around thirteen fifty before the common era, fortified palaces at Mycenae dominated the Greek mainland.",
+    "plateSubject": "Cyclopean stone gateway with two carved lions above it, and a gold death mask in the foreground",
+    "alt": "An illustration of the Lion Gate at Mycenae with massive stone blocks and a gold mask in the foreground.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Mycenae",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Mycenaean civilization",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-bronze-age-collapse",
+    "year": -1177,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "The Bronze Age Collapse",
+    "hook": "Within a generation, most palaces of the eastern Mediterranean were burned.",
+    "story": "Around twelve hundred before the common era, cities from Mycenae to Ugarit were destroyed or abandoned, trade networks broke, and writing disappeared in Greece for centuries. Causes are still debated: raiders remembered as the Sea Peoples, drought, earthquakes, and systems too tightly linked to absorb shocks. Whatever the mix, a connected world fell apart quickly.",
+    "sensoryNote": "Smoke over a ruined gate, silence where a harbour market stood, ash on the floor of a storeroom.",
+    "evidence": "Destruction layers at Ugarit, Hattusa and Mycenae, Egyptian records of Sea Peoples, and letters begging for grain shipments.",
+    "comparePrompt": "In China, the Shang dynasty was at its height, casting bronze vessels and divining with oracle bones.",
+    "narration": "Around eleven seventy-seven before the common era, a wave of destruction ended the palace societies of the eastern Mediterranean.",
+    "plateSubject": "Burned palace gate with smoke rising, fallen stone blocks and abandoned carts in a harbour town",
+    "alt": "An illustration of a ruined palace gate with smoke rising over an abandoned harbour town.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Late Bronze Age collapse",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Sea People",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-first-olympiad",
+    "year": -776,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "The First Olympic Games",
+    "hook": "A foot race at Olympia becomes the date Greeks count their years by.",
+    "story": "Greeks later dated their history from the first Olympic festival, traditionally placed in 776 BCE and held at Olympia for Zeus. Athletes competed in running, wrestling and other events, and wars could pause for the games. The site's votive bronzes and stadium earthworks survive. The games were religious as much as athletic.",
+    "sensoryNote": "Dust and sweat in the stadium, the smell of roasting meat at an altar, a crowd shouting a victor's name.",
+    "evidence": "Votive bronze figurines, tripods and inscribed victor lists from Olympia, plus the stadium and altar foundations.",
+    "comparePrompt": "In West Asia, Assyrian kings were expanding their territory while Phoenician ships crossed the Mediterranean.",
+    "narration": "In seven seventy-six before the common era, the first Olympic festival was held at Olympia in Greece.",
+    "plateSubject": "Barefoot runners sprinting in a dusty stadium before spectators on a grassy embankment",
+    "alt": "An illustration of runners racing in a dusty ancient stadium watched by spectators on a grassy bank.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Ancient Olympic Games",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "British Museum collection",
+        "note": "Object background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-parthenon",
+    "year": -447,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "The Parthenon on the Acropolis",
+    "hook": "Athens rebuilds its temple with marble, sculpture and money from an alliance.",
+    "story": "After the Persian invasions, Athens used funds from its alliance to rebuild the Acropolis, including the Parthenon for Athena. Its sculpted frieze and pediments show gods, processions and myths at life size. The building was a statement of imperial confidence, and its sculpture is now divided between Athens and the British Museum.",
+    "sensoryNote": "Marble dust and chisels, the smell of cedar scaffolding, a view of rooftops and hills from the rock.",
+    "evidence": "The temple itself, the Parthenon sculptures, building accounts inscribed on stone, and decades of excavation on the Acropolis.",
+    "comparePrompt": "In Persia, Persepolis was being built, and its reliefs show tribute bearers arriving from across the empire.",
+    "narration": "From four forty-seven before the common era, Athenians built the Parthenon on the Acropolis.",
+    "plateSubject": "Parthenon columns under construction with wooden scaffolding and masons carving a marble block",
+    "alt": "An illustration of the Parthenon being built, with scaffolding around marble columns and masons at work.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Parthenon",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "British Museum collection",
+        "note": "Sculpture background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-athenian-drama",
+    "year": -430,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Tragedy at the Theatre of Dionysus",
+    "hook": "Thousands of Athenians watch plays about war, grief and the limits of power.",
+    "story": "Athenian festivals staged tragedies and comedies in a hillside theatre, with masked actors, a chorus and prize competitions. Playwrights such as Aeschylus, Sophocles and Euripides wrote for a city at war, and their plays survive as the oldest complete dramas in the world. Theatre here was civic, religious and fiercely competitive.",
+    "sensoryNote": "Sun on stone seats, the smell of wine and sweat in a crowd, a flute playing under the spoken lines.",
+    "evidence": "Complete play texts copied by later scribes, vase paintings of actors, and the stone theatre and sanctuary in Athens.",
+    "comparePrompt": "In China, the Warring States period was under way, and thinkers were debating how to govern a divided land.",
+    "narration": "Around four thirty before the common era, Athenian audiences watched tragedies performed at the festival of Dionysus.",
+    "plateSubject": "Masked actor on a stone stage before a hillside audience, with a chorus and flute player",
+    "alt": "An illustration of a masked actor performing on a stone stage before a seated hillside audience.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Theatre of Dionysus",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Greek theatre",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-socrates-trial",
+    "year": -399,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "The Trial of Socrates",
+    "hook": "An old philosopher is condemned to death by a jury of his fellow citizens.",
+    "story": "Socrates was tried in Athens on charges of impiety and of corrupting the young, and a large citizen jury found him guilty. He refused to propose exile and was executed by drinking hemlock. His student Plato wrote dialogues that shaped philosophy for millennia, though Socrates himself left no writings behind.",
+    "sensoryNote": "A crowded open-air court, the murmur of hundreds of jurors, warm stone and the smell of the city in summer.",
+    "evidence": "Plato's Apology and other dialogues, later biographies, and no contemporary inscription recording the trial itself.",
+    "comparePrompt": "In China, the philosopher Confucius had died a century earlier, and his students were gathering his sayings.",
+    "narration": "In three ninety-nine before the common era, an Athenian jury condemned the philosopher Socrates to death.",
+    "plateSubject": "Bearded philosopher standing before a crowd of seated jurors in an open-air Athenian court",
+    "alt": "An illustration of a bearded philosopher speaking before a crowd of seated jurors in an open-air court.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Socrates",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Socrates",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-alexandria-founding",
+    "year": -331,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Alexander Founds Alexandria",
+    "hook": "A Greek-speaking city on the Nile becomes a hub of scholarship and trade.",
+    "story": "Alexander the Great founded a city on the Egyptian coast, and his successors, the Ptolemies, made it a capital with a famous library and a lighthouse. Greek, Egyptian and other traditions met there, and scholars working in the city estimated the size of the earth. Alexandria linked the Mediterranean to the Nile and to Indian Ocean trade.",
+    "sensoryNote": "Sea wind off a flat coast, papyrus and ink in a study, the smell of fish and grain at the harbour.",
+    "evidence": "City remains beneath modern Alexandria and in the harbour, papyri from Egypt, and later accounts of the library.",
+    "comparePrompt": "In China, the state of Qin was conquering its rivals, and unification came a decade later.",
+    "narration": "In three thirty-one before the common era, Alexander founded the city of Alexandria on the coast of Egypt.",
+    "plateSubject": "Newly laid out Greek street grid beside the Nile delta, with a lighthouse tower and harbour ships",
+    "alt": "An illustration of a new coastal city with a grid of streets, a tall lighthouse and ships in the harbour.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Alexandria",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Alexandria",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-rome-destroys-carthage",
+    "year": -146,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Rome Destroys Carthage",
+    "hook": "After three long wars, Rome razes its greatest rival and takes the inland sea.",
+    "story": "Roman armies ended the Third Punic War by storming Carthage, killing or enslaving its people and demolishing the city. Rome destroyed Corinth in the same year, showing its new dominance of the Mediterranean. The site was later rebuilt as a Roman colony, and the story that the ground was sown with salt is a modern embellishment.",
+    "sensoryNote": "Smoke over a breached wall, shouting in a besieged harbour, salt and tar and burning timber.",
+    "evidence": "Destruction layers at Carthage, Roman and Greek accounts of the siege, and later Roman rebuilding on the same site.",
+    "comparePrompt": "In China, Han armies were fighting the Xiongnu on the northern frontier and pushing into Central Asia.",
+    "narration": "In one forty-six before the common era, Roman legions destroyed the city of Carthage after a long siege.",
+    "plateSubject": "Roman legionaries advancing through a breached city wall with smoke and a harbour beyond",
+    "alt": "An illustration of Roman soldiers advancing through a broken city wall with smoke and a harbour behind.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Third Punic War",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Carthage",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-augustus-principate",
+    "year": -27,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Augustus and the Principate",
+    "hook": "A victor of civil war keeps the republic's forms and takes most of its power.",
+    "story": "Octavian, having defeated Antony and Cleopatra, accepted the name Augustus and a bundle of powers from the Senate. He kept republican offices and elections while commanding the armies and the provinces that paid for them. His settlement ended a century of civil war and set the shape of the Roman empire for centuries.",
+    "sensoryNote": "Incense at an altar, the noise of a crowded forum, marble bright with fresh paint.",
+    "evidence": "Coins with Augustus's portrait, his own account of his deeds copied on stone, and buildings he restored in Rome.",
+    "comparePrompt": "In China, the Han dynasty was in its long decline, and a usurper would take the throne a few decades later.",
+    "narration": "In twenty-seven before the common era, Octavian took the name Augustus and became the first Roman emperor.",
+    "plateSubject": "Roman statesman in a toga receiving a laurel wreath in a marble hall before senators",
+    "alt": "An illustration of a Roman leader in a toga receiving a laurel wreath before seated senators.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Augustus",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "British Museum collection",
+        "note": "Coin background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-jerusalem-temple-destruction",
+    "year": 70,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "The Temple in Jerusalem Falls",
+    "hook": "Roman troops burn the temple, and a religion reorganises around text and prayer.",
+    "story": "During a Jewish revolt, Roman legions under Titus captured Jerusalem and destroyed the temple, ending sacrifice at its altar. The loss pushed Judaism to centre on scripture, prayer and synagogue life. Decades later the Romans built a new city on the site. The historian Josephus, who lived through the war, left accounts that survive.",
+    "sensoryNote": "Fire and smoke over a walled city, the crash of falling stone, the smell of burning timber and vinegar.",
+    "evidence": "Ruins and inscriptions in Jerusalem, coins struck by the rebels, the histories of Josephus, and the Arch of Titus in Rome.",
+    "comparePrompt": "In China, the Han capital at Luoyang was prospering, and Buddhism was spreading among merchants.",
+    "narration": "In seventy of the common era, Roman legions destroyed the temple in Jerusalem during a Jewish revolt.",
+    "plateSubject": "Temple Mount with smoke rising above a stone wall as Roman soldiers advance with a siege ramp",
+    "alt": "An illustration of smoke rising over the walls of Jerusalem as Roman soldiers advance with siege equipment.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Siege of Jerusalem (70 CE)",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Jerusalem",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-pompeii-eruption",
+    "year": 79,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Pompeii Under the Ash",
+    "hook": "A volcanic eruption buries a Roman town and freezes a day of ordinary life.",
+    "story": "Vesuvius erupted in 79 CE, burying Pompeii and Herculaneum in ash and hot gas. Plaster casts of the dead, loaves in ovens, election notices and painted walls reveal daily life in unusual detail. The towns lay abandoned for centuries before excavation began, and they became a foundation of Roman archaeology.",
+    "sensoryNote": "Pumice underfoot, a low roar, then silence and the smell of sulphur and scorched bread.",
+    "evidence": "Excavated streets, frescoes, graffiti and plaster casts at Pompeii and Herculaneum, plus Pliny's letters describing the eruption.",
+    "comparePrompt": "In China, the Han dynasty was in its later years, and paper was being made at the imperial court.",
+    "narration": "In seventy-nine of the common era, the eruption of Mount Vesuvius buried the Roman town of Pompeii.",
+    "plateSubject": "Roman street with a bakery oven, painted wall and falling ash, and Mount Vesuvius smoking behind",
+    "alt": "An illustration of a Roman street with a bakery, painted walls and ash falling beneath a smoking volcano.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Pompeii",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-colosseum-inauguration",
+    "year": 80,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "The Colosseum Opens",
+    "hook": "A concrete and stone arena holds tens of thousands for games and public spectacles.",
+    "story": "The Flavian emperors built a huge amphitheatre on the site of Nero's private lake, and Titus opened it with a hundred days of games. Its concrete vaults and numbered entrances managed the crowds, and the arena could reportedly be flooded for mock sea battles. The building shows Roman engineering serving public entertainment.",
+    "sensoryNote": "A roaring crowd, sand and sweat, the smell of animals and oiled stone in the shade of the arcades.",
+    "evidence": "The standing amphitheatre in Rome, seating inscriptions, gladiator graffiti and the excavated underground chambers.",
+    "comparePrompt": "In Central America, Maya cities were raising carved stone monuments recording their rulers and their dates.",
+    "narration": "In eighty of the common era, the emperor Titus opened the great amphitheatre in Rome with a hundred days of games.",
+    "plateSubject": "Interior of a vast stone amphitheatre with tiered seats full of spectators and a sand arena below",
+    "alt": "An illustration of the inside of a huge Roman amphitheatre, with tiered seats crowded with spectators.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Colosseum",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-constantine-milan",
+    "year": 313,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "Constantine and the Christians",
+    "hook": "An emperor ends persecution and begins to favour a once-minor faith.",
+    "story": "Constantine and Licinius agreed at Milan that Christians could worship freely and that confiscated property should be returned. Constantine later granted the church privileges and convened its councils. Christianity grew from a scattered minority into the religion of the empire's elite within a century, changing art, law and public life.",
+    "sensoryNote": "Oil lamps in a house church, the scratch of a scribe, incense and wet plaster in a newly decorated hall.",
+    "evidence": "Imperial letters preserved by Christian writers, coins with Christian symbols, and early churches such as the Lateran basilica.",
+    "comparePrompt": "In China, the Western Jin dynasty was collapsing in the north, and rival states were taking its place.",
+    "narration": "In three thirteen of the common era, the emperor Constantine ended the persecution of Christians in the Roman empire.",
+    "plateSubject": "Roman emperor seated with bishops in a lamp-lit hall, with a scribe writing on a scroll",
+    "alt": "An illustration of a Roman emperor seated with bishops in a lamp-lit hall while a scribe writes.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Edict of Milan",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Constantine I",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-constantinople-founded",
+    "year": 330,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "A New Capital on the Bosporus",
+    "hook": "Constantine rebuilds a Greek port as a Christian capital, and it lasts a thousand years.",
+    "story": "Constantine made the old city of Byzantium into Constantinople, with walls, a hippodrome, churches and a senate of its own. Sitting where Europe meets Asia, it controlled trade and the grain route from the Black Sea. The city became the capital of the eastern empire and outlasted Rome's western provinces by many centuries.",
+    "sensoryNote": "Gulls over a harbour, bells and chanted liturgy, the smell of fish and new mortar on a building site.",
+    "evidence": "Fragments of Constantine's forum and column, the later city walls, and churches such as Hagia Sophia on the same site.",
+    "comparePrompt": "In the Americas, Teotihuacan was the largest city in its region, with pyramids and grid-planned streets.",
+    "narration": "In three thirty of the common era, Constantine dedicated a new capital on the Bosporus and named it Constantinople.",
+    "plateSubject": "Walled harbour city on a strait with a columned forum, a hippodrome and ships at anchor",
+    "alt": "An illustration of a walled harbour city on a strait, with a columned square, a racecourse and ships.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Constantinople",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Constantinople",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "med-western-empire-ends",
+    "year": 476,
+    "timeHorizon": "past",
+    "region": "mediterranean",
+    "title": "The Western Empire Ends",
+    "hook": "A boy emperor is deposed, and nobody bothers to appoint another in the west.",
+    "story": "Odoacer, a Germanic commander, removed the young emperor Romulus Augustulus and sent the imperial regalia to Constantinople. The senate in Rome declared that one emperor was enough. Historians once called this the fall of Rome, but the western provinces had already passed to kingdoms, and Roman law and the church continued.",
+    "sensoryNote": "An emptied palace hall, wind in broken colonnades, the smell of hay where soldiers' horses are stabled.",
+    "evidence": "Coins and law codes from the period, letters of Roman officials, and histories written later in Constantinople.",
+    "comparePrompt": "In China, the Northern Wei ruled the north and Buddhism was spreading, while the south had separate dynasties.",
+    "narration": "In four seventy-six of the common era, the last western Roman emperor was removed and no successor was appointed.",
+    "plateSubject": "Empty Roman palace hall with a broken colonnade and a soldier's horse standing in the shadows",
+    "alt": "An illustration of an empty Roman palace hall with a broken colonnade and a horse standing in shadow.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Fall of the Western Roman Empire",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Odoacer",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-yellow-river-farming",
+    "year": -3000,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Farming Villages on the Yellow River",
+    "hook": "Millet farmers in painted-pottery villages lay a base for later Chinese states.",
+    "story": "Neolithic communities along the Yellow River grew millet, kept pigs and dogs, lived in sunken round houses and buried their dead in cemeteries. Their painted pottery, with swirling red and black designs, is the earliest widespread art tradition in the region. These villages fed the growth of the first states further east.",
+    "sensoryNote": "Dry loess dust, smoke from a hearth in a sunken house, the smell of millet boiling in a clay pot.",
+    "evidence": "Painted pottery, stone tools and house foundations from Yangshao sites such as Banpo, held in Chinese museums.",
+    "comparePrompt": "In Mesopotamia, cities such as Uruk were already walled, and writing was appearing on clay tablets.",
+    "narration": "Around three thousand before the common era, farming villages along the Yellow River were making painted pottery.",
+    "plateSubject": "Sunken round house with a thatched roof beside fields of millet and a painted pottery jar",
+    "alt": "An illustration of a sunken thatched house beside millet fields with a red and black painted pot.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Yangshao culture",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Yangshao culture",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-erlitou-bronze",
+    "year": -1700,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Bronze Casting at Erlitou",
+    "hook": "Craftsmen cast bronze vessels in piece moulds at a large early walled city.",
+    "story": "At Erlitou in Henan, excavators found a large walled settlement with a palace compound, workshops and bronze foundries. Casting in ceramic piece moulds, a technique that stayed distinctively Chinese, produced ritual vessels and weapons. Some scholars connect the site with the Xia dynasty, though that identification remains debated.",
+    "sensoryNote": "Heat from a furnace, the hiss of molten bronze, acrid smoke and the tap of stone moulds being fitted.",
+    "evidence": "Palace foundations, bronze workshop remains and cast vessels from Erlitou, alongside much later written lists of kings.",
+    "comparePrompt": "In Egypt, the Middle Kingdom was in its final decades, and Hyksos rulers were gaining power in the delta.",
+    "narration": "Around seventeen hundred before the common era, a large settlement at Erlitou was casting bronze vessels in moulds.",
+    "plateSubject": "Bronze foundry with a clay piece mould being filled with molten metal beside a palace courtyard",
+    "alt": "An illustration of a bronze foundry, with a craftsman pouring molten metal into a clay mould.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Erlitou culture",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Erlitou",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-shang-oracle-bones",
+    "year": -1250,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Questions on Oracle Bones",
+    "hook": "Diviners heat turtle shells and read the cracks to answer the king's questions.",
+    "story": "Shang kings asked about harvests, childbirth, weather and war by heating bone or shell until it cracked, then reading the pattern. The questions and answers were carved beside the cracks. These inscriptions are the earliest substantial body of Chinese writing, and they let historians check much later lists of kings.",
+    "sensoryNote": "The pop of heated bone, a burning smell, a bronze workshop nearby, courtiers waiting in a courtyard.",
+    "evidence": "Thousands of inscribed oracle bones from Anyang, held in Chinese museums and other collections around the world.",
+    "comparePrompt": "In the eastern Mediterranean, palaces at Mycenae and Ugarit were at their height, trading across the sea.",
+    "narration": "Around twelve fifty before the common era, Shang diviners at Anyang carved questions into bone and shell.",
+    "plateSubject": "Diviner holding a heated turtle shell over a fire, with a brush and carved bone fragments nearby",
+    "alt": "An illustration of a diviner heating a turtle shell over a fire, with carved bone pieces beside him.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Oracle bone",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "British Museum collection",
+        "note": "Object background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-zhou-conquest",
+    "year": -1046,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "The Zhou Overthrow the Shang",
+    "hook": "A western state defeats the Shang and justifies it as a moral mandate.",
+    "story": "The Zhou, from the Wei valley, defeated the Shang at Muye and took their capital. To explain the change, Zhou writers argued that a ruler keeps power only while he governs well, an idea later called the Mandate of Heaven. Their dynasty lasted, at least in name, for about eight centuries.",
+    "sensoryNote": "Bronze bells in a courtyard, dust from an army road, wine poured out in a ritual libation.",
+    "evidence": "Bronze vessels with long inscriptions, the Book of Documents and Book of Songs, and excavated Zhou cemeteries.",
+    "comparePrompt": "In the Mediterranean, the Bronze Age palaces had recently collapsed, and Phoenician traders were filling the gap.",
+    "narration": "In ten forty-six before the common era, the Zhou defeated the Shang at Muye and founded a new dynasty.",
+    "plateSubject": "Ritual bronze vessel with long inscription being lifted before an altar in a Zhou courtyard",
+    "alt": "An illustration of a Zhou ritual bronze vessel with an inscription, set before an altar in a courtyard.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Zhou dynasty",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Zhou dynasty",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-confucius-teaching",
+    "year": -500,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Confucius Teaches in Lu",
+    "hook": "A teacher with a few students says good government begins with character.",
+    "story": "Confucius, a minor official in the state of Lu, taught that rulers and officials should act with restraint, ritual and care for the people. He took students regardless of birth and wrote nothing himself; his sayings were gathered by followers after his death. His ideas shaped education and government across East Asia.",
+    "sensoryNote": "Bamboo slips and a brush, the murmur of recitation, a dusty courtyard and the smell of millet wine.",
+    "evidence": "Later texts of the Analects, bamboo and silk manuscripts, and the temple and tomb traditionally linked with him at Qufu.",
+    "comparePrompt": "In Greece, thinkers were asking similar questions, and Athens was experimenting with democracy.",
+    "narration": "Around five hundred before the common era, the teacher Confucius was gathering students in the state of Lu.",
+    "plateSubject": "Older teacher seated under a tree with bamboo slips on his lap and students listening",
+    "alt": "An illustration of an older teacher seated under a tree with bamboo writing slips, surrounded by students.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Confucius",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Confucius",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-warring-states",
+    "year": -400,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "The Warring States in China",
+    "hook": "Seven states fight for centuries, and the winner will remake the whole country.",
+    "story": "After the Zhou king lost real power, several large states competed with mass infantry armies, crossbows, cavalry and long walls. Rulers appointed salaried officials and taxed land directly. Philosophers argued about law, duty and human nature. The period was brutal and also one of the great ages of Chinese thought.",
+    "sensoryNote": "Dust and drums on a march, the creak of a crossbow, the smell of iron and horse in an army camp.",
+    "evidence": "Bronze weapons and crossbow fittings, traces of city walls, and texts such as the Analects surviving in later copies.",
+    "comparePrompt": "In the Mediterranean, Alexander's successors were fighting over a vast empire after his early death.",
+    "narration": "Around four hundred before the common era, seven large states were fighting for control of China.",
+    "plateSubject": "Infantry with crossbows and shields advancing towards an earthen city wall under dust",
+    "alt": "An illustration of soldiers with crossbows and shields advancing towards a rammed-earth city wall.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Warring States period",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Warring States",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-qin-unification",
+    "year": -221,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Qin Unites China",
+    "hook": "One king standardises script, weights, coins and cart axle widths across China.",
+    "story": "Ying Zheng of Qin defeated the last rival states and took the title First Emperor. His government standardised writing, weights, measures, coinage and the width of cart axles, and divided the land into commanderies. Harsh laws and forced labour provoked revolt soon after his death, but the unified state he created endured as an idea.",
+    "sensoryNote": "Carts rolling on a newly gauged road, the clink of standard weights, dust from an imperial progress.",
+    "evidence": "Bronze weights and measures inscribed with imperial edicts, coins, and the excavated Terracotta Army near his tomb.",
+    "comparePrompt": "In the Mediterranean, Rome and Carthage were preparing for a second war that would decide the western sea.",
+    "narration": "In two twenty-one before the common era, the king of Qin unified China and called himself the First Emperor.",
+    "plateSubject": "Inscribed bronze weight and a stack of standard coins on a table beside a sealed imperial edict",
+    "alt": "An illustration of an inscribed bronze weight, standard coins and a sealed imperial document on a table.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Qin Shi Huang",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "British Museum collection",
+        "note": "Object background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-great-wall-qin",
+    "year": -214,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Walls Across the Northern Frontier",
+    "hook": "Earth ramparts and garrisons are linked into one long northern defence line.",
+    "story": "The First Emperor sent generals north against the Xiongnu and joined older state walls into a long rammed-earth barrier. Soldiers, convicts and farmers built and manned it, and wooden documents record their rations and postings. The wall shows how far a state would go to control a frontier.",
+    "sensoryNote": "Cold wind on a rammed-earth rampart, the smell of damp clay, watch fires and the sound of a horn.",
+    "evidence": "Rammed-earth wall traces, garrison documents written on wood from frontier sites, and later rebuilt brick sections.",
+    "comparePrompt": "In Egypt, the Ptolemies ruled from Alexandria, and Greek was the language of its administration.",
+    "narration": "Around two fourteen before the common era, the Qin linked frontier walls into a long northern barrier.",
+    "plateSubject": "Rammed-earth wall under construction on a bare ridge, with workers carrying baskets of soil",
+    "alt": "An illustration of workers building a rammed-earth wall along a bare ridge, carrying baskets of soil.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Great Wall of China",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-zhang-qian-silk-road",
+    "year": -138,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Zhang Qian Crosses the Desert",
+    "hook": "An envoy's long journey opens regular trade between China and Central Asia.",
+    "story": "The Han emperor Wu sent Zhang Qian west to find allies against the Xiongnu. He was captured, escaped, and returned years later with news of kingdoms, horses and goods beyond the desert. His reports encouraged the trade routes later called the Silk Road, carrying silk west and horses, glass and ideas east.",
+    "sensoryNote": "Camels grumbling at a well, wind-driven sand, the smell of felt tents and dried mutton.",
+    "evidence": "Han documents on wood and silk from frontier garrisons, imported glass and coins, and the early Han histories.",
+    "comparePrompt": "In the Mediterranean, Rome was expanding, and the Greek kingdoms of the east were in their last generations.",
+    "narration": "In one thirty-eight before the common era, the Han envoy Zhang Qian set out west across the desert.",
+    "plateSubject": "Envoy in a felt coat beside two camels at a desert well, with dunes stretching behind",
+    "alt": "An illustration of an envoy with two camels at a desert well, with dunes stretching behind them.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Zhang Qian",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Silk Road",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-sima-qian-records",
+    "year": -94,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Sima Qian Writes History",
+    "hook": "A court official who chose disgrace over death completes a vast history.",
+    "story": "Sima Qian, an official of the Han court, finished a history of China from legendary times to his own day. He organised it in annals, tables and biographies, a shape that later dynastic histories copied. He wrote after accepting punishment rather than taking his own life, and his judgements of emperors were often sharp.",
+    "sensoryNote": "Bamboo slips unrolled across a desk, brush and ink, lamp smoke in a cold room.",
+    "evidence": "Later manuscript copies of the Records of the Grand Historian, and Han bamboo and silk documents from the same period.",
+    "comparePrompt": "In the Mediterranean, Roman armies were campaigning in the east, and the republic was sliding towards civil war.",
+    "narration": "Around ninety-four before the common era, the Han official Sima Qian completed a long history of China.",
+    "plateSubject": "Scholar writing with a brush beside tall stacks of bamboo slips and a smoking lamp",
+    "alt": "An illustration of a scholar writing with a brush beside stacks of bamboo slips and a smoking lamp.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Sima Qian",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Shiji",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-paper-cai-lun",
+    "year": 105,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Paper at the Han Court",
+    "hook": "A court official presents sheets of paper, and writing suddenly gets cheaper.",
+    "story": "Cai Lun, an official of the Han court, is credited with presenting a method for making paper from tree bark, hemp, rags and fishing nets. Cheap paper gradually replaced bamboo slips and silk for writing. The technique spread slowly across Asia and, many centuries later, reached Europe and the rest of the world.",
+    "sensoryNote": "Wet pulp on a bamboo screen, the slap of a wooden beater, the smell of damp fibre drying in the sun.",
+    "evidence": "Early paper fragments from Chinese sites and frontier garrisons, and later descriptions of the papermaking process.",
+    "comparePrompt": "In the Roman empire, Trajan was expanding into Dacia, and libraries still held papyrus rolls.",
+    "narration": "In one hundred and five of the common era, the Han official Cai Lun presented a method for making paper.",
+    "plateSubject": "Hands lifting a wet sheet of paper on a bamboo screen above a vat of pulp",
+    "alt": "An illustration of hands lifting a wet sheet of paper on a bamboo screen above a vat of pulp.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Cai Lun",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "British Museum collection",
+        "note": "Object background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-buddhism-arrives",
+    "year": 67,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Buddhism Reaches China",
+    "hook": "Monks and merchants carry an Indian religion along the trade roads to Luoyang.",
+    "story": "Buddhism, born in northern India, reached Han China through Central Asian trade routes. Tradition tells of an emperor's dream and of scriptures arriving at Luoyang on a white horse, where the first monastery was founded. The new faith grew slowly at first, then became one of the great shaping forces of Chinese art and thought.",
+    "sensoryNote": "Chanting in a foreign language, incense, camel bells in a courtyard, the smell of sandalwood.",
+    "evidence": "Early Buddhist bronzes and cave temples in China, Chinese translations of sutras, and the White Horse Temple site at Luoyang.",
+    "comparePrompt": "In the Mediterranean, Nero's reign was ending, and Roman rule in Judaea was moving towards open revolt.",
+    "narration": "Around sixty-seven of the common era, Buddhist monks and merchants brought their teaching to the Han capital.",
+    "plateSubject": "Monks unloading sutra bundles from a white horse in a temple courtyard with a small shrine",
+    "alt": "An illustration of monks unloading bundles of scriptures from a white horse in a temple courtyard.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Buddhism in China",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Buddhism",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-zhang-heng-seismoscope",
+    "year": 132,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Zhang Heng's Earthquake Detector",
+    "hook": "A bronze vessel with eight dragons drops a ball when the ground shakes far away.",
+    "story": "Zhang Heng, an astronomer at the Han court, built a device that reportedly detected earthquakes by releasing a bronze ball from one of eight dragon heads into the mouth of a toad below. Its internal mechanism is not fully understood. Court records say it once pointed to a quake that officials had not yet felt, though the account is hard to verify.",
+    "sensoryNote": "A bronze clang as a ball drops into a toad's mouth, cold metal, the quiet of a court observatory.",
+    "evidence": "Descriptions in the later Book of the Later Han, Han bronze casting techniques, and no surviving original device.",
+    "comparePrompt": "In the Roman empire, Hadrian was consolidating frontiers, and the empire was near its greatest extent.",
+    "narration": "In one thirty-two of the common era, the Han astronomer Zhang Heng built a device to detect distant earthquakes.",
+    "plateSubject": "Bronze vessel ringed by eight dragon heads with a bronze toad beneath, one ball falling",
+    "alt": "An illustration of a bronze vessel with eight dragon heads and a toad beneath it, catching a falling ball.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Zhang Heng",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — seismograph",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-han-falls",
+    "year": 220,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "The Han Dynasty Ends",
+    "hook": "A general's son takes the throne, and four centuries of Han rule close.",
+    "story": "After decades of court intrigue, peasant revolts and warlord power, the last Han emperor abdicated to Cao Pi, who founded the Wei dynasty. China then split into three rival states. The Han period had set lasting patterns in government, script and historical writing, and its name still means Chinese in several languages.",
+    "sensoryNote": "An emptied palace hall, horses in a courtyard, ash and the smell of rain on hot stone.",
+    "evidence": "Han coins, seals and wooden administrative documents, plus the later chronicles covering the Three Kingdoms period.",
+    "comparePrompt": "In the Roman empire, the Severan dynasty was collapsing into decades of military crisis.",
+    "narration": "In two twenty of the common era, the last Han emperor stepped down and China divided into three states.",
+    "plateSubject": "Emperor's empty throne in a Han palace hall with a folded silk robe beside it",
+    "alt": "An illustration of an empty imperial throne in a Han palace hall with a folded silk robe nearby.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — End of the Han dynasty",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Han dynasty",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-dunhuang-caves",
+    "year": 366,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "The Caves at Dunhuang",
+    "hook": "A monk cuts a shrine into a desert cliff, and hundreds of others follow.",
+    "story": "According to tradition, a monk had a vision at a cliff near Dunhuang and cut the first cave shrine there in 366. Over the following centuries patrons added painted caves with Buddhas, donors and scenes of daily life. A sealed library found there in 1900 held tens of thousands of manuscripts, including the earliest dated printed book.",
+    "sensoryNote": "Cool dark cave air, the smell of pigment and straw, wind over desert gravel outside.",
+    "evidence": "Painted caves and sculpture at Mogao near Dunhuang, and the sealed library's manuscripts, now dispersed among museums.",
+    "comparePrompt": "In the Mediterranean, the Roman empire was divided between east and west, and Christianity was spreading quickly.",
+    "narration": "In three sixty-six of the common era, the first painted cave shrine was cut into a cliff near Dunhuang.",
+    "plateSubject": "Monk with a chisel at a cave entrance in a desert cliff, painted figures visible inside",
+    "alt": "An illustration of a monk with a chisel at a cave opening in a cliff, with painted figures inside.",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Mogao Caves",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "eas-yungang-caves",
+    "year": 460,
+    "timeHorizon": "past",
+    "region": "east-asia",
+    "title": "Colossal Buddhas at Yungang",
+    "hook": "Giant stone Buddhas are cut from a cliff by order of a northern dynasty.",
+    "story": "The Northern Wei, a dynasty of Xianbei origin ruling northern China, sponsored enormous Buddha figures carved into sandstone cliffs at Yungang near their capital. The style blends Central Asian and Chinese forms. The caves show how a steppe dynasty used a foreign religion to justify its rule and unite a mixed population.",
+    "sensoryNote": "Grit and stone dust, wind in a cliff recess, the faint smell of incense before a huge carved face.",
+    "evidence": "The carved caves and colossal Buddha figures at Yungang in Shanxi, listed as a UNESCO World Heritage site.",
+    "comparePrompt": "In the Mediterranean, the western empire had just ended, and Germanic kingdoms were taking its place.",
+    "narration": "From four sixty of the common era, the Northern Wei carved colossal Buddhas into cliffs at Yungang.",
+    "plateSubject": "Colossal seated stone Buddha carved into a sandstone cliff, seen from below",
+    "alt": "An illustration of a colossal seated Buddha carved into a sandstone cliff, viewed from below.",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Yungang Grottoes",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-caral-sacred-city",
+    "year": -2600,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "Caral Rises in Peru",
+    "hook": "Stone platforms and sunken plazas rise in a coastal desert without any pottery.",
+    "story": "Caral, in a river valley on the Peruvian coast, grew into a city with large stone platform mounds, sunken circular plazas and residential districts. Its people traded coastal cotton and fish for highland goods, and built without pottery or writing. It is among the oldest known urban centres in the Americas.",
+    "sensoryNote": "Dry desert wind, the smell of fish and cotton, the sound of bone flutes and shell trumpets.",
+    "evidence": "Excavated platform mounds, stairways and a cache of bone flutes at Caral in the Supe valley, Peru.",
+    "comparePrompt": "In Egypt, the first pyramids were being built, and Mesopotamian cities already had writing.",
+    "narration": "Around twenty-six hundred before the common era, the city of Caral was rising in a desert valley in Peru.",
+    "plateSubject": "Stone platform mound with a broad staircase and a sunken circular plaza in dry desert",
+    "alt": "An illustration of a stone platform mound with a wide staircase and a sunken round plaza in desert.",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Caral",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-poverty-point-mounds",
+    "year": -1700,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "Earthworks at Poverty Point",
+    "hook": "Hunter-gatherers move millions of baskets of earth into a huge geometric design.",
+    "story": "People at Poverty Point in Louisiana built concentric earthen ridges and mounds in a pattern visible from the air, without farming or a state. They hauled stone and copper from hundreds of kilometres away for tools and ornaments. The site shows that large, organised public work does not require agriculture.",
+    "sensoryNote": "Damp earth and river water, cicadas, the smell of woodsmoke and fish drying on racks.",
+    "evidence": "The surviving ridges and mounds at Poverty Point in Louisiana, plus stone weights, figurines and imported copper.",
+    "comparePrompt": "In Mesopotamia, Babylon was rising to power, and law was being carved on a stone pillar.",
+    "narration": "Around seventeen hundred before the common era, people in Louisiana shaped a huge set of earthen ridges and mounds.",
+    "plateSubject": "Aerial view of concentric curved earthen ridges and a mound beside a river",
+    "alt": "An aerial illustration of curved concentric earth ridges and a mound beside a river.",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Poverty Point",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-olmec-san-lorenzo",
+    "year": -1200,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "The Olmec at San Lorenzo",
+    "hook": "A Gulf coast centre raises platforms, drains and monuments to its rulers.",
+    "story": "San Lorenzo in the tropical lowlands of Veracruz became the earliest large Olmec centre, with a raised plateau, drainage, monuments and workshops. Its rulers controlled trade in rubber, jade and obsidian. Olmec art and symbols spread widely and influenced the societies that followed across Mesoamerica.",
+    "sensoryNote": "Heavy humid air, the smell of wet soil and cacao, the thud of basalt being dragged on a sledge.",
+    "evidence": "Colossal stone heads, thrones and drainage lines excavated at San Lorenzo, now in Mexican museum collections.",
+    "comparePrompt": "In China, the Shang were casting bronze vessels and writing questions on oracle bones.",
+    "narration": "Around twelve hundred before the common era, the Olmec centre of San Lorenzo was rising in the Gulf lowlands.",
+    "plateSubject": "Raised earthen plateau with a stone head and carved throne, surrounded by tropical vegetation",
+    "alt": "An illustration of an earthen plateau with a stone head and carved throne amid tropical plants.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — San Lorenzo Tenochtitlán",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Smithsonian collections",
+        "note": "Object background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-olmec-colossal-heads",
+    "year": -900,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "Colossal Heads of the Olmec",
+    "hook": "Sculptors carve helmeted faces several metres tall from single basalt blocks.",
+    "story": "Olmec sculptors at La Venta and other centres carved huge helmeted heads, probably portraits of rulers, from basalt hauled from distant mountains. The stone had to be moved across rivers and swamps without wheels or draught animals. These monuments are among the most recognisable works of ancient American art.",
+    "sensoryNote": "Wet tropical heat, the ring of stone chisels, the smell of mud and crushed leaves.",
+    "evidence": "More than a dozen colossal heads are known from Olmec sites, held in Mexican museums and still standing at La Venta.",
+    "comparePrompt": "In the Mediterranean, Greek cities were growing, and the alphabet was spreading among traders.",
+    "narration": "Around nine hundred before the common era, Olmec sculptors were carving giant stone heads in the Gulf lowlands.",
+    "plateSubject": "Colossal basalt head wearing a helmet, half buried in tropical soil with workers carving it",
+    "alt": "An illustration of a huge carved basalt head with a helmet, partly set in the ground as carvers work.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Olmec colossal heads",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Smithsonian collections",
+        "note": "Object background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-chavin-de-huantar",
+    "year": -800,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "The Oracle at Chavin",
+    "hook": "Pilgrims climb high Andes passes to a temple of carved stone and dark passages.",
+    "story": "Chavin de Huantar, in the highlands of Peru, drew pilgrims from far away to a temple with carved stone monoliths, narrow galleries and a network of drains that could roar like an animal. Its art style spread across the Andes. The site shows religion and long-distance pilgrimage shaping an Andean world.",
+    "sensoryNote": "Thin cold air, water rushing through a stone conduit, the smell of damp rock and burnt offerings.",
+    "evidence": "The temple's galleries, the carved Lanzon monolith and stone heads at Chavin de Huantar, a UNESCO World Heritage site.",
+    "comparePrompt": "In China, the Zhou dynasty was losing power, and the Spring and Autumn period was beginning.",
+    "narration": "Around eight hundred before the common era, pilgrims travelled to the temple of Chavin in the high Andes.",
+    "plateSubject": "Stone temple entrance with carved feline reliefs and a dark interior passage",
+    "alt": "An illustration of a stone temple entrance carved with feline figures, opening into a dark passage.",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Chavín de Huántar",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-monte-alban",
+    "year": -500,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "Monte Alban on the Hilltop",
+    "hook": "A Zapotec city is built on a levelled mountain ridge above three valleys.",
+    "story": "The Zapotecs founded Monte Alban by flattening a hilltop in Oaxaca, giving it plazas, platform mounds and a ballcourt. It controlled the surrounding valleys for over a thousand years. Carved stone slabs at the site show conquered places and, in later phases, a developing script and calendar.",
+    "sensoryNote": "Wind on an open hilltop, the smell of dry grass, the echo of voices across a stone plaza.",
+    "evidence": "Platform mounds, a ballcourt, carved slabs of defeated figures and numerous inscribed stones at Monte Alban.",
+    "comparePrompt": "In Greece, Athens and Sparta were heading for the war that would divide the Greek world.",
+    "narration": "Around five hundred before the common era, the Zapotecs built the hilltop city of Monte Alban in Oaxaca.",
+    "plateSubject": "Levelled hilltop plaza with stone platforms and carved slabs overlooking dry mountain valleys",
+    "alt": "An illustration of a flattened hilltop plaza with stone platforms and carved slabs above mountain valleys.",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Monte Albán",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-maya-earliest-writing",
+    "year": -300,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "The Earliest Maya Writing",
+    "hook": "Painted walls and stone monuments carry the first known Maya script.",
+    "story": "Maya scribes were writing by around 300 BCE, and within a few centuries they had a full script recording both sound and meaning. Murals at San Bartolo show early painting alongside glyphs. Maya writing is one of the few systems in the world invented independently, and most of it can now be read.",
+    "sensoryNote": "Lime plaster and pigment, the scratch of a brush, jungle humidity and the smell of wet stone.",
+    "evidence": "Fragments of painted plaster bearing glyphs from San Bartolo, early stone monuments, and later bark-paper books.",
+    "comparePrompt": "In the Mediterranean, Rome and Carthage were fighting for control of the western sea.",
+    "narration": "Around three hundred before the common era, Maya scribes were painting some of the earliest known writing in the Americas.",
+    "plateSubject": "Scribe painting a glyph in red and black on a lime plaster wall by torchlight",
+    "alt": "An illustration of a scribe painting a red and black glyph on a plaster wall by torchlight.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Maya script",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Maya civilization",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-el-mirador",
+    "year": -200,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "El Mirador's Great Pyramid",
+    "hook": "A jungle city builds one of the largest pyramids by volume in the world.",
+    "story": "El Mirador, in the forests of northern Guatemala, grew into an enormous city with massive platforms, causeways and reservoirs before the better-known Maya capitals rose. Its largest complex, La Danta, is among the biggest pyramids ever built. The city was largely abandoned by the second century of the common era.",
+    "sensoryNote": "Howler monkeys at dawn, humid air, leaf litter underfoot and the smell of wet earth.",
+    "evidence": "Huge mound complexes, causeways and reservoirs at El Mirador, documented by excavation and aerial survey.",
+    "comparePrompt": "In China, the Han dynasty was consolidating, and its armies were pushing into Central Asia.",
+    "narration": "Around two hundred before the common era, the jungle city of El Mirador was building a vast pyramid complex.",
+    "plateSubject": "Huge overgrown pyramid mound rising above dense rainforest canopy",
+    "alt": "An illustration of a massive overgrown pyramid mound rising above dense rainforest.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — El Mirador",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Maya civilization",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-teotihuacan-sun-pyramid",
+    "year": 100,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "Teotihuacan's Pyramid of the Sun",
+    "hook": "A planned city of perhaps a hundred thousand people grows around two pyramids.",
+    "story": "Teotihuacan in central Mexico was laid out on a grid around a broad avenue, with the Pyramids of the Sun and Moon and a temple to a feathered serpent. It dominated trade in obsidian and drew a large, mixed population. Its rulers are unknown and its writing is limited, which keeps its politics mysterious.",
+    "sensoryNote": "Heat shimmering on a stone avenue, the smell of copal incense, footsteps echoing off plastered walls.",
+    "evidence": "The pyramids, avenue and apartment compounds at Teotihuacan, plus buried offerings and obsidian workshops.",
+    "comparePrompt": "In the Mediterranean, Rome was at its height, and Trajan was extending the empire eastward.",
+    "narration": "Around one hundred of the common era, the city of Teotihuacan was rising around two great pyramids in Mexico.",
+    "plateSubject": "Stepped pyramid of the Sun beside a wide stone avenue lined with plastered platforms",
+    "alt": "An illustration of a large stepped pyramid beside a wide stone avenue lined with platforms.",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Teotihuacan",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-moche-portrait-vessels",
+    "year": 200,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "Moche Portraits in Clay",
+    "hook": "Potters model individual faces, illnesses and ritual scenes onto pottery.",
+    "story": "Moche craftsmen on the north coast of Peru made moulded pottery with portrait heads, animals, plants and scenes of ritual and warfare. Their metalwork and irrigation canals supported a dense population. The Moche left no writing that can be read, so their painted vessels are a main source for their world.",
+    "sensoryNote": "Clay drying in coastal sun, the smell of fish and maize beer, the ring of metalwork in a workshop.",
+    "evidence": "Portrait and scene vessels from Moche sites, metalwork from Sipan, and adobe platform mounds on the north coast.",
+    "comparePrompt": "In China, the Han dynasty had just ended, and the country was dividing into three states.",
+    "narration": "Around two hundred of the common era, Moche potters on the Peruvian coast were making portrait vessels.",
+    "plateSubject": "Moulded clay portrait vessel of a man's face beside brushes and a half-finished pot",
+    "alt": "An illustration of a clay pot shaped as a man's face, with brushes and another pot beside it.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Moche culture",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Moche",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-maya-classic-period",
+    "year": 250,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "The Classic Maya Cities",
+    "hook": "Rival kingdoms build temple pyramids and carve their rulers' names in stone.",
+    "story": "From about 250 CE, Maya kingdoms such as Tikal, Calakmul and Copan competed for land, trade and captives. Kings recorded births, wars and alliances on carved monuments and in painted books, using a calendar with a long count. The cities supported large populations with reservoirs and raised fields.",
+    "sensoryNote": "Rain drumming on a thatched roof, incense smoke in a plaza, the smell of cacao and wet limestone.",
+    "evidence": "Temple pyramids, carved stelae and altars at Tikal, Copan and Calakmul, plus painted ceramics and bark-paper books.",
+    "comparePrompt": "In Persia, the Sasanian empire was new, and Rome was in a century of crisis.",
+    "narration": "From about two fifty of the common era, Maya kingdoms were raising temple pyramids and carving royal monuments.",
+    "plateSubject": "Temple pyramid rising above rainforest with a carved stone stela in the foreground plaza",
+    "alt": "An illustration of a Maya temple pyramid above rainforest, with a carved stone stela in the plaza.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Classic Maya collapse",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Maya civilization",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-tikal-stela-long-count",
+    "year": 292,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "A Date Carved at Tikal",
+    "hook": "A stone monument records a ruler and a date in the Maya long count.",
+    "story": "Stela 29 at Tikal carries one of the earliest known long-count dates from the Maya lowlands, set in the late third century. Such monuments tied royal history to a vast cycle of days. Reading them let scholars reconstruct dynasties and wars that had been entirely forgotten in the forest.",
+    "sensoryNote": "Rain on carved limestone, the smell of moss and wet earth, chisels ringing across a plaza.",
+    "evidence": "Stela 29 and other early monuments at Tikal, along with the site's carved altars and temple pyramids.",
+    "comparePrompt": "In the Roman empire, Diocletian was reorganising the state after decades of civil war.",
+    "narration": "In two ninety-two of the common era, Maya sculptors at Tikal carved one of the earliest known long-count dates.",
+    "plateSubject": "Carved limestone stela showing a standing ruler with columns of glyph dates",
+    "alt": "An illustration of a carved limestone stela with a standing ruler and columns of date glyphs.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Tikal",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Smithsonian collections",
+        "note": "Object background, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-nazca-lines",
+    "year": 300,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "Lines Drawn in the Desert",
+    "hook": "Hundreds of figures and straight lines are scratched into the Nazca desert floor.",
+    "story": "On a dry plateau in southern Peru, Nazca people removed dark surface stones to reveal pale ground, making lines, spirals and figures of animals. Some designs are visible mainly from above. They were probably made over several centuries for rituals linked to water and processions, though their exact purpose is still debated.",
+    "sensoryNote": "Wind over flat gravel, no sound but footsteps, the smell of dust and dry stone in strong sun.",
+    "evidence": "The geoglyphs themselves, Nazca pottery with similar motifs, and wooden stakes used in laying out the lines.",
+    "comparePrompt": "In China, the Western Jin dynasty was collapsing, and northern China was falling to steppe armies.",
+    "narration": "Around three hundred of the common era, Nazca people were scratching giant figures into the desert in Peru.",
+    "plateSubject": "Huge hummingbird figure outlined on flat desert gravel, seen from a high viewpoint",
+    "alt": "An illustration of a giant hummingbird outline drawn on flat desert ground, seen from above.",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Nazca Lines",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-tiwanaku",
+    "year": 500,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "Tiwanaku by Lake Titicaca",
+    "hook": "At high altitude, engineers build a ceremonial city and raised farming beds.",
+    "story": "Tiwanaku grew near Lake Titicaca into a city with monumental gateways, courtyards and stone statues, and its people farmed raised beds in wetlands to survive frost and floods. Its influence spread across the southern Andes. The city shows a highland society turning a difficult environment into a lasting power.",
+    "sensoryNote": "Thin cold air, the smell of lake water and burning dung, wind humming through stone gateways.",
+    "evidence": "The Gateway of the Sun, the Kalasaya platform and stone monoliths at Tiwanaku, a UNESCO World Heritage site.",
+    "comparePrompt": "In Europe, the western Roman empire had just ended, and Germanic kingdoms were forming in its provinces.",
+    "narration": "Around five hundred of the common era, the city of Tiwanaku was rising near Lake Titicaca in the Andes.",
+    "plateSubject": "Carved stone gateway with a rayed figure above it, standing on a platform near a lake",
+    "alt": "An illustration of a carved stone gateway with a rayed figure, standing on a platform near a lake.",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Site background, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Tiwanaku",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ame-hohokam-canals",
+    "year": -300,
+    "timeHorizon": "past",
+    "region": "americas",
+    "title": "Canals in the Sonoran Desert",
+    "hook": "Farmers dig irrigation channels to grow maize in a desert river valley.",
+    "story": "In the river valleys of what is now southern Arizona, Hohokam communities dug long canals to water maize, beans and squash. Some channels ran for many kilometres and were maintained for centuries. The Hohokam also built ballcourts and platform mounds, showing links with Mesoamerican neighbours far to the south.",
+    "sensoryNote": "Shallow water moving in a mud channel, cicadas, the smell of wet earth and mesquite smoke.",
+    "evidence": "Traces of canal systems in the Salt and Gila valleys, platform mounds, ballcourts and painted pottery.",
+    "comparePrompt": "In Greece, the successors of Alexander were ruling large kingdoms, and Rome was rising in Italy.",
+    "narration": "Around three hundred before the common era, farmers in the Sonoran desert were digging canals to water maize.",
+    "plateSubject": "Farmers with digging sticks clearing a shallow irrigation channel towards rows of maize",
+    "alt": "An illustration of farmers clearing a shallow irrigation channel that leads towards rows of maize.",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Hohokam",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Smithsonian collections",
+        "note": "Object background, rewritten in original prose"
+      }
+    ]
+  }
+]

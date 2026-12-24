@@ -1,0 +1,1377 @@
+[
+  {
+    "id": "cos-big-bang",
+    "year": -13800000000,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "The Universe Begins",
+    "hook": "All of space, time and matter began from a state hotter and denser than any star.",
+    "story": "Roughly 13.8 billion years ago the universe began expanding from an extremely hot, dense state. Space itself stretched, and as it did the temperature fell, letting matter form. Nobody can watch that first instant directly, and its physics is still being worked out, but everything that followed depends on it.",
+    "sensoryNote": "No place to stand and no sound: the whole of space is the event, with not one atom yet to catch the light.",
+    "evidence": "The expansion itself: galaxies everywhere move apart, and the predicted relic heat of the young universe is measured as the cosmic microwave background.",
+    "comparePrompt": "There is no elsewhere yet, because space itself is the thing that is expanding.",
+    "narration": "Roughly thirteen point eight billion years ago, the universe began to expand from a state hotter and denser than anything we can imagine.",
+    "plateSubject": "A dense glowing sphere of light pushing outward into darkness, no objects yet",
+    "alt": "A small brilliant sphere of light with rays streaming outward into an empty black field.",
+    "references": [
+      {
+        "label": "NASA — Cosmic History",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Big Bang",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "cos-first-light",
+    "year": -13799620000,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "The Universe Turns Clear",
+    "hook": "Light finally travelled freely, and that first glow still arrives as faint microwave static.",
+    "story": "About 380,000 years after the beginning, the universe had cooled enough for electrons to join nuclei and form the first atoms. Space, until then a glowing fog, became transparent. The light released at that moment has been stretched by expansion ever since, and we detect it today as a faint glow coming from every direction.",
+    "sensoryNote": "A dim orange-red haze everywhere at once, brightening slowly, then thinning until the darkness clears.",
+    "evidence": "The cosmic microwave background: a nearly uniform glow near 2.7 kelvin, carrying tiny temperature ripples that map the young universe.",
+    "comparePrompt": "No stars or galaxies exist yet; the only light is this afterglow, cooling as space stretches.",
+    "narration": "About three hundred and eighty thousand years after the beginning, the fog cleared and light could travel freely for the first time.",
+    "plateSubject": "A hazy orange fog thinning to reveal dark empty space, faint ripples in the glow",
+    "alt": "A soft orange haze across the frame, thinning at the edges to reveal dark empty space.",
+    "references": [
+      {
+        "label": "NASA — Cosmic Microwave Background",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Recombination (cosmology)",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "cos-first-stars",
+    "year": -13600000000,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "The First Stars Ignite",
+    "hook": "The first stars were giants, hundreds of times the mass of the Sun, and burned out fast.",
+    "story": "Roughly two hundred million years after the beginning, the first stars formed from clouds of hydrogen and helium alone. With no heavier elements to help them, they grew enormous, blazed blue-white, and exploded as supernovae. Those explosions forged and scattered the first carbon, oxygen and iron, the raw material for everything later.",
+    "sensoryNote": "Isolated points of harsh blue-white light scattered across a black sky, each one flaring and dying within a few million years.",
+    "evidence": "No first star survives, but their chemical fingerprints appear in the oldest known stars, which carry almost no heavy elements.",
+    "comparePrompt": "The Milky Way does not exist; these stars stand singly through a dark, nearly empty cosmos.",
+    "narration": "Roughly two hundred million years after the beginning, the first stars lit up, burned fast and scattered the first heavy elements.",
+    "plateSubject": "A few isolated blue-white stars glowing in an otherwise empty black sky",
+    "alt": "A handful of small bright blue stars scattered across a completely dark background.",
+    "references": [
+      {
+        "label": "NASA — Early Universe",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Population III star",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "cos-first-galaxies",
+    "year": -13300000000,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "First Galaxies Take Shape",
+    "hook": "Within a few hundred million years, single stars had gathered into galaxies of billions.",
+    "story": "By roughly five hundred million years after the beginning, gravity had pulled the earliest stars into bound groups. These young galaxies were smaller and messier than today's, and they collided and merged often. Telescopes now photograph them as faint red smudges, their light stretched by more than twelve billion years of expansion.",
+    "sensoryNote": "Small knots of blue starlight drifting in darkness, joining and colliding in slow motion, with no spiral patterns yet.",
+    "evidence": "Deep-field images show faint, small, irregular galaxies whose light is shifted far into the red, dating them to the first billion years.",
+    "comparePrompt": "Between the galaxies, the gas is still mostly neutral hydrogen, cold and dark.",
+    "narration": "Within a few hundred million years, gravity gathered the first stars into galaxies, small and messy compared with those we see today.",
+    "plateSubject": "A cluster of small irregular glowing blue galaxies colliding in dark space",
+    "alt": "Several small clumpy blue-white galaxies drifting together against black space.",
+    "references": [
+      {
+        "label": "NASA — Hubble Deep Fields",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Galaxy formation and evolution",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "cos-reionization",
+    "year": -13000000000,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "Dawn Reheats the Cosmos",
+    "hook": "Ultraviolet light from the first galaxies stripped electrons from almost all the hydrogen.",
+    "story": "Between roughly 13.3 and 12.8 billion years ago, light from the first stars and galaxies carried enough energy to tear electrons from hydrogen atoms across intergalactic space. This reionization ended the cosmic dark ages and cleared the fog between galaxies. It was the last great change to the gas of the young universe.",
+    "sensoryNote": "Faint blue light leaking from thousands of distant galaxies, slowly breaking up a vast grey fog of hydrogen between them.",
+    "evidence": "Spectra of distant quasars show absorption by neutral hydrogen fading with distance, marking when the fog cleared.",
+    "comparePrompt": "On the future site of Earth there is nothing at all; the Sun will not form for another eight billion years.",
+    "narration": "Between about thirteen and twelve and a half billion years ago, the first galaxies flooded space with enough light to break apart the hydrogen fog.",
+    "plateSubject": "Bubbles of blue light clearing a dark fog between scattered distant galaxies",
+    "alt": "Rounded pockets of blue light spreading through grey fog between distant points of light.",
+    "references": [
+      {
+        "label": "NASA — Cosmic Dawn",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Reionization",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "cos-milky-way",
+    "year": -12200000000,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "Our Galaxy Assembles",
+    "hook": "The Milky Way was built by swallowing other galaxies, and it is still eating one now.",
+    "story": "Roughly twelve billion years ago, smaller galaxies and streams of gas merged to build the Milky Way's halo and its oldest stars. The process never really stopped, because the galaxy has absorbed many smaller companions since. Astronomers can still identify the remains of some of these swallowed galaxies as long arcs of stars.",
+    "sensoryNote": "From outside, a growing cloud of stars and gas twisting together, with smaller galaxies falling into it.",
+    "evidence": "Stellar streams and clusters in the halo move in patterns that betray their origin in separate, disrupted galaxies.",
+    "comparePrompt": "Thousands of other galaxies are undergoing the same mergers, each building its own halo of old stars.",
+    "narration": "Roughly twelve billion years ago, smaller galaxies and clouds of gas merged to build the halo of our Milky Way.",
+    "plateSubject": "A large cloud of stars pulling in smaller galaxies, forming a broad glowing halo",
+    "alt": "A wide cloud of stars gathering smaller clumps of light into a broad glowing halo.",
+    "references": [
+      {
+        "label": "NASA — Milky Way",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Milky Way",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "cos-milky-way-disk",
+    "year": -8000000000,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "The Spiral Arms Form",
+    "hook": "The galaxy flattened into a disc of gas, dust and young stars roughly a hundred thousand light years wide.",
+    "story": "Over billions of years, gas settled into a thin rotating disc, and density waves within it shaped spiral arms. Star formation concentrated in those arms, where gas is squeezed together. Our Sun formed in one such region, in a quiet outer stretch of the disc, far from the crowded centre.",
+    "sensoryNote": "A flat whirlpool of pale light seen edge-on, with dark dust lanes cutting across bands of young blue stars.",
+    "evidence": "Radio maps of cold hydrogen and infrared images of dust reveal the disc's spiral structure and how it turns.",
+    "comparePrompt": "The galaxy's centre is crowded with old stars, and a massive black hole sits at its heart.",
+    "narration": "Over billions of years, gas settled into a spinning disc, and spiral arms shaped where new stars would form.",
+    "plateSubject": "A spiral galaxy seen at an angle, with dark dust lanes and blue star clusters",
+    "alt": "A spiral galaxy tilted in view, with dark lanes of dust and patches of blue starlight.",
+    "references": [
+      {
+        "label": "NASA — Spiral Galaxies",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Orion Arm",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "cos-dark-energy",
+    "year": -5000000000,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "Expansion Begins to Accelerate",
+    "hook": "About five billion years ago, the stretching of space stopped slowing and started speeding up.",
+    "story": "For most of cosmic history, gravity was slowing the expansion of the universe. Then, roughly five billion years ago, distant galaxies began to move apart at an accelerating rate. The cause is called dark energy, and nobody yet knows what it is, though its effect shows clearly in the brightness of distant supernovae.",
+    "sensoryNote": "Nothing visible changes; the distances between galaxies simply begin to grow faster than before.",
+    "evidence": "Distant supernovae appear dimmer than expected, showing that the space between them has stretched more than gravity alone predicts.",
+    "comparePrompt": "The Solar System does not expand, because local gravity holds it together far more strongly.",
+    "narration": "Roughly five billion years ago, the expansion of the universe began to speed up, driven by something we call dark energy.",
+    "plateSubject": "Distant galaxies drifting apart on a dark grid of space stretching outward",
+    "alt": "Small points of light standing for galaxies spreading further apart across a dark background.",
+    "references": [
+      {
+        "label": "NASA — Dark Energy",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Accelerating universe",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "cos-solar-nebula",
+    "year": -4600000000,
+    "timeHorizon": "past",
+    "region": "cosmic",
+    "title": "The Sun Switches On",
+    "hook": "A collapsing cloud of gas and dust lit up as a star, and the leftovers became the planets.",
+    "story": "About 4.6 billion years ago, a dense knot inside a cold molecular cloud collapsed under its own gravity. Its centre grew hot enough for hydrogen to fuse, and the Sun began to shine. The surrounding disc of dust and gas, spinning around the new star, became the raw material of the planets.",
+    "sensoryNote": "A cold dark cloud, then a warm glow at its centre, then a bright point of light ringed by a flat dusty disc.",
+    "evidence": "Meteorites contain grains dated to about 4.567 billion years, the oldest solid material yet found in the Solar System.",
+    "comparePrompt": "Elsewhere in the galaxy, thousands of similar clouds are collapsing into stars at the same time.",
+    "narration": "About four point six billion years ago, a cold cloud of gas and dust collapsed, and its centre lit up as our Sun.",
+    "plateSubject": "A young star with a flat glowing disc of dust and gas swirling around it",
+    "alt": "A bright star at the centre of a flat, glowing disc of dust seen from the side.",
+    "references": [
+      {
+        "label": "NASA — Solar System Formation",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Solar System",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-accretion",
+    "year": -4540000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The Earth Accretes",
+    "hook": "Our planet was assembled by collisions, growing from dust to a full world in tens of millions of years.",
+    "story": "Dust grains in the young Sun's disc stuck together and grew into ever larger bodies. Within tens of millions of years the Earth had gathered most of the material in its neighbourhood. The final stages were violent, with impacts energetic enough to melt the whole surface.",
+    "sensoryNote": "A glowing, half-melted ball of rock and metal, hammered by bright impacts that throw molten spray into black space.",
+    "evidence": "Earth's iron core, its overall density and the ages of meteorites all point to growth by collision within a few tens of millions of years.",
+    "comparePrompt": "Nearby, Venus and Mars are forming by the same process, each ending with a different mass and atmosphere.",
+    "narration": "About four and a half billion years ago, dust and rock collided and stuck together until the Earth was a molten world.",
+    "plateSubject": "A molten glowing planet being struck by smaller rocky bodies in space",
+    "alt": "A glowing orange sphere hit by small rocky impacts that scatter bright debris.",
+    "references": [
+      {
+        "label": "NASA — Formation of Earth",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Accretion (astrophysics)",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-moon-impact",
+    "year": -4500000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "A Collision Makes the Moon",
+    "hook": "A Mars-sized world struck the young Earth, and the Moon condensed from the debris.",
+    "story": "About 4.5 billion years ago, a body roughly the size of Mars struck the early Earth. The impact melted and mixed both worlds and threw a ring of hot debris into orbit. That debris gathered within a short time into the Moon, which has drifted steadily away from us ever since.",
+    "sensoryNote": "A blinding flash and a glowing ring of molten rock circling above a cracked, half-liquid Earth.",
+    "evidence": "Moon rocks returned by the Apollo missions have almost the same oxygen isotope ratios as Earth rocks, pointing to a shared origin.",
+    "comparePrompt": "The young Moon hung far larger in the sky than it does now, and much closer.",
+    "narration": "About four and a half billion years ago, a Mars-sized body struck the Earth, and the Moon formed from the debris.",
+    "plateSubject": "A glowing ring of molten debris orbiting a partly melted Earth after impact",
+    "alt": "A bright ring of hot debris circling a glowing, damaged planet against black space.",
+    "references": [
+      {
+        "label": "NASA — Origin of the Moon",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Giant-impact hypothesis",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-hadean-crust",
+    "year": -4400000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The First Solid Ground",
+    "hook": "Tiny crystals from this era survive, showing that solid rock and water existed surprisingly early.",
+    "story": "The Hadean Earth was hot and repeatedly disturbed by impacts, but crust formed and was recycled many times. A few zircon crystals from Western Australia, dated to about 4.4 billion years ago, survived the process. Their chemistry suggests they grew in rock that had interacted with liquid water.",
+    "sensoryNote": "A dark, cooling crust broken by glowing cracks, with steam rising off it and no green anywhere.",
+    "evidence": "Jack Hills zircons in Western Australia: crystals over four billion years old carrying oxygen isotope ratios formed in water.",
+    "comparePrompt": "The Moon is still close and volcanically active, filling the night sky with a dull red glow.",
+    "narration": "About four point four billion years ago, the Earth had a solid crust, and tiny crystals from that time still survive.",
+    "plateSubject": "A dark cooling rock surface with glowing cracks and rising steam",
+    "alt": "Cracked dark rock glowing orange in the fissures, with pale steam rising above it.",
+    "references": [
+      {
+        "label": "USGS — Precambrian Geology",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Hadean",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-first-oceans",
+    "year": -4300000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Water Fills the Basins",
+    "hook": "By about 4.3 billion years ago, liquid water may already have pooled on the surface.",
+    "story": "As the crust cooled, water vapour from the interior and from icy comets condensed and fell as rain. Low ground filled, and the first seas formed. The exact timing is debated, but some of the oldest rocks and minerals carry chemical signs of liquid water very early in Earth's history.",
+    "sensoryNote": "Warm rain falling on black rock, steam rising off shallow grey-green water under a hazy sky.",
+    "evidence": "Oxygen isotope ratios in ancient zircons, and chemical traces in the oldest sedimentary rocks, both indicate liquid water.",
+    "comparePrompt": "Mars also had rivers and lakes at this time, though it lost most of its water later.",
+    "narration": "As the Earth cooled, rain fell for a very long time and the first seas gathered in the low places.",
+    "plateSubject": "Rain falling onto dark rock and filling a shallow steaming sea",
+    "alt": "Rain streaking down over dark rock into a shallow steaming pool of water.",
+    "references": [
+      {
+        "label": "USGS — Origin of Water on Earth",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Origin of water on Earth",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-late-bombardment",
+    "year": -4000000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Impacts Reshape the Worlds",
+    "hook": "Around four billion years ago, large impacts may still have been common across the inner planets.",
+    "story": "The inner Solar System was littered with debris left over from planet formation, and large impacts continued. The Moon's oldest surviving surfaces record heavy cratering. Whether Earth suffered one intense burst of impacts, or a long and gradually declining rain, is still argued over.",
+    "sensoryNote": "A sky streaked by bright trails, and ground shaking with distant impacts that lift dust into the air.",
+    "evidence": "Lunar highland rocks returned by Apollo carry impact-melt ages clustered around four billion years.",
+    "comparePrompt": "The Moon preserves this cratering record, while Earth's has been erased by weather and plate motion.",
+    "narration": "Around four billion years ago, large impacts were still common, and the Moon still carries their scars.",
+    "plateSubject": "A cratered grey landscape under a sky streaked with bright meteor trails",
+    "alt": "A pitted grey rocky landscape beneath a dark sky crossed by bright streaks.",
+    "references": [
+      {
+        "label": "NASA — Lunar Craters",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Late Heavy Bombardment",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "life-luca",
+    "year": -3800000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Every Living Thing's Ancestor",
+    "hook": "All life on Earth descends from one population of single cells that lived over three billion years ago.",
+    "story": "Genetic comparisons of living organisms point back to a shared ancestor, nicknamed Luca, that lived in the oceans around four billion years ago. It was not the first life, only the one lineage that survived to the present. Everything alive today, from bacteria to blue whales, descends from it.",
+    "sensoryNote": "A cloudy drop of seawater under a lens, crowded with tiny cells, one of which will outlast all the rest.",
+    "evidence": "Genes shared by bacteria, archaea and eukaryotes allow scientists to reconstruct the likely traits of this ancestral population.",
+    "comparePrompt": "The surface above is still barren rock, with no soil and no living thing on land.",
+    "narration": "Every living thing alive today descends from one population of single cells that lived in the ancient oceans.",
+    "plateSubject": "A single glowing microscopic cell among many faint cells in cloudy water",
+    "alt": "One bright round cell surrounded by many dimmer cells in a cloudy blue field.",
+    "references": [
+      {
+        "label": "NASA — Astrobiology",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Last universal common ancestor",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "life-first-evidence",
+    "year": -3500000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The Earliest Traces of Life",
+    "hook": "Layered mounds built by microbes in shallow water are among the oldest signs of life on Earth.",
+    "story": "Stromatolites are layered structures built by mats of microbes that trap sediment in shallow water. Examples about 3.5 billion years old survive in Western Australia, and older chemical hints exist but are disputed. Either way, life appeared remarkably soon after the oceans formed.",
+    "sensoryNote": "Warm shallow water over dark green mounds, with slime-coated surfaces and bubbles of gas rising slowly.",
+    "evidence": "Fossil stromatolites in the Pilbara region of Western Australia preserve fine layers built by microbial mats.",
+    "comparePrompt": "The Sun is fainter than today, yet the oceans are warm enough for microbes in shallow water.",
+    "narration": "About three and a half billion years ago, mats of microbes were building layered mounds in shallow seas.",
+    "plateSubject": "Green microbial mounds in shallow clear water with bubbles rising",
+    "alt": "Rounded green mounds under shallow water with small bubbles rising around them.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Stromatolites",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Stromatolite",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-plate-tectonics",
+    "year": -3000000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The Crust Begins to Move",
+    "hook": "Somewhere in this stretch the outer shell learned to sink, and continents began to drift.",
+    "story": "When exactly plate tectonics began is one of geology's open questions, but by roughly three billion years ago parts of the crust were being pushed down and recycled. Moving plates build mountains, open oceans and recycle carbon. Without them, Earth's climate and chemistry would look very different.",
+    "sensoryNote": "A long ridge of dark rock splitting, glowing lava welling up in the crack, and steam hissing along the seam.",
+    "evidence": "Ancient greenstone belts and mineral grains record the pressure and temperature conditions of crust pushed deep underground.",
+    "comparePrompt": "Venus shows almost no sign of this kind of moving crust, which helps explain its very different surface.",
+    "narration": "By roughly three billion years ago, the Earth's outer shell had begun to move, and continents could drift.",
+    "plateSubject": "A volcanic rift splitting dark rock with glowing lava welling up inside",
+    "alt": "A dark rock ridge splitting open with orange lava glowing along the crack.",
+    "references": [
+      {
+        "label": "USGS — Plate Tectonics",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Plate tectonics",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "life-oxygenic-photosynthesis",
+    "year": -2700000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Life Learns to Split Water",
+    "hook": "Some microbes began using sunlight to split water, releasing oxygen as a waste product.",
+    "story": "Cyanobacteria developed a way to use sunlight to break apart water molecules and store the energy, and oxygen was left over. For hundreds of millions of years that oxygen was absorbed by rock and dissolved iron, until it began to build up in the air. This was the most important pollution event in Earth's history.",
+    "sensoryNote": "Thin green films spreading over wet rock in bright sunlight, with tiny bubbles clinging to the surface.",
+    "evidence": "Chemical fossils called biomarkers, and the layered structures of stromatolites, both point to cyanobacteria by this time.",
+    "comparePrompt": "The air holds almost no oxygen, and any that is produced is quickly absorbed by rock and seawater.",
+    "narration": "Roughly two point seven billion years ago, some microbes began to split water with sunlight, releasing oxygen as waste.",
+    "plateSubject": "Green microbial film on wet sunlit rock with small oxygen bubbles",
+    "alt": "A thin green film over wet rock with tiny bubbles clinging to its surface.",
+    "references": [
+      {
+        "label": "NASA — Cyanobacteria",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Cyanobacteria",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-banded-iron",
+    "year": -2500000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Iron Rusts the Seafloor",
+    "hook": "Oxygen from microbes combined with dissolved iron, and the result stripes the oldest rocks.",
+    "story": "For a long time the oceans held huge amounts of dissolved iron. When oxygen began appearing in seawater, it reacted with that iron and the resulting minerals sank. Layer by layer these deposits built the banded iron formations that supply much of the world's iron ore today.",
+    "sensoryNote": "A still, murky green ocean with red-brown dust settling out of the water onto the seafloor in thin layers.",
+    "evidence": "Banded iron formations: alternating red and dark bands in ancient rock, mined today in Western Australia and Minnesota.",
+    "comparePrompt": "The atmosphere is still almost free of oxygen, and the sky would not look blue to a visitor.",
+    "narration": "When oxygen reached the oceans, it combined with dissolved iron, and the result settled in layers that we mine today.",
+    "plateSubject": "Thin alternating red and dark bands of iron-rich rock in a cliff face",
+    "alt": "A cliff of rock striped with thin alternating red and dark bands.",
+    "references": [
+      {
+        "label": "USGS — Iron Ore",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Banded iron formation",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "life-great-oxidation",
+    "year": -2400000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Oxygen Fills the Air",
+    "hook": "Oxygen rose from almost nothing to a small but world-changing share of the atmosphere.",
+    "story": "Around 2.4 billion years ago, oxygen began accumulating in the atmosphere in what is called the Great Oxidation Event. It was poisonous to much of the life then living, and many microbes retreated to oxygen-free places. For the survivors, however, oxygen made far more energetic life possible.",
+    "sensoryNote": "A sky shifting from orange haze toward blue, and rust-red rock forming where iron meets the new air.",
+    "evidence": "The sudden appearance of red beds and oxidised iron minerals in rocks of this age, alongside the loss of sulphur-based minerals.",
+    "comparePrompt": "Methane, a strong greenhouse gas, is being destroyed by the new oxygen, and the climate begins to cool.",
+    "narration": "Around two point four billion years ago, oxygen began to build up in the air, and the world changed for good.",
+    "plateSubject": "Rust-red rock and a sky shifting from orange haze to blue",
+    "alt": "Reddish rock in the foreground beneath a sky turning from orange to blue.",
+    "references": [
+      {
+        "label": "NASA — Great Oxidation Event",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Great Oxidation Event",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-huronian-glaciation",
+    "year": -2300000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Ice Reaches the Equator",
+    "hook": "Glaciers may have reached sea level near the equator, in one of the oldest known ice ages.",
+    "story": "Roughly 2.4 to 2.3 billion years ago, ice sheets spread far from the poles. Oxygen in the air was reacting with methane, a strong greenhouse gas, and weakening the warming it provided. Rocks in North America preserve layers dropped by glaciers at what was then a low latitude.",
+    "sensoryNote": "Grey ice grinding over dark rock, cold wind carrying grit, and a pale sky with no green in sight.",
+    "evidence": "Glacial till and dropped stones in the Huronian rocks of Ontario record ice at low latitude around 2.3 billion years ago.",
+    "comparePrompt": "Life is still microbial, and the oxygen building in the air is a waste product of photosynthesis.",
+    "narration": "Roughly two and a half billion years ago, ice sheets spread far from the poles, in one of the oldest known ice ages.",
+    "plateSubject": "A grey glacier grinding across dark bedrock under a pale sky",
+    "alt": "A grey ice sheet creeping over dark rocky ground beneath a pale sky.",
+    "references": [
+      {
+        "label": "USGS — Glacial Deposits",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Huronian glaciation",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "life-eukaryotes",
+    "year": -1800000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Cells Within Cells",
+    "hook": "One cell swallowed another and kept it alive, and that partnership became every plant and animal.",
+    "story": "Roughly 1.8 billion years ago, some single cells had begun to contain internal compartments, including a nucleus. One lineage absorbed an oxygen-using bacterium and kept it, and that guest became the mitochondrion, the cell's power plant. Every animal, plant and fungus descends from cells built this way.",
+    "sensoryNote": "Under a lens, a large cell slowly folding around a smaller one and drawing it inside, without digesting it.",
+    "evidence": "Mitochondria still carry their own small loops of DNA, inherited separately from the nucleus, a leftover of their free-living past.",
+    "comparePrompt": "The land remains bare rock and dust, with all life confined to water.",
+    "narration": "Roughly one point eight billion years ago, one cell took in another and kept it, and that partnership gave rise to all complex life.",
+    "plateSubject": "A large cell folding around a smaller cell, seen through a microscope",
+    "alt": "A big round cell bending around a small dark cell in a pale microscopic scene.",
+    "references": [
+      {
+        "label": "Nature — Endosymbiosis",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Eukaryote",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "life-sexual-reproduction",
+    "year": -1200000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Life Begins to Mix Genes",
+    "hook": "Sexual reproduction appears in the fossil record as tiny cells joined in pairs.",
+    "story": "Sexual reproduction, in which two individuals combine their genes, appears among early eukaryotes. It is costly, since only half the population can produce offspring at any moment, yet it is almost universal among complex life. Mixing genes lets populations shuffle variation and shed harmful mutations faster.",
+    "sensoryNote": "Two small cells pressed together and fusing into one, in a still warm pond filmed with green.",
+    "evidence": "Fossil cells about a billion years old have been found joined in pairs and clusters that look like stages of cell fusion.",
+    "comparePrompt": "The climate is stable and the oceans are quiet, with oxygen levels steady for a long stretch.",
+    "narration": "About a billion years ago, some cells began to combine their genes, and sex became part of life on Earth.",
+    "plateSubject": "Two small round cells fusing into one in a green pond water scene",
+    "alt": "Two small pale cells touching and merging inside a green-tinted watery view.",
+    "references": [
+      {
+        "label": "Nature — Evolution of Sex",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Sexual reproduction",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-rodinia",
+    "year": -1100000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "A Supercontinent Assembles",
+    "hook": "Nearly all the world's land joined into one mass, and the rest was a single world ocean.",
+    "story": "Roughly 1.1 billion years ago, continental fragments collided and gathered into a supercontinent that geologists call Rodinia. Mountains rose along the seams where the pieces met. The interior of such a huge landmass would have been dry and far from the moderating influence of the sea.",
+    "sensoryNote": "A vast dry interior of bare rock and dust, with distant mountain ranges on the horizon and very few rivers.",
+    "evidence": "Matching rock sequences and mountain belts on continents now far apart show they were once joined in the same assembly.",
+    "comparePrompt": "The oceans hold simple multicellular life, but the land is still bare of plants.",
+    "narration": "Roughly one billion years ago, the continents gathered into a single great landmass, with one ocean around it.",
+    "plateSubject": "A single vast bare continent surrounded by a global ocean, seen from above",
+    "alt": "A wide bare brown landmass ringed by a blue ocean, viewed from high above.",
+    "references": [
+      {
+        "label": "USGS — Supercontinents",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Rodinia",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "life-multicellular",
+    "year": -1000000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Cells Learn to Cooperate",
+    "hook": "Some algae grew into chains and sheets of many cells, the first visible bodies.",
+    "story": "Roughly a billion years ago, some green algae began living as chains and sheets of attached cells. Working together let them build larger shapes, hold their position in sunlight and share resources. From such arrangements came every multicellular organism, including everything visible in a forest or a reef.",
+    "sensoryNote": "Thin green ribbons of algae swaying in shallow water, each ribbon made of many identical cells in a row.",
+    "evidence": "Filamentous microfossils preserved in ancient shales show cells joined end to end in regular chains.",
+    "comparePrompt": "Oxygen levels are still low compared with today, which limits how large and active animals can become.",
+    "narration": "About a billion years ago, some algae began to live as chains of many cells, the first step toward bodies.",
+    "plateSubject": "A green ribbon of algae made of many cells swaying in shallow water",
+    "alt": "A long green strand of joined cells drifting in pale shallow water.",
+    "references": [
+      {
+        "label": "Nature — Multicellularity",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Multicellular organism",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "life-neoproterozoic-oxygenation",
+    "year": -800000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Oxygen Rises Again",
+    "hook": "A second rise in oxygen, hundreds of millions of years after the first, made large animals possible.",
+    "story": "After the Great Oxidation Event, oxygen levels stayed modest for well over a billion years. Then, roughly 800 million years ago, they began climbing again, and more oxygen meant more energy available to living things. Shortly afterwards, the first large and complex organisms appear in the fossil record.",
+    "sensoryNote": "Clearer, brighter shallow water than before, with thicker mats of algae and the first small soft shapes on the seabed.",
+    "evidence": "Trace metals and sulphur isotopes in marine rocks track the rising oxygen content of the deep ocean.",
+    "comparePrompt": "The continents are still bare, but erosion is beginning to deliver more nutrients to the sea.",
+    "narration": "Roughly eight hundred million years ago, oxygen levels rose again, and that extra energy made larger life possible.",
+    "plateSubject": "Clear shallow seafloor with thick green algal mats and small soft shapes",
+    "alt": "A bright shallow seabed covered with thick green mats and small rounded forms.",
+    "references": [
+      {
+        "label": "Nature — Neoproterozoic Oxygenation",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Neoproterozoic oxygenation event",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-rodinia-breakup",
+    "year": -750000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The Supercontinent Splits",
+    "hook": "Rodinia broke apart, and the pieces drifted toward the poles, setting up a deep freeze.",
+    "story": "Around 750 million years ago, the supercontinent began to pull apart along long fractures. New oceans opened between the fragments, and several of them drifted into high latitudes. Their position let ice sheets grow far south and far north, a setup that helped trigger the Snowball glaciations.",
+    "sensoryNote": "A long rift valley with dark cliffs on both sides, red dust blowing, and the sea flooding into the widening gap.",
+    "evidence": "Rift basins and matching rock layers on now-distant continents record where the landmass pulled apart.",
+    "comparePrompt": "Simple animals are just beginning to appear in the oceans, small and soft-bodied.",
+    "narration": "Around seven hundred and fifty million years ago, the great supercontinent began to split, and the pieces drifted apart.",
+    "plateSubject": "A rift valley splitting a barren landmass with the sea flooding into the gap",
+    "alt": "A deep barren valley opening up while blue water floods into the widening gap.",
+    "references": [
+      {
+        "label": "USGS — Continental Rifting",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Rodinia",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-snowball-sturtian",
+    "year": -717000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Snowball Earth, First Freeze",
+    "hook": "Ice may have covered the oceans from pole to pole, and the planet stayed frozen for millions of years.",
+    "story": "Around 717 million years ago, ice sheets spread from the poles until, in the most extreme reading of the evidence, they reached the tropics and the oceans froze over. Sunlight reflecting off white ice kept the planet cold. Life survived in refuges, and the thaw that followed was dramatic.",
+    "sensoryNote": "White ice stretching to the horizon under a dim sky, the sound of it cracking, and no open water anywhere in sight.",
+    "evidence": "Glacial deposits with dropped stones occur on every continent at this age, including rocks that were then near the equator.",
+    "comparePrompt": "The Sun's output is slightly weaker than today, which makes a worldwide freeze easier to explain.",
+    "narration": "Around seven hundred million years ago, ice may have covered the oceans from pole to pole for millions of years.",
+    "plateSubject": "A frozen white ocean stretching to a dim horizon under a grey sky",
+    "alt": "A flat expanse of white ice reaching a pale grey horizon.",
+    "references": [
+      {
+        "label": "NASA — Snowball Earth",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Sturtian glaciation",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-snowball-marinoan",
+    "year": -650000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Snowball Earth Returns",
+    "hook": "A second, even harsher freeze ended with a burst of warming and a surge of new life.",
+    "story": "Around 650 million years ago, the planet froze again. When the ice finally melted, huge amounts of carbon dioxide that had built up in the air drove rapid warming, and rock was weathered and washed into the sea. The chemical disturbance that followed may have helped larger, more complex life forms take hold.",
+    "sensoryNote": "Ice breaking apart into dark water, thick clouds building, and warm rain falling on a bare, thawing world.",
+    "evidence": "Carbonate rocks that cap the glacial deposits record a sharp chemical change in the ocean just after the ice retreated.",
+    "comparePrompt": "In the oceans, the first large soft-bodied animals are appearing, ancestors of later complex life.",
+    "narration": "Around six hundred and fifty million years ago, a second great freeze ended, and the thaw changed the chemistry of the sea.",
+    "plateSubject": "Cracked sea ice breaking apart into dark open water under building clouds",
+    "alt": "Broken plates of white ice floating on dark water beneath thick grey clouds.",
+    "references": [
+      {
+        "label": "NASA — Snowball Earth",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Marinoan glaciation",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "life-ediacaran",
+    "year": -575000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The First Strange Animals",
+    "hook": "Soft, frond-shaped creatures appear on the seabed, with no heads, mouths or shells.",
+    "story": "In the Ediacaran period, a range of soft-bodied organisms appeared on the seafloor, many shaped like discs, fronds or quilts. They had no shells, no obvious mouths and no clear relationship to later animals, and some may have been early animals while others were something else entirely. Most vanished before the Cambrian began.",
+    "sensoryNote": "A soft flat seabed covered with pale frond-like shapes, swaying slightly in a gentle current, silent and slow.",
+    "evidence": "Impressions in sandstone at Ediacara in South Australia and Mistaken Point in Newfoundland preserve these soft bodies.",
+    "comparePrompt": "Nothing lives on land at all; every living thing is in the sea, and most of it is microbial.",
+    "narration": "Around five hundred and seventy million years ago, soft frond-shaped creatures appeared on the seabed.",
+    "plateSubject": "Pale frond-shaped soft creatures standing on a flat sandy seabed",
+    "alt": "Pale leaf-like soft shapes standing upright on a flat sandy seafloor.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Ediacaran Biota",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Ediacaran biota",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-cambrian-explosion",
+    "year": -541000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The Cambrian Explosion",
+    "hook": "Within a few tens of millions of years, animals with eyes, shells and legs appear.",
+    "story": "Beginning about 541 million years ago, the fossil record suddenly fills with animals that have hard parts, jointed limbs and eyes. Predators appear, and armour with them. Almost every major animal group alive today traces its origins to this relatively short interval, which is why it is called an explosion.",
+    "sensoryNote": "A crowded shallow seafloor of small spiny creatures, shells and burrows, with something moving quickly through the silt.",
+    "evidence": "The Burgess Shale in Canada preserves soft-bodied Cambrian animals in extraordinary detail, including guts and legs.",
+    "comparePrompt": "On land there is still nothing but bare rock, wind and rain.",
+    "narration": "About five hundred and forty million years ago, animals with shells, legs and eyes appeared in a geological instant.",
+    "plateSubject": "A crowded shallow seafloor with spiny, shelled Cambrian creatures and burrows",
+    "alt": "A busy seafloor crowded with small spiny and shelled creatures above sandy burrows.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Burgess Shale",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Cambrian explosion",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-first-vertebrates",
+    "year": -520000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The First Backboned Animals",
+    "hook": "Small eel-like swimmers with a stiffening rod down the back were our earliest relatives.",
+    "story": "Among the Cambrian animals were small, soft-bodied swimmers with a flexible rod running along the body. That rod, the notochord, is the forerunner of the backbone. From these modest swimmers came fish, amphibians, reptiles, birds and mammals, and eventually ourselves.",
+    "sensoryNote": "A finger-length pale swimmer flicking through murky water above the silt, with no jaws and barely any fins.",
+    "evidence": "Fossils from Yunnan in China, such as Haikouichthys, preserve the outline of a small fish-like body with a head.",
+    "comparePrompt": "Everything else in the sea is an invertebrate: trilobites, sponges, worms and early molluscs.",
+    "narration": "Among the animals of the Cambrian seas were small swimmers with a stiffening rod along the back, our earliest relatives.",
+    "plateSubject": "A small eel-like jawless swimmer in murky water above seabed silt",
+    "alt": "A tiny pale eel-like creature swimming close above a murky seabed.",
+    "references": [
+      {
+        "label": "Nature — Vertebrate Origins",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Vertebrate",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-land-plants",
+    "year": -470000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Plants Move Onto Land",
+    "hook": "Tiny spore-producing plants began to clothe the bare rock, and the world turned faintly green.",
+    "story": "Around 470 million years ago, simple plants related to liverworts began growing on damp ground near water. They had no roots or leaves in the modern sense, and could not stray far from moisture. Their spread began to break rock into soil and to draw carbon dioxide out of the air.",
+    "sensoryNote": "A thin green fuzz spreading over wet stone beside a stream, soft underfoot, with water dripping nearby.",
+    "evidence": "Fossil spores in Ordovician rocks, and tiny plant fragments in ancient sediments, mark the move onto land.",
+    "comparePrompt": "In the sea, jawless fish are diversifying, and reefs are built by corals and sponges.",
+    "narration": "Around four hundred and seventy million years ago, simple plants began to grow on damp ground beside the water.",
+    "plateSubject": "A thin green film of tiny plants spreading over wet rock by a stream",
+    "alt": "Wet grey stones edged with a thin layer of small green plants beside water.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Early Land Plants",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Evolutionary history of plants",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-devonian-forests",
+    "year": -385000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The First Real Forests",
+    "hook": "Trees with woody trunks and deep roots grew into forests several metres tall.",
+    "story": "In the Devonian period, plants evolved woody tissue that could support height, and roots that could reach deep water and nutrients. Forests appeared, and the first true trees stood several metres high. Deep roots also broke up rock faster, and rivers began carrying more mud to the sea.",
+    "sensoryNote": "Damp shade under tall green trunks, wet soil underfoot, and the rustle of early insects among the leaves.",
+    "evidence": "Fossil stumps and root systems in Devonian rocks in New York State show trees standing where they grew.",
+    "comparePrompt": "Fish in the rivers are developing bony fins with the beginnings of limb bones.",
+    "narration": "Around three hundred and eighty million years ago, the first forests grew, with woody trunks and deep roots.",
+    "plateSubject": "Tall early trees with green trunks growing in a damp forest",
+    "alt": "Several tall thin-trunked trees with green foliage standing in a wet forest.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Devonian Forests",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Devonian",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-first-tetrapods",
+    "year": -375000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Fish Crawl Ashore",
+    "hook": "Fins with bones inside became limbs that could push a body across mud.",
+    "story": "Certain lobe-finned fishes had sturdy fins supported by bones, useful for pushing through shallow, weed-choked water. Over time these became limbs capable of hauling the body onto land. The first four-limbed animals still lived mostly in water, but they could cross mud and breathe air.",
+    "sensoryNote": "Shallow warm water thick with weed, and a low-bodied animal dragging itself forward with two front limbs.",
+    "evidence": "Fossils such as Tiktaalik and Acanthostega show a neck, ribs and limb bones in animals that still had fish-like tails and gills.",
+    "comparePrompt": "The land above is green with early forests, but no animal has yet walked through them.",
+    "narration": "Around three hundred and seventy five million years ago, animals with four limbs began to haul themselves out of the water.",
+    "plateSubject": "A low-bodied four-limbed animal dragging itself through shallow weedy water",
+    "alt": "A flat-bodied creature pulling itself forward with two front limbs in shallow water.",
+    "references": [
+      {
+        "label": "Nature — Tetrapod Evolution",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Tetrapod",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-carboniferous-forests",
+    "year": -330000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Coal Forests Under a Blue Sky",
+    "hook": "Vast swamp forests grew under air with far more oxygen than today, and their remains became coal.",
+    "story": "In the Carboniferous period, giant clubmosses, horsetails and ferns grew in warm swamps. Wood had evolved, but the fungi able to rot it thoroughly had not, so dead trees piled up. Buried and compressed over millions of years, they became the coal seams we burn today.",
+    "sensoryNote": "Warm humid air, ankle-deep black water, and huge green trunks rising thirty metres into a bright sky.",
+    "evidence": "Coal seams full of fossil fern and clubmoss impressions, and the spores preserved within them.",
+    "comparePrompt": "Giant dragonfly-like insects with wingspans near a metre fly through these forests, helped by the rich oxygen.",
+    "narration": "Around three hundred and thirty million years ago, huge swamp forests grew, and their buried remains became coal.",
+    "plateSubject": "A warm swamp forest of giant green trunks reflected in still black water",
+    "alt": "Tall green tree trunks rising from dark still swamp water under a bright sky.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Carboniferous Forests",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Carboniferous",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-first-amniotes",
+    "year": -312000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Eggs With Shells",
+    "hook": "A shelled egg let animals reproduce far from water, and opened the whole interior of the land.",
+    "story": "The first amniotes laid eggs with protective shells that held water inside. That single innovation freed them from the need to return to ponds in order to breed. From these animals came reptiles, birds and mammals, and with them the colonisation of dry ground far from any lake.",
+    "sensoryNote": "A small leathery egg half-buried in warm dry sand, with the sun on it and a dry wind blowing grit.",
+    "evidence": "Fossil eggs, and the skeletal features of early amniotes such as those found in Nova Scotia, mark this step.",
+    "comparePrompt": "In the swamps nearby, amphibians still depend on open water for their soft eggs.",
+    "narration": "Around three hundred and ten million years ago, animals began laying eggs with shells, and could breed away from water.",
+    "plateSubject": "A small leathery egg resting in warm dry sand under strong sun",
+    "alt": "A small pale egg half buried in rippled sand in bright sunlight.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Amniote Origins",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Amniote",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-permian-triassic-extinction",
+    "year": -252000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The Great Dying",
+    "hook": "Roughly nine in ten marine species vanished, the worst extinction in Earth's history.",
+    "story": "At the end of the Permian period, enormous volcanic eruptions in what is now Siberia released gases that warmed the planet and changed the ocean's chemistry. Around 252 million years ago, most marine species and a large share of land animals died out. Recovery took millions of years.",
+    "sensoryNote": "Still, warm, foul-smelling water at the shore, and a sky dimmed by haze far from any volcano in sight.",
+    "evidence": "Rock layers worldwide show a sharp change in carbon chemistry and the sudden loss of fossils at the same level.",
+    "comparePrompt": "The eruptions themselves are far away in Siberia, yet their gases reach the whole planet.",
+    "narration": "Two hundred and fifty two million years ago, most species on Earth died out, in the worst extinction we know of.",
+    "plateSubject": "Still murky shoreline water under a hazy dim sky, empty of life",
+    "alt": "A quiet murky shoreline beneath a dim hazy sky with nothing moving.",
+    "references": [
+      {
+        "label": "USGS — Mass Extinctions",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Permian–Triassic extinction event",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-first-dinosaurs",
+    "year": -233000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The First Dinosaurs Appear",
+    "hook": "Small two-legged predators with long tails appear, and would dominate for over 160 million years.",
+    "story": "Dinosaurs first appear in the fossil record around 233 million years ago, small and lightly built compared with the large reptiles of the time. When the end-Triassic extinction removed many of their competitors, they expanded quickly. Their descendants included the largest land animals that have ever lived.",
+    "sensoryNote": "A hot dry plain of low ferns, with a slender two-legged animal running quickly across cracked ground.",
+    "evidence": "Fossil leg bones and footprints from Argentina and elsewhere show a distinctive hip and ankle built for upright running.",
+    "comparePrompt": "The first mammals are also alive now, small, nocturnal and shrew-like.",
+    "narration": "Around two hundred and thirty million years ago, the first dinosaurs appeared, small and quick on two legs.",
+    "plateSubject": "A slender two-legged early dinosaur running across a hot dry fern plain",
+    "alt": "A small two-legged dinosaur sprinting across a dry plain of low ferns.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Dinosaur Origins",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Dinosaur",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-first-mammals",
+    "year": -210000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Mammals Take to the Night",
+    "hook": "Small warm-blooded animals with fur and milk began living in the shadow of dinosaurs.",
+    "story": "Early mammals were mostly small, active at night and fed on insects. Warm-bloodedness let them stay active in cool darkness, and fur held in the heat. For over a hundred million years they stayed modest in size while dinosaurs dominated the daylight.",
+    "sensoryNote": "Cool darkness among roots, a rustle of dry leaves, and a small warm body whisking past your foot.",
+    "evidence": "Tiny jaws and teeth from Jurassic rocks, and fossil fur, show mammals of shrew-like size with specialised chewing teeth.",
+    "comparePrompt": "Out in the daylight, sauropod dinosaurs are browsing treetops many metres above the ground.",
+    "narration": "Around two hundred million years ago, small warm-blooded animals with fur began to live in the shadow of the dinosaurs.",
+    "plateSubject": "A small furry shrew-like mammal among roots in dim light",
+    "alt": "A tiny furry animal with pointed snout slipping between plant roots in low light.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Early Mammals",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Evolution of mammals",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-sauropods",
+    "year": -180000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Giants Shake the Ground",
+    "hook": "Long-necked dinosaurs grew to more than thirty metres, the largest animals ever to walk on land.",
+    "story": "In the Jurassic period, sauropod dinosaurs reached enormous sizes, with long necks for reaching foliage and deep bodies for digesting huge amounts of plant food. Their bones were hollowed out by air sacs, which saved weight. Nothing that has lived on land since has come close to their mass.",
+    "sensoryNote": "A deep thud through the ground before anything is visible, then a shadow crossing the ferns.",
+    "evidence": "Trackways of huge footprints, and bones with internal air spaces, show both their size and how they carried it.",
+    "comparePrompt": "In the sea, ichthyosaurs and plesiosaurs are hunting, some as long as a bus.",
+    "narration": "In the Jurassic period, long-necked dinosaurs grew larger than any land animal before or since.",
+    "plateSubject": "A huge long-necked dinosaur standing among ferns casting a wide shadow",
+    "alt": "An enormous long-necked dinosaur towering over low ferns with a long shadow.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Sauropods",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Sauropoda",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-first-birds",
+    "year": -150000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Feathers Take Flight",
+    "hook": "A feathered dinosaur with wings and teeth shows how flight began.",
+    "story": "Archaeopteryx, known from fine limestone in Germany, had feathers and wings like a bird, but teeth, claws and a long bony tail like a dinosaur. It could probably fly only weakly. Found in 1861, it became the clearest early evidence that birds are living dinosaurs.",
+    "sensoryNote": "A crow-sized animal with dark feathers flapping low over a warm lagoon, its long tail trailing behind.",
+    "evidence": "Feather impressions in fine limestone, alongside a wishbone and hollow bones, preserve both wings and dinosaur features.",
+    "comparePrompt": "On the ground below, small mammals are still nocturnal, and the sky holds only pterosaurs.",
+    "narration": "Around one hundred and fifty million years ago, feathered dinosaurs took to the air, and birds began.",
+    "plateSubject": "A crow-sized feathered dinosaur with wings gliding low over a lagoon",
+    "alt": "A feathered creature with spread wings gliding above calm water.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Archaeopteryx",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Archaeopteryx",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-flowering-plants",
+    "year": -130000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Flowers Change the World",
+    "hook": "Flowers and fruit appeared, and plants began paying animals to carry their pollen.",
+    "story": "Flowering plants spread rapidly in the Cretaceous, offering nectar and fruit in exchange for pollination and seed dispersal. Their partnership with insects reshaped forests. Today they dominate most land habitats, and much of the food we eat depends on them.",
+    "sensoryNote": "Bright petals and a low buzz of insects, with the sweet, heavy smell of blossom in warm air.",
+    "evidence": "Fossil flowers preserved in fine sediments, and pollen grains with distinctive sculpted surfaces, mark their rise.",
+    "comparePrompt": "Dinosaurs are diversifying on land while these new plants spread among the older conifers.",
+    "narration": "Around one hundred and thirty million years ago, the first flowers opened, and insects began to carry their pollen.",
+    "plateSubject": "A small cluster of pale flowers with an insect hovering close by",
+    "alt": "A few pale open flowers with a small insect hovering just above them.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Flowering Plants",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Flowering plant",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-kpg-impact",
+    "year": -66000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The Impact That Ended an Era",
+    "hook": "An asteroid struck Mexico and ended the age of dinosaurs.",
+    "story": "About 66 million years ago, an asteroid struck the shallow sea off what is now the Yucatán Peninsula. The impact threw dust and sulphur into the air, blocking sunlight and cooling the planet for years. Three quarters of species died out, including all dinosaurs except the birds.",
+    "sensoryNote": "A flash brighter than the Sun, then a wall of hot air, then a dim brown sky falling silent.",
+    "evidence": "A thin worldwide layer of clay rich in iridium, and the buried Chicxulub crater, both record the same event.",
+    "comparePrompt": "The effects reach everywhere: forests in the southern hemisphere fail too, far from the crater.",
+    "narration": "Sixty six million years ago, an asteroid struck the Earth, and the age of the dinosaurs ended.",
+    "plateSubject": "A huge impact plume rising over a dark sea near a distant coastline",
+    "alt": "A tall glowing plume of debris rising from the sea under a dark sky.",
+    "references": [
+      {
+        "label": "NASA — Chicxulub Crater",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Chicxulub crater",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-mammal-radiation",
+    "year": -63000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Mammals Inherit the Earth",
+    "hook": "With the dinosaurs gone, mammals grew larger within a few hundred thousand years.",
+    "story": "After the extinction, the survivors included small mammals that had lived alongside dinosaurs for over a hundred million years. With the large competitors gone, they rapidly diversified into new forms and sizes. Within a few million years there were bats, early hoofed animals and relatives of primates.",
+    "sensoryNote": "Dense new forest undergrowth, loud with insects and birdsong, and small animals moving at every level.",
+    "evidence": "Fossil teeth and jaws from the first few million years after the impact show a rapid jump in mammal size and variety.",
+    "comparePrompt": "Birds also survive and diversify quickly, filling skies left empty by pterosaurs.",
+    "narration": "After the dinosaurs vanished, mammals grew larger and more varied within a few million years.",
+    "plateSubject": "Small varied mammals moving through dense green forest undergrowth",
+    "alt": "Several small mammals of different shapes moving among thick green plants.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Age of Mammals",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Mammal",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-early-primates",
+    "year": -55000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Forward-Facing Eyes",
+    "hook": "Early primates had grasping hands and eyes set forward, giving them depth perception in the trees.",
+    "story": "Early primates were small tree-dwellers with grasping fingers, nails instead of claws and forward-facing eyes. That eye arrangement gives overlapping fields of view and accurate depth perception, useful for judging jumps between branches. Our own lineage belongs to this group.",
+    "sensoryNote": "Dappled green light in a warm canopy, leaves brushing past, and a small hand gripping a thin branch.",
+    "evidence": "Fossil skulls with forward-set eye sockets, and limb bones suited to grasping, identify early primates on three continents.",
+    "comparePrompt": "Elsewhere, early whales are returning to the sea, and grasslands have not yet spread.",
+    "narration": "Around fifty five million years ago, small tree-dwelling primates with grasping hands and forward-facing eyes appeared.",
+    "plateSubject": "A small primate gripping a thin branch in a leafy canopy",
+    "alt": "A small furry animal with large forward-facing eyes holding onto a slender branch.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Primate Origins",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Primate",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-himalaya-uplift",
+    "year": -50000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Mountains Rise From a Collision",
+    "hook": "India crashed into Asia, and the crumpled edge became the highest mountains on Earth.",
+    "story": "About 50 million years ago, the Indian plate, moving north quickly, collided with Asia. The crust buckled and thickened along the join, raising the Himalaya and the Tibetan Plateau. The mountains changed regional rainfall and helped cool the global climate by exposing fresh rock that draws carbon dioxide out of the air.",
+    "sensoryNote": "Cold thin air, a wall of white peaks on the horizon, and wind carrying fine grey dust across bare rock.",
+    "evidence": "Marine fossils high in the Himalaya show that limestone formed on a seafloor is now lifted thousands of metres.",
+    "comparePrompt": "The collision is still going on, and the mountains rise by a few millimetres each year.",
+    "narration": "About fifty million years ago, India collided with Asia, and the Himalaya began to rise.",
+    "plateSubject": "Snow-capped mountain peaks rising above bare brown ridges",
+    "alt": "Sharp snow-covered peaks standing above brown rocky ridges under a pale sky.",
+    "references": [
+      {
+        "label": "USGS — Himalayan Orogeny",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Geology of the Himalaya",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-antarctic-ice",
+    "year": -34000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Antarctica Freezes Over",
+    "hook": "Ice sheets settled permanently on Antarctica, and the planet has had a polar cap ever since.",
+    "story": "Around 34 million years ago, the climate cooled enough for a permanent ice sheet to form on Antarctica. Falling carbon dioxide, shifting ocean currents and the separation of the continent from South America all played a part. Since then Earth has carried at least one polar ice cap without a long break.",
+    "sensoryNote": "A cold wind off grey water, and a white edge of ice creeping out over a dark sea.",
+    "evidence": "Layers of ice-rafted debris in deep-sea cores show when glaciers first began calving into the ocean.",
+    "comparePrompt": "Forests still grow on the margins of Antarctica as the ice takes hold.",
+    "narration": "Around thirty four million years ago, ice sheets settled on Antarctica and have largely stayed there since.",
+    "plateSubject": "A white ice edge growing out over dark cold sea",
+    "alt": "A shelf of white ice extending over dark grey water.",
+    "references": [
+      {
+        "label": "USGS — Antarctic Glaciation",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Antarctic ice sheet",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-grasslands",
+    "year": -20000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Grass Covers the Plains",
+    "hook": "Open grassland spread across continents, and animals evolved teeth for grinding gritty plants.",
+    "story": "Grasses existed earlier, but only around 20 million years ago did they spread into vast open plains. Grasses grow from the base, so grazing does not kill them, and they regrow quickly after fire. Animals that ate them evolved high-crowned teeth and, in many lineages, longer legs for open ground.",
+    "sensoryNote": "Dry grass to the horizon moving in waves of wind, with sharp seed heads catching at your legs.",
+    "evidence": "Grass pollen and silica bodies called phytoliths in ancient soils record when open grassland replaced forest.",
+    "comparePrompt": "Antarctica remains ice-covered, and the polar caps are now a permanent feature of the planet.",
+    "narration": "Around twenty million years ago, grasses spread into vast open plains across the continents.",
+    "plateSubject": "Endless dry grassland bending in wind under a wide sky",
+    "alt": "A wide plain of tall dry grass rippling in the wind beneath an open sky.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Grasslands",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Grassland",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-hominin-split",
+    "year": -7000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Our Lineage Splits Away",
+    "hook": "Roughly seven million years ago, one ape population began walking upright in African woodland.",
+    "story": "Genetic comparisons suggest the human lineage separated from the chimpanzee lineage several million years ago, though the exact date is debated. Fossil finds from Chad and Kenya show that by around six million years ago some apes were walking on two legs. The shift to upright walking came long before large brains.",
+    "sensoryNote": "Warm woodland edge, dry leaves underfoot, and a low branch brushing your shoulder at head height.",
+    "evidence": "A thigh bone shaped for upright walking, and a skull with a forward-set opening at its base, show bipedal posture.",
+    "comparePrompt": "Elsewhere in Africa, giraffes, elephants and antelope graze the spreading savanna.",
+    "narration": "Roughly seven million years ago, our lineage split from the ancestors of chimpanzees, and walking upright came first.",
+    "plateSubject": "An early hominin standing upright at the edge of woodland",
+    "alt": "A dark ape-like figure standing on two legs at the edge of trees.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Human Origins",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Human evolution",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-pleistocene-ice-ages",
+    "year": -2600000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The Ice Ages Begin",
+    "hook": "Ice sheets began advancing and retreating over northern continents in long, repeating cycles.",
+    "story": "Around 2.6 million years ago, large ice sheets started growing over North America and northern Europe, then melting back. The cycles repeated roughly every 41,000 years at first, later stretching to about 100,000 years. Sea level rose and fell by more than a hundred metres with each swing.",
+    "sensoryNote": "Cold air, a grey sky, and a white ice front grinding slowly southward over brown tundra.",
+    "evidence": "Layers of glacial till on land and ice-rafted debris in ocean cores record each advance and retreat.",
+    "comparePrompt": "In Africa, grasslands are expanding and our relatives are beginning to make stone tools.",
+    "narration": "Around two and a half million years ago, great ice sheets began to advance and retreat across the northern continents.",
+    "plateSubject": "A white ice front grinding over brown tundra under a grey sky",
+    "alt": "A wall of white ice pushing across flat brown tundra beneath grey clouds.",
+    "references": [
+      {
+        "label": "USGS — Pleistocene Glaciation",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Quaternary glaciation",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-stone-tools",
+    "year": -2600000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The First Stone Tools",
+    "hook": "Someone struck one stone against another to make a sharp edge, and kept the tool.",
+    "story": "The earliest known stone tools, found in East Africa, are about 2.6 million years old. Their makers selected particular rocks and struck flakes with deliberate angles. Sharp edges opened a new diet, including meat and marrow, and the habit of making tools became part of our lineage.",
+    "sensoryNote": "The hard crack of stone on stone, a scatter of sharp flakes on dry ground, and grit on your fingers.",
+    "evidence": "Flaked cores and sharp-edged flakes in dated sediments at Gona in Ethiopia, with cut marks on nearby animal bones.",
+    "comparePrompt": "Ice sheets are growing in the north, and Africa's grasslands are spreading at the same time.",
+    "narration": "About two and a half million years ago, someone struck one stone against another to make a sharp edge.",
+    "plateSubject": "A sharp stone flake resting on dry cracked ground beside a larger stone",
+    "alt": "A sharp-edged grey stone flake lying on dry cracked earth next to a larger rock.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Oldowan Tools",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Oldowan",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-homo-erectus",
+    "year": -1900000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Tall Walkers Leave Africa",
+    "hook": "A taller human relative with long legs and a larger brain was the first to spread beyond Africa.",
+    "story": "Homo erectus had a body much like ours in proportions, with long legs built for walking and running long distances. It made more carefully shaped stone tools and used fire, though the evidence is debated. Remains from Georgia and Java show it had reached Asia by about 1.8 million years ago.",
+    "sensoryNote": "Hot open ground, dust in the air, and a figure walking upright at a steady pace with a stone in hand.",
+    "evidence": "Skulls and leg bones from East Africa and Eurasia, and stone tool kits found alongside them.",
+    "comparePrompt": "In Europe, the climate swings sharply between cold and mild, and humans are not yet there.",
+    "narration": "Around one point nine million years ago, a taller human relative with long legs began to spread beyond Africa.",
+    "plateSubject": "An upright figure with long legs walking across dry open ground",
+    "alt": "A tall upright figure striding across a dry open plain with dust around the feet.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Homo erectus",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Homo erectus",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "earth-mid-pleistocene",
+    "year": -1000000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The Ice Ages Grow Longer",
+    "hook": "About a million years ago the ice ages changed rhythm, from short cycles to long, deep ones.",
+    "story": "For millions of years the ice sheets had advanced and retreated on a rhythm of roughly 41,000 years. Then, around a million years ago, the cycles lengthened to about 100,000 years and grew far more severe. Why this happened is still unresolved, and it shaped the world our ancestors lived in.",
+    "sensoryNote": "A long cold plain with sparse grass, wind carrying fine snow, and a low grey sky pressing down.",
+    "evidence": "Long records of oxygen isotopes in deep-sea mud, and air bubbles trapped in Antarctic ice, chart these cycles.",
+    "comparePrompt": "Ice cores from Antarctica preserve air from this time, sealed in bubbles for a million years.",
+    "narration": "About a million years ago, the ice ages changed rhythm, stretching into longer and deeper cycles.",
+    "plateSubject": "A cold sparse plain with thin snow blowing across grey ground",
+    "alt": "Thin snow drifting over a flat grey plain beneath a low overcast sky.",
+    "references": [
+      {
+        "label": "NOAA — Ice Cores",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Mid-Pleistocene Transition",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "evo-homo-sapiens",
+    "year": -300000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Our Species Appears",
+    "hook": "Fossils from Morocco show faces like ours existed about 300,000 years ago.",
+    "story": "Fossils found at Jebel Irhoud in Morocco, dated to roughly 300,000 years ago, have modern-looking faces with longer braincases than earlier humans. They are the earliest known fossils assigned to our species, though the story of how our lineage spread across Africa is still being pieced together.",
+    "sensoryNote": "Warm dry hills, the smell of dust and smoke, and voices carrying across a stony valley.",
+    "evidence": "Skulls and jaw fragments at Jebel Irhoud, dated by thermoluminescence, together with stone tools from the same layers.",
+    "comparePrompt": "Ice sheets are retreating in the north, and other human species still live across Africa and Eurasia.",
+    "narration": "About three hundred thousand years ago, faces like ours appear in the fossil record in North Africa.",
+    "plateSubject": "A weathered human-like skull resting on dry rocky ground",
+    "alt": "An ancient human skull lying on dry stone and dust.",
+    "references": [
+      {
+        "label": "Smithsonian collections — Human Origins",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Homo sapiens",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  }
+]

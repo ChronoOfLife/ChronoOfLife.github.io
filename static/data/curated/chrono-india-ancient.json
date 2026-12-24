@@ -1,0 +1,1619 @@
+[
+  {
+    "id": "pre-homo-sapiens-origin",
+    "year": -200000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "First Modern Humans Appear",
+    "hook": "Our species appears in Africa around two hundred thousand years ago.",
+    "story": "For a long time people pictured human origins as a single moment. Fossils and genetic studies now suggest something slower: populations in Africa gradually acquiring the faces and brains we recognise as our own, roughly two hundred thousand years ago. Every person alive today descends from these African populations, and the earliest known fossils of this kind come from Ethiopia.",
+    "sensoryNote": "Dry grass, volcanic stone underfoot, a small band talking in low voices around a fire that will not stay lit.",
+    "evidence": "Fossil skulls and jaw fragments from Omo Kibish in Ethiopia, dated to about two hundred thousand years ago.",
+    "comparePrompt": "The Sahara was greener then, and Neanderthals were already living in Europe and western Asia.",
+    "narration": "Around two hundred thousand years ago, in Africa, the first people with faces like ours were living and dying.",
+    "plateSubject": "A small group of early modern humans knapping stone tools beside a dry East African riverbed",
+    "alt": "Illustration of early modern humans making stone tools beside a dry riverbed in East Africa",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Early modern human",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Nature — Human origins",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-common-maternal-ancestor",
+    "year": -175000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "One Shared Maternal Ancestor",
+    "hook": "Everyone alive today descends from one woman who lived roughly 175,000 years ago.",
+    "story": "By comparing mitochondrial DNA, which is inherited only from mothers, geneticists traced all living people back to a single female ancestor. She was not the only woman alive, and she was not the first human. She is simply the one whose maternal line never broke. Her existence shows how small and connected our species' ancestry is.",
+    "sensoryNote": "Hard to picture: a savannah of tall grass, a handful of families, and one line of mothers that happens to reach us.",
+    "evidence": "No bones can be tied to her. The evidence is mitochondrial DNA, compared across living populations worldwide.",
+    "comparePrompt": "In Europe, Neanderthal populations were established, hunting large animals in cold grasslands.",
+    "narration": "Everyone listening to this shares a maternal ancestor who lived in Africa roughly one hundred seventy five thousand years ago.",
+    "plateSubject": "A woman with a child on her back walking through tall savannah grass at dusk",
+    "alt": "Illustration of a woman carrying a child through tall grass on an African savannah at dusk",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Mitochondrial Eve",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-oldest-shell-beads",
+    "year": -75000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Shell Beads From Blombos Cave",
+    "hook": "People were stringing pierced sea shells into necklaces 75,000 years ago.",
+    "story": "In a cave on the South African coast, archaeologists found small snail shells, each pierced in the same spot, worn from being strung together. Making them took patience and a shared idea of decoration. A bead is a message: it says something about the wearer to other people. This is among the earliest known evidence of that kind of thinking.",
+    "sensoryNote": "Cool cave air, the tick of shells on stone, and salt wind from a shoreline a short walk away.",
+    "evidence": "Perforated sea snail shells from Blombos Cave in South Africa, many worn smooth from stringing.",
+    "comparePrompt": "Elsewhere in Africa and in western Asia, similar pierced shells show the habit was spreading.",
+    "narration": "Seventy five thousand years ago, people on the South African coast pierced sea shells and wore them strung together.",
+    "plateSubject": "A handful of small pierced sea shells lying on a cave floor beside a bone awl",
+    "alt": "Illustration of small pierced sea shells on a cave floor next to a pointed bone tool",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Blombos Cave",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Smithsonian collections",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-engraved-ochre",
+    "year": -73000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The Oldest Known Drawing",
+    "hook": "A piece of red ochre scratched with crossing lines may be the oldest known drawing.",
+    "story": "Someone in Blombos Cave took a lump of iron-rich ochre, ground a flat face onto it, then scratched a neat cross-hatch pattern. The marks serve no practical purpose that anyone can identify. They suggest that people were already holding patterns in their minds and putting them onto objects, which is one working definition of symbolic thought.",
+    "sensoryNote": "Red dust on the fingers, a smooth stone slab, and the soft scrape of a sharp point cutting lines.",
+    "evidence": "A flat ochre slab from Blombos Cave, incised with a deliberate cross-hatch, about 73,000 years old.",
+    "comparePrompt": "In Europe, Neanderthals were also mixing pigments and marking shells, as finds there suggest.",
+    "narration": "About seventy three thousand years ago, someone in a South African cave scratched a careful cross hatch onto a slab of red ochre.",
+    "plateSubject": "A flat red ochre slab with a cross-hatched engraving resting on a cave floor",
+    "alt": "Illustration of a red ochre slab engraved with crossing lines on a cave floor",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Blombos Cave",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Nature — Symbolic behaviour",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-out-of-africa",
+    "year": -70000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Humans Leave Africa",
+    "hook": "A small group crossed out of Africa, and every non-African alive descends from them.",
+    "story": "Genetic studies point to a dispersal of modern humans out of Africa roughly seventy thousand years ago, probably through the Arabian peninsula. The travellers were few. Their descendants spread across Asia, reached Australia, and eventually filled the Americas. The journey took tens of thousands of years and depended on reading coastlines, rivers and seasons.",
+    "sensoryNote": "Low scrub, a hot wind, a narrow sea to cross, and no path except the one the coast offers.",
+    "evidence": "No single fossil marks the departure. The evidence is DNA from living populations plus scattered early tools.",
+    "comparePrompt": "Neanderthals and Denisovans were already spread across Europe and Asia when these newcomers arrived.",
+    "narration": "Roughly seventy thousand years ago, a small group of modern humans left Africa, and their descendants peopled the rest of the world.",
+    "plateSubject": "A line of travellers with bundles crossing low scrubland toward a distant sea",
+    "alt": "Illustration of a small group of travellers crossing dry scrubland toward the sea",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Recent African origin",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Nature — Human dispersal",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-first-painted-caves",
+    "year": -45000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The First Painted Caves",
+    "hook": "People were painting animals on cave walls at least 45,000 years ago.",
+    "story": "In caves from Sulawesi to southern France, people painted animals, hand outlines and abstract marks deep underground, far from daylight. Some were made by blowing pigment around a hand pressed to rock. Making these images meant firelight, prepared pigments and planning. Art this early shows that imagination and ritual were part of human life long before farming.",
+    "sensoryNote": "Dark, cool air, the smell of wet limestone and burning fat, a small flame making the animals seem to move.",
+    "evidence": "Pigment paintings and hand stencils in limestone caves, dated by tests on the mineral crusts above them.",
+    "comparePrompt": "In Australia, people were carving and painting in rock shelters over broadly the same period.",
+    "narration": "By forty five thousand years ago, people were painting animals and hand outlines deep inside caves, by the light of small fires.",
+    "plateSubject": "A painted red ochre bull on a limestone cave wall lit by a small flame",
+    "alt": "Illustration of a red ochre animal painting on a cave wall lit by firelight",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Cave painting",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-bone-flutes",
+    "year": -40000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Flutes Carved From Bone",
+    "hook": "Bird-bone flutes with finger holes survive from about 40,000 years ago.",
+    "story": "In caves in south-western Germany, archaeologists found flutes made from bird bone and mammoth ivory, carefully hollowed and drilled with finger holes. One is made from the wing bone of a griffon vulture. These are among the oldest known musical instruments. Music of this kind needs cooperation, memory and an audience, so it hints at how early groups lived together.",
+    "sensoryNote": "A thin, breathy note echoing off stone, the smell of damp cave earth, and a circle of people listening.",
+    "evidence": "Hollow bird-bone flutes with drilled finger holes from caves in the Swabian Jura, Germany.",
+    "comparePrompt": "People in Africa and Asia were making similar ornaments and pigments at this time.",
+    "narration": "About forty thousand years ago, people in Europe carved flutes from bird bone and played them in caves.",
+    "plateSubject": "A slender hollow bird-bone flute with finger holes lying beside a hearth",
+    "alt": "Illustration of a bone flute with finger holes lying beside a small fire",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Paleolithic flutes",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Music",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-lion-man-figurine",
+    "year": -40000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The Lion Man Carving",
+    "hook": "Someone carved a lion-headed human from mammoth ivory 40,000 years ago.",
+    "story": "The figurine found in a German cave stands about thirty centimetres tall, with a human body and a lion's head. It was carved from mammoth ivory with stone tools and pieced together from many fragments. Nothing in daily life needed such an object. It is the earliest known image of something that does not exist, an imagined being.",
+    "sensoryNote": "Cold cave mouth, ivory dust, and the squeak of a flint blade taking thin curls off a curved tusk.",
+    "evidence": "The Lion Man of Hohlenstein-Stadel, an ivory figurine reassembled from fragments, now in a German museum.",
+    "comparePrompt": "In South Asia, stone tool traditions were changing too, though no carving of this kind survives.",
+    "narration": "Forty thousand years ago, someone carved a figure with a human body and a lion's head out of mammoth ivory.",
+    "plateSubject": "A tall ivory figurine with a human body and a lion head standing on a cave floor",
+    "alt": "Illustration of the ivory Lion Man figurine with a lion head and human body",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Lion-man",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Smithsonian collections",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-last-glacial-peak",
+    "year": -20000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The World at Its Coldest",
+    "hook": "Ice sheets locked up so much water that the seas fell by over a hundred metres.",
+    "story": "During the last glacial maximum, huge ice sheets covered the northern continents and sea levels dropped sharply. Coastlines moved outward, exposing land bridges between islands and mainland. Forests shrank into pockets. People adapted: some followed herds across open steppe, others stayed near coasts. The climate then warmed slowly over thousands of years, reshaping where humans could live.",
+    "sensoryNote": "Bitter wind, dry grass that cuts the hand, and a grey horizon where the sea should be.",
+    "evidence": "Ice cores, raised beaches and pollen records show the colder world and the lower shorelines.",
+    "comparePrompt": "In South Asia, lower seas joined Sri Lanka to the mainland and rivers ran differently.",
+    "narration": "Twenty thousand years ago the world was at its coldest, with ice sheets holding so much water that the seas were far lower.",
+    "plateSubject": "A wide dry plain where a sea once stood, with distant ice on the horizon",
+    "alt": "Illustration of an exposed coastal plain with ice visible far in the distance",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Last Glacial Maximum",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-bhimbetka-rock-art",
+    "year": -10000,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Paintings at Bhimbetka",
+    "hook": "Hundreds of rock shelters in central India hold paintings of hunts, dancers and animals.",
+    "story": "In the sandstone hills south of Bhopal, more than seven hundred shelters carry paintings made over thousands of years. Figures of deer, bison and people with spears were drawn with mineral colours, some in green and red. Many panels overlap, so later artists painted over earlier ones. The site records a long, continuous human presence in the same landscape.",
+    "sensoryNote": "Cool sandstone shade, dry leaf litter, the smell of dust after rain, and pigment flaking under your hand.",
+    "evidence": "Painted shelters in the Vindhya hills, with stone tools and grinding stones found in the same deposits.",
+    "comparePrompt": "In Europe, painted caves were also in use, though the imagery and styles differ greatly.",
+    "narration": "For thousands of years, people painted animals and dancers on the walls of rock shelters in the hills of central India.",
+    "plateSubject": "A rock shelter wall with red paintings of deer and stick figures",
+    "alt": "Illustration of red deer and human figures painted on a rock shelter wall",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-end-of-the-ice-age",
+    "year": -9700,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The Ice Begins to Retreat",
+    "hook": "In a few thousand years the ice sheets collapsed and the modern world took shape.",
+    "story": "As the last ice age ended, temperatures rose, glaciers melted and the seas climbed back. Grasslands and forests shifted, and the animals people hunted changed or became scarce. Groups that had followed herds had to learn new ways of living. Some began managing plants and animals more closely, which set the stage for farming.",
+    "sensoryNote": "Warmer mornings, new shrubs on old tundra, and rivers running brown with meltwater.",
+    "evidence": "Pollen sequences, lake sediments and drowned shorelines record the rapid warming and rising seas.",
+    "comparePrompt": "In South Asia, the monsoon strengthened, and the Thar region was greener than it is now.",
+    "narration": "Around ninety seven hundred years before the common era, the last ice age was ending and the climate was turning warmer and wetter.",
+    "plateSubject": "Meltwater streams braiding across a tundra plain with new shrubs sprouting",
+    "alt": "Illustration of meltwater streams crossing a tundra plain with young shrubs",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Holocene",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Ice age",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-first-farming",
+    "year": -9500,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Farming Begins",
+    "hook": "People started planting and harvesting grain, and nothing about human life stayed the same.",
+    "story": "In several parts of the world, at different times, people began sowing seeds, tending stands of grain and staying put to harvest. Farming produced more food per hectare, but it tied families to one place, made harvests risky, and led to stored wealth. It is the change that eventually made villages, cities and states possible.",
+    "sensoryNote": "Sun on bent backs, the rasp of a flint sickle on stalks, chaff in the air and grain dust in the throat.",
+    "evidence": "Sickle blades with a glossy sheen from cutting grass, grinding stones, and stores of early cultivated grain.",
+    "comparePrompt": "Farming appeared separately in East Asia with millet and rice, and later in the Americas with maize.",
+    "narration": "Roughly ninety five hundred years before the common era, people in western Asia began planting and harvesting grain instead of only gathering it.",
+    "plateSubject": "A woman cutting ripe grain with a flint sickle in a small early field",
+    "alt": "Illustration of a woman harvesting grain with a flint sickle in an early field",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Neolithic Revolution",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Agriculture",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-first-herders",
+    "year": -8500,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The First Herders",
+    "hook": "People began keeping sheep and goats, and animals became walking savings.",
+    "story": "Keeping animals rather than hunting them changed daily work. Herds needed water, pasture and protection, and they produced milk, wool and young animals on a schedule people could plan around. Herders could move to poorer land that farmers could not use. The partnership of people and livestock spread quickly across Asia and Africa.",
+    "sensoryNote": "Dust, the smell of a goat pen, bells at dusk, and the bleating of animals waiting to be milked.",
+    "evidence": "Bones of domesticated sheep and goats, with age patterns showing herds kept for milk and wool.",
+    "comparePrompt": "In South Asia, farming villages at Mehrgarh were already keeping animals alongside their crops.",
+    "narration": "By eighty five hundred years before the common era, people were keeping herds of sheep and goats rather than only hunting wild animals.",
+    "plateSubject": "A herder leading a small flock of goats down a dusty path at dusk",
+    "alt": "Illustration of a herder with goats on a dusty path at dusk",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Domestication",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Livestock",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-mehrgarh-dentistry",
+    "year": -7000,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "The Earliest Known Dentistry",
+    "hook": "At Mehrgarh, people drilled holes into living teeth using fine flint tips.",
+    "story": "Eleven teeth from Mehrgarh, mostly from adults, carry neat drilled holes in their chewing surfaces. Microscopic study of the wear suggests the drilling happened while the person was alive, and that the cavities were then worked. It is the earliest known dentistry anywhere. Someone had the skill, the tools and the confidence to put a sharp point into a neighbour's tooth.",
+    "sensoryNote": "A hand holding a small head steady, the whine of flint on enamel, and no anaesthetic at all.",
+    "evidence": "Drilled molar crowns from Mehrgarh, with microscopic wear patterns indicating drilling during life.",
+    "comparePrompt": "Elsewhere, healers were using plants and bone tools, but no drilled teeth this early are known.",
+    "narration": "At Mehrgarh, around seven thousand years before the common era, people drilled holes in teeth using fine flint tips.",
+    "plateSubject": "A close view of a prehistoric human molar with a drilled hole in its crown",
+    "alt": "Illustration of a human molar with a small drilled hole in the chewing surface",
+    "references": [
+      {
+        "label": "Nature — Prehistoric dentistry",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Mehrgarh",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-mehrgarh-farming",
+    "year": -7000,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Mehrgarh Plants the First Crops",
+    "hook": "The earliest farmers in South Asia grew wheat and barley in Balochistan around 7000 BCE.",
+    "story": "At Mehrgarh, on the plain west of the Indus, people built mudbrick houses and stored wheat and barley. They also kept goats and sheep, and buried their dead beneath the floors with ornaments. Farming here came early, close in time to its beginnings in western Asia, and it set off a long shift from wandering to settled village life.",
+    "sensoryNote": "Thick mudbrick walls, the smell of stored grain, goats underfoot, and dust rising from a threshing floor.",
+    "evidence": "Mudbrick houses, storage pits with wheat and barley, animal bones and burials with shell and stone ornaments.",
+    "comparePrompt": "In western Asia, farming villages were already centuries old when Mehrgarh began.",
+    "narration": "Around seven thousand years before the common era, people at Mehrgarh in Balochistan were growing wheat and barley and living in mudbrick houses.",
+    "plateSubject": "Mudbrick houses beside a grain storage pit with goats grazing nearby",
+    "alt": "Illustration of mudbrick houses and a grain pit with goats grazing",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Mehrgarh",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-first-towns",
+    "year": -7000,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The First Towns",
+    "hook": "Thousands of people began living packed together, houses sharing walls, before any king or writing.",
+    "story": "Settlements such as Catalhoyuk in Anatolia and Jericho in the Levant grew far larger than villages. Houses were built shoulder to shoulder and entered through the roof. People lived this close without obvious palaces or temples. Living at that density meant new problems: rubbish, fire, disputes, and the need for shared rules.",
+    "sensoryNote": "Smoke seeping through a roof opening, plaster walls warm to the touch, the noise of neighbours overhead.",
+    "evidence": "Excavated mudbrick houses, plastered floors and crowded burials beneath the floors of Anatolian and Levantine towns.",
+    "comparePrompt": "In South Asia, farming villages were spreading, though nothing yet on this scale had appeared.",
+    "narration": "Around seven thousand years before the common era, towns of several thousand people were growing up, with houses built wall to wall.",
+    "plateSubject": "Flat-roofed mudbrick houses packed together, with smoke rising from roof openings",
+    "alt": "Illustration of tightly packed flat-roofed mudbrick houses with smoke rising",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Catalhoyuk",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-first-irrigation",
+    "year": -5500,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Canals Carry Water",
+    "hook": "Farmers dug channels to move river water onto dry fields, and harvests grew more reliable.",
+    "story": "Rivers flood on their own schedule, not the farmer's. Digging ditches to lead water onto fields let people grow crops away from the channel and water them in dry months. Irrigation demanded cooperation, since a canal serves many fields at once. Managing that shared work encouraged the growth of local leadership.",
+    "sensoryNote": "Wet clay under bare feet, the slap of water in a channel, mud smell, and insects over standing water.",
+    "evidence": "Traces of ancient canals and field boundaries cut into soil, visible in excavations and old aerial photographs.",
+    "comparePrompt": "In South Asia, the first farming villages of Balochistan relied on seasonal floods and simple channels.",
+    "narration": "By fifty five hundred years before the common era, farmers were digging canals to carry river water onto their fields.",
+    "plateSubject": "A narrow earth canal carrying water between small green fields",
+    "alt": "Illustration of a narrow irrigation canal running between small cultivated fields",
+    "references": [
+      {
+        "label": "Encyclopaedia Britannica — Irrigation",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — History of irrigation",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-mehrgarh-cotton",
+    "year": -5000,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "The First Cotton Thread",
+    "hook": "The oldest evidence of cotton being spun and woven comes from Mehrgarh.",
+    "story": "Cotton grows naturally in the region, but turning its short fibres into thread is skilled work. At Mehrgarh, impressions of cloth and twisted thread survive in copper ornaments and in soil, along with cotton seeds. Cotton cloth eventually became one of South Asia's great exports, and its earliest thread was spun here.",
+    "sensoryNote": "Seeds fluffed with white fibre, the creak of a spindle, and cloth pressed into wet clay by accident.",
+    "evidence": "Cotton seeds and impressions of woven cloth and thread preserved in copper ornaments at Mehrgarh.",
+    "comparePrompt": "In the Nile valley, linen from flax was the common cloth; cotton was still a novelty.",
+    "narration": "By five thousand years before the common era, people at Mehrgarh were spinning cotton into thread and weaving it into cloth.",
+    "plateSubject": "A woman twisting cotton fibre into thread with a small wooden spindle",
+    "alt": "Illustration of a woman spinning cotton thread with a wooden spindle",
+    "references": [
+      {
+        "label": "Wikipedia contributors — History of cotton",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Cotton",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-bagor-mesolithic-camp",
+    "year": -4000,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "A Hunter's Camp at Bagor",
+    "hook": "People lived for thousands of years at Bagor, hunting and gathering beside a seasonal stream.",
+    "story": "Bagor in Rajasthan preserves one of the longest records of hunter-gatherer life in India. Small stone blades, animal bones and hearths show repeated occupation over millennia. Later layers contain pottery and evidence of herding, so the site captures the slow change from foraging to farming rather than a sudden break.",
+    "sensoryNote": "Shallow stream water, thorn scrub, ash from a small fire, and stone chips scattered around a working spot.",
+    "evidence": "Microlithic stone tools, animal bones, hearths and later pottery from excavated layers at Bagor.",
+    "comparePrompt": "In the Nile valley and Mesopotamia, farming villages were already well established.",
+    "narration": "At Bagor in Rajasthan, people hunted and gathered beside a seasonal stream for thousands of years.",
+    "plateSubject": "A small camp of hide shelters beside a shallow stream in thorn scrub",
+    "alt": "Illustration of hide shelters beside a shallow stream among thorn bushes",
+    "references": [
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Mesolithic",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-invention-of-the-wheel",
+    "year": -3500,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The Wheel Turns",
+    "hook": "A potter's wheel and a cart wheel appeared within a few centuries of each other.",
+    "story": "The wheel seems to have been invented more than once, first for shaping pottery and then for moving loads. A wheel needs a round axle hole, a sturdy frame and smooth ground, so it spread along trade routes rather than everywhere at once. Carts changed how much grain, stone or timber one person could shift.",
+    "sensoryNote": "Wood groaning under load, a dusty track, and the squeal of an axle that needs grease.",
+    "evidence": "Early depictions of wheeled vehicles on seals and pots, plus surviving wooden wheel fragments from wet sites.",
+    "comparePrompt": "In the Indus region, wheel-made pottery was becoming standard, though carts appear later.",
+    "narration": "Around thirty five hundred years before the common era, people began using wheels, first for pottery and soon for carts.",
+    "plateSubject": "A solid wooden disc wheel on a loaded ox cart on a dusty track",
+    "alt": "Illustration of a solid wooden wheel on an ox-drawn cart on a dirt track",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Wheel",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — History of technology",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-harappa-early-settlement",
+    "year": -3300,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Harappa's First Village",
+    "hook": "Before the great city, Harappa was a village making wheel-turned pottery and mudbrick houses.",
+    "story": "The earliest layers at Harappa show a farming settlement on the banks of a river channel. Its people made pottery on a fast wheel, used copper, and traded for shells and stones from far away. Over centuries these villages grew into the planned cities of the Indus tradition, with writing, standard weights and standard brick sizes.",
+    "sensoryNote": "Wet river mud, smoke from firing pots, and a potter's wheel spinning with a soft hum.",
+    "evidence": "Early mudbrick walls, kiln debris and wheel-made pottery from the lowest levels at Harappa.",
+    "comparePrompt": "In Mesopotamia, cities with temples and writing were already centuries old.",
+    "narration": "Around thirty three hundred years before the common era, Harappa was a growing village on a river bank, making pottery on a fast wheel.",
+    "plateSubject": "A potter shaping a pot on a spinning wheel outside a mudbrick house",
+    "alt": "Illustration of a potter working at a wheel outside a mudbrick house",
+    "references": [
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Harappa",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-bronze-casting",
+    "year": -3300,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Bronze and Moulds",
+    "hook": "Mixing copper with tin made a metal hard enough to change tools and weapons.",
+    "story": "Bronze melts at lower temperatures than pure copper and casts more cleanly. Making it required finding tin, which is rare and often far from copper sources. That need created long-distance trade. Moulds, crucibles and slag appear in the archaeological record, showing that metalworking became a specialised craft with its own secrets and status.",
+    "sensoryNote": "Sharp fumes, orange metal in a clay crucible, the hiss of a pour, and soot on every surface.",
+    "evidence": "Clay moulds, crucibles, slag and cast bronze objects from early metalworking sites.",
+    "comparePrompt": "In the Indus region, copper tools were in use, and bronze would soon appear in its cities.",
+    "narration": "Around thirty three hundred years before the common era, metalworkers learned to mix copper with tin and cast bronze.",
+    "plateSubject": "Molten bronze being poured from a clay crucible into a stone mould",
+    "alt": "Illustration of molten bronze poured from a crucible into a mould",
+    "references": [
+      {
+        "label": "Encyclopaedia Britannica — Bronze Age",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Metallurgy",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-earliest-writing",
+    "year": -3200,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Writing Begins",
+    "hook": "Clay tokens became marks on tablets, and accounting turned into writing.",
+    "story": "In southern Mesopotamia, temple officials needed to record grain, livestock and labour. They pressed shaped tokens into clay, then began drawing the shapes instead. Those pictures became wedge-shaped signs. Writing began as bookkeeping, not poetry, but it soon carried laws, letters and stories, and it changed how memory and power worked.",
+    "sensoryNote": "Damp clay under a thumb, the scratch of a reed stylus, and shelves of drying tablets in a dim store room.",
+    "evidence": "Clay tablets with early pictographic and wedge-shaped signs, along with the counting tokens they replaced.",
+    "comparePrompt": "In the Indus region, potters were marking pots with signs that may already be a script.",
+    "narration": "Around thirty two hundred years before the common era, accountants in Mesopotamia began pressing signs into clay, and writing was born.",
+    "plateSubject": "A hand pressing a reed stylus into a wet clay tablet",
+    "alt": "Illustration of a hand using a reed stylus to mark a damp clay tablet",
+    "references": [
+      {
+        "label": "Wikipedia contributors — History of writing",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Cuneiform",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-dholavira-reservoirs",
+    "year": -2600,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Dholavira's Water Reservoirs",
+    "hook": "A Harappan city on a dry island cut enormous stone tanks to store rainwater.",
+    "story": "Dholavira stands on Khadir island in the Rann of Kutch, a place with little rain and salty ground. Its builders cut a series of large reservoirs into the bedrock and lined them, catching monsoon runoff from channels and drains. The city was planned around water: storing it, saving it and keeping it out of the streets.",
+    "sensoryNote": "Cracked white salt flats, dry wind, and deep stone tanks holding the smell of last season's rain.",
+    "evidence": "Stepped stone reservoirs, check dams and channels excavated at Dholavira in Gujarat.",
+    "comparePrompt": "In Egypt, farmers depended on the Nile flood, managed by basins rather than tanks.",
+    "narration": "Around twenty six hundred years before the common era, the city of Dholavira carved huge stone reservoirs to catch and hold rainwater.",
+    "plateSubject": "Deep stepped stone reservoirs cut into bedrock beside a walled city",
+    "alt": "Illustration of large stepped stone water tanks beside ancient walls",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-harappa-city",
+    "year": -2600,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Harappa Becomes a City",
+    "hook": "Harappa spread over a hundred hectares, with granaries, workshops and streets laid on a plan.",
+    "story": "Around 2600 BCE, Harappa grew into a large city with raised platforms, brick-lined streets and separate working areas. Its granaries and workshops suggest stored surplus and organised craft. The city was rebuilt on roughly the same plan many times, which implies some continuing authority that could coordinate labour and building.",
+    "sensoryNote": "Baked brick underfoot, dust from a threshing floor, and the tap of a chisel squaring a brick.",
+    "evidence": "Brick platforms, streets, granary foundations and craft debris excavated at Harappa in Punjab, Pakistan.",
+    "comparePrompt": "In Egypt, the pyramids were already standing and pharaohs ruled a unified kingdom.",
+    "narration": "Around twenty six hundred years before the common era, Harappa grew into a large planned city of brick streets and granaries.",
+    "plateSubject": "Brick streets and raised platforms of an Indus city with granary foundations",
+    "alt": "Illustration of brick streets and granary foundations in an ancient Indus city",
+    "references": [
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Harappa",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-mohenjo-daro-city",
+    "year": -2600,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Mohenjo-daro's Straight Streets",
+    "hook": "Its streets ran on a grid, and most houses had a bathing area and a drain to the lane.",
+    "story": "Mohenjo-daro was laid out on a grid of wide streets running north to south and east to west. Houses were built around courtyards, with wells and bathrooms, and wastewater ran into covered drains along the lanes. Nothing about this was accidental. Someone planned the streets, the drains and the brick sizes before building began.",
+    "sensoryNote": "Sun on baked brick, water drawn from a well, and the sound of a drain running under a lane.",
+    "evidence": "Excavated streets, courtyard houses, wells and covered drains at Mohenjo-daro in Sindh, Pakistan.",
+    "comparePrompt": "In Mesopotamia, city streets were often narrow and irregular, with drains less systematic.",
+    "narration": "Around twenty six hundred years before the common era, Mohenjo daro was built on a grid, with wells, bathrooms and covered drains.",
+    "plateSubject": "A wide brick street with covered drains and courtyard house walls",
+    "alt": "Illustration of a wide brick street lined with drains and courtyard walls",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Mohenjo-daro",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-rakhigarhi",
+    "year": -2600,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Rakhigarhi, the Largest Harappan Site",
+    "hook": "The biggest known Indus city lies in Haryana, spread over several hundred hectares.",
+    "story": "Rakhigarhi, near Hisar in Haryana, is the largest known Harappan settlement. Excavations have uncovered mudbrick houses, drains, granaries, bead workshops and a cemetery. Its size suggests it was a major centre in its own right, not a satellite of the cities in Pakistan. Work there continues, and it has reshaped maps of the Indus world.",
+    "sensoryNote": "Flat wheat fields, brick rubble underfoot, and the dry heat of a Haryana afternoon.",
+    "evidence": "Brick walls, drains, granary foundations, bead-making debris and burials excavated at Rakhigarhi.",
+    "comparePrompt": "In Mesopotamia, large cities such as Ur were also organised around temples and stored grain.",
+    "narration": "Rakhigarhi in Haryana is the largest known city of the Indus civilisation, with drains, granaries and a cemetery.",
+    "plateSubject": "Low excavated brick walls and a burial area in flat farmland",
+    "alt": "Illustration of excavated brick walls and a burial area in flat farmland",
+    "references": [
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Rakhigarhi",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-dholavira-signboard",
+    "year": -2500,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "A Signboard at the City Gate",
+    "hook": "Ten large signs of the Indus script were set above a gateway at Dholavira.",
+    "story": "Near the north gate of Dholavira, excavators found pieces of a large polished signboard with ten signs, each roughly thirty-seven centimetres high. It probably stood where everyone entering could see it. If so, it is one of the earliest known public signs, though what it announced remains unknown.",
+    "sensoryNote": "Polished gypsum glowing white in the sun, a gateway shadow, and the press of people coming in.",
+    "evidence": "Fragments of a large inscribed board in gypsum, with ten signs, found near the north gate at Dholavira.",
+    "comparePrompt": "In Egypt, temple walls carried long hieroglyphic inscriptions meant to be seen and read.",
+    "narration": "At Dholavira, ten enormous signs of the Indus script were set up near a city gate, and their message is still unknown.",
+    "plateSubject": "Large white gypsum board fragments with Indus signs leaning by a gateway",
+    "alt": "Illustration of large inscribed white board fragments beside a city gateway",
+    "references": [
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Dholavira",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-indus-seals",
+    "year": -2500,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Seals With an Unread Script",
+    "hook": "Thousands of tiny carved seals carry a script that has never been deciphered.",
+    "story": "Indus seals are usually square, made of soft stone, and carved with an animal and a short line of signs. They were pressed into clay to mark goods, and they may also have marked identity. The signs number in the hundreds and the inscriptions are very short, which is one reason no one has convincingly read them.",
+    "sensoryNote": "A palm-sized stone seal, cool and slightly gritty, and the click of it pressed into wet clay.",
+    "evidence": "Thousands of steatite seals and clay sealings, many with a humped animal and a line of signs.",
+    "comparePrompt": "In Mesopotamia, cuneiform was already being read and copied by scribal schools.",
+    "narration": "Indus seals carried a script of hundreds of signs, and after a century of study nobody can yet read it.",
+    "plateSubject": "A square stone seal carved with a humped animal and a row of signs",
+    "alt": "Illustration of a square Indus seal showing an animal and script signs",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Indus script",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-lothal-dockyard",
+    "year": -2400,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Lothal's Tidal Dockyard",
+    "hook": "Lothal had a brick basin that filled and emptied with the tide, so boats could float in.",
+    "story": "At Lothal in Gujarat, excavators found a large rectangular basin of baked brick with an inlet channel and a spillway. If it was a dockyard, the tide did the work of moving boats in and out. Beside it lay workshops making beads and copper goods, and a warehouse on a raised platform. The town was a port on routes to the Gulf.",
+    "sensoryNote": "Grey tidal water sliding up a brick ramp, salt in the air, and the knock of boats against stone.",
+    "evidence": "A brick basin with inlet and spillway, a raised warehouse platform and bead workshops excavated at Lothal.",
+    "comparePrompt": "In the Persian Gulf, Dilmun ports were trading copper and goods with Mesopotamia.",
+    "narration": "At Lothal in Gujarat, a brick basin filled with the tide, letting boats float in and out of an Indus port town.",
+    "plateSubject": "A brick tidal basin with a ramp and a small boat resting at the water's edge",
+    "alt": "Illustration of a brick dock basin with a ramp and a moored boat",
+    "references": [
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Lothal",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-indus-decline",
+    "year": -1900,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "The Cities Empty",
+    "hook": "Within a few centuries, the great Indus cities were largely abandoned.",
+    "story": "After about 1900 BCE, the big cities lost their populations. Rivers shifted, the monsoon weakened, and long-distance trade contracted. People did not vanish; they moved into smaller villages to the east and south, and the script and standard weights fell out of use. The end was gradual, uneven, and probably different in each region.",
+    "sensoryNote": "Empty rooms filling with blown sand, a broken drain, and silence where a workshop used to be.",
+    "evidence": "Abandoned upper levels at Indus cities, with later villages and changed pottery styles nearby.",
+    "comparePrompt": "In Mesopotamia, cities such as Babylon were rising again under new dynasties.",
+    "narration": "After about nineteen hundred years before the common era, the great Indus cities were emptying, as rivers shifted and trade shrank.",
+    "plateSubject": "An abandoned brick house half filled with drifted sand",
+    "alt": "Illustration of an empty brick room with sand drifted against the walls",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Late Harappan",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-first-alphabet",
+    "year": -1800,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "The First Alphabet",
+    "hook": "Scribes in the eastern Mediterranean reduced writing to about thirty simple signs.",
+    "story": "Earlier scripts used hundreds of signs. Then, in the eastern Mediterranean, scribes began writing with about thirty signs, each standing for a single sound, borrowing pictures of objects for their first letters. The idea travelled with traders. Greek and Latin letters descend from it, and Kharosthi in the northwest of South Asia is thought to borrow from the same family.",
+    "sensoryNote": "Scratched potsherds, a scribe's reed pen, and the tang of a harbour where ships unload cedar and tin.",
+    "evidence": "Short inscriptions on stone, bronze and pottery from the Levant, using a small set of letter shapes.",
+    "comparePrompt": "In China, a very different system was developing, with signs standing for words rather than sounds.",
+    "narration": "Around eighteen hundred years before the common era, scribes in the eastern Mediterranean began writing with a few dozen signs for sounds.",
+    "plateSubject": "A hand scratching early alphabetic letters onto a broken piece of pottery",
+    "alt": "Illustration of a hand scratching letter shapes onto a potsherd",
+    "references": [
+      {
+        "label": "Wikipedia contributors — History of the alphabet",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Alphabet",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-rigveda-hymns",
+    "year": -1500,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "The Rigveda Is Composed",
+    "hook": "More than a thousand hymns were composed and then memorised with exact precision for centuries.",
+    "story": "The Rigveda is a collection of hymns in an early form of Sanskrit, composed over centuries in the northwest of the subcontinent. Before writing was used for them, they were preserved by recitation with strict attention to every syllable and accent. That oral discipline kept the text remarkably stable, and it is among the oldest religious texts still in use.",
+    "sensoryNote": "A chant rising and falling in a courtyard at dawn, and the smell of a ghee fire.",
+    "evidence": "The text itself, preserved orally and later written down, with its archaic vocabulary and ritual detail.",
+    "comparePrompt": "In Egypt, funerary texts were being written on papyrus for the dead to carry.",
+    "narration": "Around fifteen hundred years before the common era, poets in the northwest of South Asia composed hymns that were memorised and passed down exactly.",
+    "plateSubject": "A group of men reciting beside a small ritual fire at dawn",
+    "alt": "Illustration of people chanting beside a small fire in a courtyard",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Rigveda",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Vedic religion",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-iron-ganga-valley",
+    "year": -1200,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Iron Comes to the Ganga Plain",
+    "hook": "Iron tools and weapons spread through the Ganga valley, helping clear dense forest.",
+    "story": "Iron appears in the Ganga valley in the centuries around 1200 BCE, often with a distinctive grey pottery. Iron axes and ploughs made it possible to clear heavy forest and work stiff soils. Settlements spread, and the population grew. Iron also made weapons cheaper, which changed warfare and, in time, politics.",
+    "sensoryNote": "A ring of hammered iron, charcoal smoke, and the crack of roots giving way under an axe.",
+    "evidence": "Iron tools, slag and painted grey ware pottery from excavated village sites in the Ganga plain.",
+    "comparePrompt": "In the eastern Mediterranean, iron was also spreading as bronze kingdoms collapsed.",
+    "narration": "Around twelve hundred years before the common era, iron tools reached the Ganga valley, making it easier to clear forest and plough heavy soil.",
+    "plateSubject": "An iron axe head resting on a cut tree stump in dense forest",
+    "alt": "Illustration of an iron axe embedded in a stump amid cleared forest",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Painted Grey Ware culture",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "pre-iron-smelting",
+    "year": -1200,
+    "timeHorizon": "past",
+    "region": "global",
+    "title": "Iron Replaces Bronze",
+    "hook": "Iron ore is common, but smelting it well took centuries to master.",
+    "story": "Iron is harder to work than bronze: it needs higher temperatures and careful hammering. Once smiths learned to control the furnace, though, ordinary rock became tools and weapons, and the need for distant tin faded. Iron tools cleared land faster, and iron ploughs and axes slowly changed farming across Eurasia.",
+    "sensoryNote": "Roaring charcoal, a shower of sparks, hot scale on the floor, and ringing hammer blows.",
+    "evidence": "Iron slag, furnace fragments and early iron tools found in excavations across western Asia and beyond.",
+    "comparePrompt": "In the Ganga valley, iron tools appear around this time and help clear dense forest.",
+    "narration": "Around twelve hundred years before the common era, smiths across western Asia learned to smelt iron reliably.",
+    "plateSubject": "A blacksmith hammering a glowing iron bar on a stone anvil",
+    "alt": "Illustration of a blacksmith shaping hot iron on an anvil",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Iron Age",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Iron",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-megalithic-burials",
+    "year": -1000,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Stone Tombs of the South",
+    "hook": "Across southern India, people built stone chambers and filled them with pots, iron and gold.",
+    "story": "From around 1000 BCE, communities in the Deccan and further south buried their dead in stone-lined chambers, sometimes under large capstones, with pots, iron tools and ornaments. These megalithic burials show iron working and long-distance exchange reaching the peninsula early. Many are still visible as circles of stone in fields.",
+    "sensoryNote": "Red earth, a low stone circle, broken pottery at the edge, and wind across open farmland.",
+    "evidence": "Stone burial chambers, capstones, iron implements and pottery excavated from megalithic sites in South India.",
+    "comparePrompt": "In northern Europe, people were also raising stone tombs and standing stones.",
+    "narration": "Around a thousand years before the common era, people in southern India buried their dead in stone chambers with iron tools and pots.",
+    "plateSubject": "A low stone burial circle of slabs on red earth with pottery fragments",
+    "alt": "Illustration of a stone burial circle on red soil with broken pots",
+    "references": [
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Megalith",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-mahajanapadas",
+    "year": -600,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Sixteen Great States",
+    "hook": "By the sixth century BCE, sixteen large states competed across the Ganga plain.",
+    "story": "Buddhist and Jain texts list sixteen mahajanapadas, from Gandhara in the northwest to Magadha in the east. Most were kingdoms; a few were republics run by assemblies. They fought over river routes and fertile land, built capitals and taxed farmers. Magadha, with its iron and its rivers, would absorb the rest.",
+    "sensoryNote": "Dust from an army on the move, ferry bells at a river crossing, and grain being counted into baskets.",
+    "evidence": "Lists in early Buddhist and Jain texts, plus fortified capitals and coins found by archaeologists.",
+    "comparePrompt": "In Greece, city-states were experimenting with citizen assemblies at the same time.",
+    "narration": "By the sixth century before the common era, sixteen large states were competing for land and river trade across the Ganga plain.",
+    "plateSubject": "A fortified mud rampart and wooden gate beside a wide river",
+    "alt": "Illustration of an earthen rampart and wooden gate beside a river",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Mahajanapadas",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — India",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-takshashila",
+    "year": -600,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Takshashila, City of Teachers",
+    "hook": "Students travelled to Takshashila to study medicine, law, statecraft and archery.",
+    "story": "Takshashila, in the northwest near the trade roads to Central Asia, became famous as a place of learning. Teachers took pupils individually or in small groups, and students came from far away. Subjects included medicine, grammar, statecraft and military training. It was not a university with degrees, but a city where knowledge was a business and a tradition.",
+    "sensoryNote": "A shaded courtyard, the murmur of recitation, and the smell of ink and dust from a busy road.",
+    "evidence": "Ruins at Bhir Mound and Sirkap, plus later accounts describing the city's teachers and students.",
+    "comparePrompt": "In Greece, philosophers were teaching in Athens around the same period.",
+    "narration": "By the sixth century before the common era, Takshashila in the northwest was drawing students who came to learn medicine, law and statecraft.",
+    "plateSubject": "A shaded courtyard where a teacher instructs a small group of students",
+    "alt": "Illustration of a teacher and students seated in a shaded courtyard",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Takshashila",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Taxila",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-vajji-confederacy",
+    "year": -600,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "A Republic at Vaishali",
+    "hook": "The Vajji confederacy was governed through assemblies, not by a single king.",
+    "story": "North of the Ganga, the Vajji confederacy, led by the Licchavis of Vaishali, was run through meetings of elders and representatives. Decisions were debated in assembly halls, and Buddhist texts describe the procedures in some detail. Such republics were unusual in the ancient world and show that early South Asia experimented with shared rule.",
+    "sensoryNote": "A crowded hall, raised voices, a speaker standing to be heard, and dust settling after the meeting.",
+    "evidence": "References in early Buddhist texts, together with the excavated mud ramparts of ancient Vaishali.",
+    "comparePrompt": "In Athens, citizens were also meeting in assembly, though citizenship there was narrowly defined.",
+    "narration": "Around the sixth century before the common era, the Vajji confederacy in north India made decisions through assemblies rather than a single king.",
+    "plateSubject": "An assembly hall with elders seated on raised platforms facing a speaker",
+    "alt": "Illustration of an assembly of elders listening to a speaker in a hall",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Vajjika League",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Vaishali",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-buddha-teachings",
+    "year": -500,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "The Buddha Begins Teaching",
+    "hook": "A wandering teacher in the Ganga plain taught that craving lies at the root of suffering.",
+    "story": "Siddhartha Gautama, born into a ruling family and later called the Buddha, left home to seek an end to suffering. After years of practice he taught a middle path between indulgence and extreme austerity. He spoke in languages ordinary people understood, and his students memorised and passed on his discourses. His exact dates are debated.",
+    "sensoryNote": "A grove at dusk, robes drying on branches, and the low murmur of a teacher's voice.",
+    "evidence": "The earliest Buddhist texts, preserved orally, along with stupas and monasteries at sites linked to his life.",
+    "comparePrompt": "In China, Confucius and the early Daoist thinkers were teaching within a similar span of centuries.",
+    "narration": "Around the fifth century before the common era, the Buddha taught that craving lies at the root of suffering, and his students memorised his words.",
+    "plateSubject": "A seated teacher in simple robes speaking to a small circle of listeners under trees",
+    "alt": "Illustration of a robed teacher addressing listeners beneath trees",
+    "references": [
+      {
+        "label": "Encyclopaedia Britannica — Buddha",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Gautama Buddha",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-mahavira",
+    "year": -500,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Mahavira and the Jains",
+    "hook": "Mahavira taught strict non-violence and self-control, and Jain communities still follow it.",
+    "story": "Mahavira, a contemporary of the Buddha in the same region, is regarded by Jains as the last of the great teachers of their tradition. He emphasised non-violence towards all living beings, truthfulness and severe self-discipline. Jain monks and nuns were known for sweeping the ground before them to avoid harming insects. His followers preserved his teachings orally.",
+    "sensoryNote": "A soft brush sweeping a path, a barefoot walk, and the hush of people careful not to step on anything alive.",
+    "evidence": "Early Jain texts and the austere practices recorded among monastic communities that still continue.",
+    "comparePrompt": "In Greece, Pythagoras and his followers were also teaching restraint and respect for living things.",
+    "narration": "Around the same period, Mahavira taught strict non violence and self discipline, and his followers became the Jain community.",
+    "plateSubject": "A barefoot monk gently sweeping the path ahead with a soft brush",
+    "alt": "Illustration of a monk sweeping the ground ahead with a brush",
+    "references": [
+      {
+        "label": "Encyclopaedia Britannica — Mahavira",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Jainism",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-panini-grammar",
+    "year": -400,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Panini Writes a Grammar",
+    "hook": "Panini described Sanskrit in about four thousand compact rules that still work.",
+    "story": "Panini's grammar of Sanskrit, the Ashtadhyayi, sets out the language in roughly four thousand short rules built from an artificial vocabulary of technical terms. It describes sounds, word formation and sentence structure with great economy. Scholars still admire its design, and it has been compared to a formal system long before computers existed.",
+    "sensoryNote": "A palm-leaf strip, a stylus scratching letters, and a student repeating a rule until it sticks.",
+    "evidence": "The text of the Ashtadhyayi, transmitted with unusual accuracy, and later commentaries on it.",
+    "comparePrompt": "In Greece, grammarians were also beginning to analyse language systematically.",
+    "narration": "Around the fourth century before the common era, Panini described Sanskrit in about four thousand short rules that scholars still study today.",
+    "plateSubject": "A scholar dictating rules while a student writes on a palm leaf",
+    "alt": "Illustration of a scholar and a student writing rules on palm leaves",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Panini",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Sanskrit language",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-chandragupta-maurya",
+    "year": -321,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Chandragupta Founds an Empire",
+    "hook": "A young ruler from Magadha took the Ganga plain and then most of the subcontinent.",
+    "story": "Around 321 BCE, Chandragupta Maurya overthrew the Nanda dynasty in Magadha and began expanding. Within a generation his empire stretched from the Hindu Kush towards the Deccan. Greek sources describe dealings with Seleucus, a successor of Alexander, including a treaty and exchanged envoys. It was the largest state South Asia had yet seen.",
+    "sensoryNote": "War elephants shifting on a riverbank, dust, and the creak of a wooden palisade being raised.",
+    "evidence": "Later Indian accounts, Greek descriptions of the Mauryan court, and the Ashokan edicts that follow.",
+    "comparePrompt": "In the eastern Mediterranean, Alexander's generals were dividing his empire among themselves.",
+    "narration": "Around three hundred and twenty one years before the common era, Chandragupta Maurya founded an empire that soon covered most of South Asia.",
+    "plateSubject": "War elephants and soldiers crossing a wide river beside a wooden fort",
+    "alt": "Illustration of elephants and soldiers crossing a river near a fort",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Chandragupta Maurya",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Mauryan empire",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-kautilya-arthashastra",
+    "year": -320,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Kautilya's Book of Statecraft",
+    "hook": "A manual on running a kingdom covers taxes, spies, mines, diplomacy and war.",
+    "story": "The Arthashastra, attributed to Kautilya, is a practical guide to government. It discusses taxation, agriculture, mining, espionage, diplomacy and the qualities of a good ruler, often with hard-headed realism. Scholars debate how much dates to the Mauryan period and how much was added later, but its influence on Indian political thought is undisputed.",
+    "sensoryNote": "Ink, palm leaf and lamp smoke, with a report being read aloud in a quiet room.",
+    "evidence": "Manuscript copies of the Arthashastra, rediscovered in the early twentieth century, and later commentaries.",
+    "comparePrompt": "In China, similar practical manuals on statecraft and war were being written.",
+    "narration": "The Arthashastra, credited to Kautilya, set out how to run a kingdom, from taxes and mines to spies and diplomacy.",
+    "plateSubject": "A palm-leaf manuscript of a statecraft manual open beside an oil lamp",
+    "alt": "Illustration of an open palm-leaf manuscript beside a small lamp",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Arthashastra",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Kautilya",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-korkai-pearls",
+    "year": -300,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Pearl Divers of Korkai",
+    "hook": "Korkai on the Tamil coast sent pearls and fine cotton to ports across the sea.",
+    "story": "Korkai, near the mouth of the Tamiraparani river, was a Pandya port known for pearls and for a thriving trade. Classical Tamil poems describe divers going down for oysters and the cries of the bazaar. Excavations have found brick structures, beads and sherds, showing a busy harbour town in the centuries around the start of the common era.",
+    "sensoryNote": "Salt wind, wet rope, baskets of oysters, and the shout of a pearl buyer over the crowd.",
+    "evidence": "Brick structures, beads, shells and pottery from excavations at Korkai, with references in Tamil poetry.",
+    "comparePrompt": "In the Mediterranean, Alexandria was also trading luxury goods by sea.",
+    "narration": "Korkai on the Tamil coast was famous for pearls, and Tamil poems describe divers bringing oysters up from the sea floor.",
+    "plateSubject": "Sangam-era Paratavar pearl divers wading from the sea with oyster baskets beside outrigger boats, traders sorting shells under palms at Korkai",
+    "alt": "Illustration of a pearl diver with a basket of oysters beside a boat",
+    "references": [
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Korkai",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-pataliputra",
+    "year": -300,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Pataliputra, City on the River",
+    "hook": "The Mauryan capital was a walled city of timber, with a moat and foreign visitors.",
+    "story": "Pataliputra, near the meeting of the Ganga and Son rivers, was the Mauryan capital. Greek accounts describe a long wooden wall with towers and loopholes, surrounded by a moat. Excavations have found wooden palisades preserved in waterlogged soil. The city's position on the river made it a centre for trade, administration and news from across the empire.",
+    "sensoryNote": "River water slapping a timber wall, frogs in the moat, and the noise of a market behind the gate.",
+    "evidence": "Waterlogged wooden palisades and ancient timbers excavated at sites in modern Patna.",
+    "comparePrompt": "In Egypt, Alexandria was a Mediterranean port city of comparable ambition.",
+    "narration": "Around three hundred years before the common era, Pataliputra on the Ganga was the capital of an empire, ringed by a timber wall and a moat.",
+    "plateSubject": "A tall timber palisade wall with towers above a wide river moat",
+    "alt": "Illustration of a wooden city wall and towers beside a moat",
+    "references": [
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Pataliputra",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-kalinga-war",
+    "year": -261,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Ashoka and the Kalinga War",
+    "hook": "A Mauryan king's own edict says the conquest of Kalinga left him sick with remorse.",
+    "story": "Ashoka's thirteenth major rock edict describes his invasion of Kalinga, on the coast of present-day Odisha. It states that many thousands were killed or taken away, and that the king turned from conquest to a policy he called dhamma. The edict is rare: a ruler's own public statement admitting grief for a war he ordered.",
+    "sensoryNote": "A rock face in full sun, the smell of hot stone, and a reader's finger following the carved lines.",
+    "evidence": "Major rock edict thirteen, carved at several sites, with its account of the Kalinga campaign.",
+    "comparePrompt": "In the Mediterranean, Rome and Carthage were fighting the First Punic War.",
+    "narration": "Around two hundred and sixty one years before the common era, Ashoka invaded Kalinga, and then had his remorse carved into rock for everyone to read.",
+    "plateSubject": "A polished rock face carved with lines of ancient Brahmi script",
+    "alt": "Illustration of a rock face covered with lines of ancient script",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Kalinga War",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-ashoka-edicts",
+    "year": -250,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Edicts on Rock and Pillar",
+    "hook": "Ashoka's messages were carved on rocks and pillars across the subcontinent in local scripts.",
+    "story": "Ashoka had instructions on tolerance, animal welfare and fair dealing carved in stone and set beside roads and towns. In the northwest the edicts use Kharosthi, elsewhere Brahmi, and in border areas Greek and Aramaic. One pillar edict asks people to restrain the killing of animals. These inscriptions are among the earliest readable documents in South Asia.",
+    "sensoryNote": "Cold polished sandstone under a hand, birds on the capital, and a dusty road passing close by.",
+    "evidence": "Rock surfaces and free-standing pillars inscribed with Ashoka's edicts, surviving at dozens of sites.",
+    "comparePrompt": "In the Hellenistic kingdoms, royal decrees were also carved in stone for public reading.",
+    "narration": "Ashoka had his instructions carved on rocks and tall pillars across South Asia, in several scripts, so that many people could read them.",
+    "plateSubject": "A tall polished stone pillar with an inscription beside a dusty road",
+    "alt": "Illustration of a tall inscribed stone pillar beside a road",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Edicts of Ashoka",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-barabar-caves",
+    "year": -250,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Caves Cut Into Granite",
+    "hook": "Barabar's caves are the earliest surviving rock-cut rooms in India, polished like glass.",
+    "story": "In granite hills near Gaya, workers cut several caves out of solid rock for a monastic group called the Ajivikas. The interiors were finished so smoothly that the walls still feel polished. Inscriptions of Ashoka and his successor remain at the entrances. These caves began a long Indian tradition of carving whole temples into living rock.",
+    "sensoryNote": "Cool air, a strange echo, and a wall so smooth your hand slides across it without a bump.",
+    "evidence": "Rock-cut chambers in granite with polished interiors and Ashokan inscriptions at their doorways.",
+    "comparePrompt": "In Egypt, temples were being built from cut blocks, not carved into solid stone.",
+    "narration": "Near Gaya, workers cut caves into solid granite and polished the walls until they were smooth as glass.",
+    "plateSubject": "A dark granite cave entrance with a polished interior wall and carved inscription",
+    "alt": "Illustration of a rock-cut cave doorway with a smooth inner wall",
+    "references": [
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Barabar Caves",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-sanchi-stupa",
+    "year": -250,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "The Great Stupa at Sanchi",
+    "hook": "A dome of brick and earth at Sanchi became one of India's longest-lived monuments.",
+    "story": "Ashoka is credited with founding the stupa at Sanchi, which was later enlarged and encased in stone. A stupa holds relics and is walked around clockwise in a circuit. Over centuries, gateways, railings and carvings were added. The site remained in use for well over a thousand years, and it survives largely intact.",
+    "sensoryNote": "Bare feet on warm stone, the murmur of a crowd circling the dome, and bells at a gateway.",
+    "evidence": "The brick core and stone railings of the Great Stupa, with carved gateways added in later centuries.",
+    "comparePrompt": "In the Mediterranean, stone theatres and temples were being built on a comparable scale.",
+    "narration": "At Sanchi in central India, a stupa founded in Ashoka's time was enlarged over centuries and still stands on its hill.",
+    "plateSubject": "A large hemispherical stone stupa with a carved gateway and stone railing",
+    "alt": "Illustration of a domed stupa with a carved gateway and railing",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-ajanta-caves",
+    "year": -200,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "The First Caves at Ajanta",
+    "hook": "Monks carved prayer halls and living quarters into a horseshoe-shaped cliff.",
+    "story": "At Ajanta in the Deccan, workers cut a series of halls and monasteries into a basalt cliff above a river bend. The earliest caves date to around the second century BCE. Later generations added paintings and sculpture. The site was abandoned, forgotten, and rediscovered in the nineteenth century, which helped preserve its paintings.",
+    "sensoryNote": "A dark hall, bats overhead, damp rock, and a chisel echoing off the cliff face.",
+    "evidence": "Rock-cut prayer halls and monasteries at Ajanta, with later wall paintings still visible inside.",
+    "comparePrompt": "In western Asia, rock-cut tombs were being carved, though for the dead rather than monks.",
+    "narration": "Around the second century before the common era, monks cut prayer halls and living quarters into a cliff at Ajanta.",
+    "plateSubject": "A horseshoe cliff face with carved cave entrances above a river bend",
+    "alt": "Illustration of carved cave entrances in a cliff above a river",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-puhar-port",
+    "year": -200,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Puhar, City of the Cholas",
+    "hook": "Tamil poems describe Puhar's harbour, warehouses and streets loud with trade.",
+    "story": "Puhar, also called Kaveripattinam, was a Chola port at the mouth of the Kaveri. The Pattinappalai, a Tamil poem, describes warehouses, goods from distant lands, and streets where different communities lived side by side. Excavations have revealed brick walls, ring wells and wharf remains. The city shows how much of early South India's wealth moved by sea.",
+    "sensoryNote": "River meeting sea, salt and fish, ropes creaking on a moored boat, and a market shouting behind.",
+    "evidence": "Brick structures, ring wells and wharf remains excavated near the Kaveri mouth, plus Tamil poems.",
+    "comparePrompt": "In the Mediterranean, ports such as Delos handled goods from three continents.",
+    "narration": "Puhar, at the mouth of the Kaveri, was a Chola port where Tamil poems describe warehouses and streets full of foreign goods.",
+    "plateSubject": "A busy harbour with moored boats, warehouses and stacked goods beside a river mouth",
+    "alt": "Illustration of boats and warehouses at a busy river harbour",
+    "references": [
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Kaveripattinam",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-sangam-poems",
+    "year": -200,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Sangam Poetry Takes Shape",
+    "hook": "Tamil poems of love and war were composed and collected over several centuries.",
+    "story": "The Sangam anthologies gather short poems in Tamil about love, war, grief, hospitality and the landscape. They were composed by poets from many walks of life, including women, and were later arranged into collections. The poems name real places, ports and kings, which helps historians match them with excavated sites.",
+    "sensoryNote": "A lamp on a veranda, a voice reciting to a small audience, and rain starting on a thatched roof.",
+    "evidence": "The anthologies themselves, preserved through manuscript copying, with their named places and patrons.",
+    "comparePrompt": "In Greece, lyric poets such as Sappho were writing short personal poems in a similar era.",
+    "narration": "Across several centuries, Tamil poets composed short poems of love and war that were gathered into the Sangam anthologies.",
+    "plateSubject": "A poet reciting from memory to listeners on a lamp-lit veranda",
+    "alt": "Illustration of a poet reciting to listeners on a veranda at night",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Sangam literature",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Tamil literature",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-satavahana",
+    "year": -200,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "The Satavahanas Rule the Deccan",
+    "hook": "A Deccan dynasty issued coins showing ships and carved its gifts into cave walls.",
+    "story": "The Satavahanas built a lasting state across the Deccan, with capitals at Pratishthana and later Amaravati. Some of their coins carry ship motifs, suggesting sea trade. Their queens and kings gave generously to Buddhist monasteries, and donation records carved in cave walls show a society where merchants and artisans paid for religious architecture.",
+    "sensoryNote": "A cave wall crowded with carved donor names, lamp smoke, and the smell of wet basalt.",
+    "evidence": "Satavahana coins bearing ship motifs and cave inscriptions recording royal and merchant donations.",
+    "comparePrompt": "In Rome, the republic was expanding and its coins carried ships and victory monuments.",
+    "narration": "The Satavahanas ruled much of the Deccan, minted coins showing ships, and recorded their gifts on cave walls.",
+    "plateSubject": "A Satavahana coin with a ship motif lying beside a carved cave inscription",
+    "alt": "Illustration of an ancient coin with a ship design beside carved letters",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Satavahana dynasty",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-muziris-roman-trade",
+    "year": 50,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Roman Gold Reaches Muziris",
+    "hook": "Roman coins, wine jars and glass have been found at ports on the Kerala coast.",
+    "story": "Each year the monsoon winds carried ships across the Arabian Sea to Muziris and other ports, bringing gold, glass and wine in exchange for pepper and gems. Roman coin hoards turn up across southern India. The trade was large enough that Roman writers complained about the drain of gold towards the east.",
+    "sensoryNote": "Pepper drying on mats, wet rope, and a foreign sailor haggling in a language nobody quite shares.",
+    "evidence": "Roman coins, amphora fragments and glassware from excavated sites near the Kerala coast.",
+    "comparePrompt": "In Rome, the same ships returned with pepper that sold for high prices in the city's markets.",
+    "narration": "Each year the monsoon winds carried Roman ships to ports on the Kerala coast, bringing gold and taking away pepper.",
+    "plateSubject": "A wooden sailing ship anchored off a pepper port with sacks stacked on the shore",
+    "alt": "Illustration of a sailing ship at anchor with sacks of pepper on the shore",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Muziris",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-gandhara-sculpture",
+    "year": 100,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Buddhas Carved in Grey Stone",
+    "hook": "Gandharan sculptors made Buddha images with wavy hair and heavy draped robes.",
+    "story": "In the region around Peshawar and Taxila, sculptors carved Buddhist figures in grey schist, showing the Buddha with a youthful face, wavy hair and deep folds of drapery. The style draws on Mediterranean conventions while the subject is Indian. These images helped shape how the Buddha is pictured across Asia, and workshops exported them along trade routes.",
+    "sensoryNote": "Grey stone dust, the tap of a chisel, and rows of unfinished figures propped against a workshop wall.",
+    "evidence": "Schist sculptures and relief panels from Gandharan monasteries and stupas, now in many museums.",
+    "comparePrompt": "In the Roman empire, sculptors were carving portraits in a similarly naturalistic style.",
+    "narration": "Sculptors in the northwest of South Asia carved the Buddha in grey stone, borrowing Mediterranean styles for an Indian subject.",
+    "plateSubject": "An unfinished grey schist Buddha sculpture propped against a workshop wall",
+    "alt": "Illustration of a partly carved grey stone Buddha figure in a workshop",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Gandhara",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Smithsonian collections",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-karla-chaitya",
+    "year": 120,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "The Great Hall at Karla",
+    "hook": "A single hall at Karla was cut from rock and holds a carved stone stupa.",
+    "story": "The great chaitya hall at Karla, near Pune, is a long vaulted room cut into rock, with columns and a stupa at the far end. A wooden screen once stood at the entrance. Traders and officials paid for parts of it, and inscriptions record their gifts. The hall shows how merchants funded religious building in the Deccan.",
+    "sensoryNote": "Cold still air, footsteps echoing down the aisle, and light falling on a stone stupa.",
+    "evidence": "The rock-cut hall, its columns, and donor inscriptions at the entrance, near modern Pune.",
+    "comparePrompt": "In the Roman empire, great domed and vaulted buildings were being completed in the same century.",
+    "narration": "Near Pune, a great vaulted hall was cut into solid rock at Karla, with columns and a stone stupa at its far end.",
+    "plateSubject": "The interior of a long rock-cut hall with columns and a stone stupa",
+    "alt": "Illustration of a vaulted rock-cut hall with pillars and a stupa",
+    "references": [
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Karla Caves",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-kanishka",
+    "year": 127,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Kanishka Rules the Kushans",
+    "hook": "A Kushan king ruled from Central Asia to the Ganga and began a new dating era.",
+    "story": "Kanishka's empire stretched from Bactria through Gandhara into the Ganga plain. His inscriptions begin a new reckoning of years, and his coins show a remarkable range of deities from several traditions. Later tradition credits him with convening a major Buddhist council, and his rule linked Central Asian trade routes with Indian learning.",
+    "sensoryNote": "Gold coins warm in the hand, and a caravan of horses and camels halted at a frontier town.",
+    "evidence": "Kushan gold coins with many deities, and inscriptions dated in the era that begins with his reign.",
+    "comparePrompt": "In Rome, Trajan and Hadrian were ruling an empire reaching from Britain to Mesopotamia.",
+    "narration": "Around the second century of the common era, Kanishka ruled a Kushan empire that joined Central Asia with the Ganga plain.",
+    "plateSubject": "Kushan gold coins spread out beside a carved stone inscription",
+    "alt": "Illustration of gold coins beside a carved stone inscription",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Kanishka",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Kushan dynasty",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-pallava-kanchipuram",
+    "year": 300,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "The Pallavas Rise at Kanchi",
+    "hook": "A dynasty in the Tamil country began a long run of temple building at Kanchipuram.",
+    "story": "The Pallavas established themselves around Kanchipuram in the centuries after the Satavahanas declined. They patronised Sanskrit learning, granted land to Brahmins and to Buddhist and Jain institutions, and began commissioning temples. Later Pallava kings would cut whole shrines from boulders, but the dynasty's early centuries laid the foundation for that work.",
+    "sensoryNote": "Temple drums at dawn, dust from a building site, and the smell of cut stone and coconut oil lamps.",
+    "evidence": "Early Pallava inscriptions and land grants, plus the brick and stone temples of their later centuries.",
+    "comparePrompt": "In the Mediterranean, Diocletian and Constantine were reshaping the Roman empire.",
+    "narration": "By around three hundred of the common era, the Pallavas were ruling from Kanchipuram and beginning a long tradition of temple building.",
+    "plateSubject": "An early brick temple with a small tower beside a palm grove",
+    "alt": "Illustration of a small early temple with a tower among palms",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Pallava dynasty",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-gupta-era",
+    "year": 320,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "The Gupta Era Begins",
+    "hook": "A new dynasty dated its coins and inscriptions from 320 CE, and the era still exists.",
+    "story": "Chandragupta the First took the title of great king and began issuing gold coins in quantity. His successors ruled much of northern India for two centuries, and the period is remembered for Sanskrit literature, mathematics, astronomy and temple building. Historians once called it a golden age; today they also note its uneven reach across regions and communities.",
+    "sensoryNote": "Gold coins stacked on a cloth, ink and palm leaf, and the quiet of a hall where poems are read aloud.",
+    "evidence": "Gupta gold coins, copper plate land grants and stone inscriptions dated in the Gupta era.",
+    "comparePrompt": "In Europe, the Roman empire was consolidating under Constantine's new capital.",
+    "narration": "In three hundred and twenty of the common era, a new dynasty began counting years from its own rise, and that era is still in use.",
+    "plateSubject": "A stack of gold coins with a king's profile beside a copper land grant plate",
+    "alt": "Illustration of gold coins and an inscribed copper plate",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Gupta Empire",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Gupta dynasty",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-iron-pillar",
+    "year": 400,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "The Iron Pillar That Never Rusts",
+    "hook": "An iron pillar in Delhi has stood in the open for sixteen centuries with little rust.",
+    "story": "The iron pillar now standing near Delhi, probably moved there in later times, carries an inscription honouring a ruler of the Gupta period. It is made of wrought iron of unusual purity, and a thin protective layer of phosphate has kept it from corroding in the open air. It is a striking example of early Indian metalworking skill.",
+    "sensoryNote": "Cool metal on a hot afternoon, a faint rough surface, and birds settling on the capital above.",
+    "evidence": "A free-standing iron pillar with a Sanskrit inscription, its surface still largely free of rust.",
+    "comparePrompt": "In Europe, smiths were working iron in small forges without metal this pure.",
+    "narration": "An iron pillar in Delhi, made in the Gupta period, has stood in the open air for about sixteen centuries with very little rust.",
+    "plateSubject": "A tall iron pillar with a decorative capital standing in an open courtyard",
+    "alt": "Illustration of a tall iron pillar with a carved capital",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Iron pillar of Delhi",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-nalanda",
+    "year": 450,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Nalanda Becomes a Great Monastery",
+    "hook": "Nalanda grew into a monastic university with thousands of students and a library.",
+    "story": "Nalanda in Bihar developed under Gupta patronage into a large monastic centre of learning, with halls, dormitories and a famous library. Students came from across Asia to study Buddhist philosophy, logic, medicine and grammar. Teaching was rigorous and admission selective, according to later accounts. The brick ruins still show the scale of the institution.",
+    "sensoryNote": "Rows of brick cells, a bell, and the scratch of reed pens on palm leaf in a shaded courtyard.",
+    "evidence": "Extensive brick monastery and temple ruins at Nalanda, with seals and inscriptions naming the institution.",
+    "comparePrompt": "In the Mediterranean, the library of Alexandria had long since declined.",
+    "narration": "By around four hundred and fifty of the common era, Nalanda had become a large monastic centre where students from across Asia came to study.",
+    "plateSubject": "Long rows of brick monastic cells around a courtyard with a small shrine",
+    "alt": "Illustration of brick monastery cells around a courtyard",
+    "references": [
+      {
+        "label": "UNESCO World Heritage listings",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-aryabhata",
+    "year": 499,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Aryabhata Writes on the Stars",
+    "hook": "In 499 CE a mathematician explained eclipses and gave a value for the year.",
+    "story": "Aryabhata's short book, the Aryabhatiya, set out rules for astronomy and mathematics in verse. He argued that the earth spins on its axis, explained eclipses as shadows rather than demons, and gave a year length close to the modern figure. He also used a place-value system and worked with sines. His work travelled west and influenced later astronomy.",
+    "sensoryNote": "A lamp-lit palm leaf, a reed pen, and the smell of oil smoke in a small room at night.",
+    "evidence": "Copies of the Aryabhatiya, transmitted through manuscripts, and later commentaries explaining it.",
+    "comparePrompt": "In Europe, Roman rule in the west had ended and learning was centred in monasteries.",
+    "narration": "In four hundred and ninety nine of the common era, Aryabhata wrote a short book explaining that the earth spins and that eclipses are shadows.",
+    "plateSubject": "A palm-leaf manuscript of a mathematical text with numbers and diagrams",
+    "alt": "Illustration of a palm-leaf manuscript showing numbers and geometric diagrams",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Aryabhata",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Indian mathematics",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-chalukya-aihole",
+    "year": 500,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "The Chalukyas Take Badami",
+    "hook": "A Deccan family rose to power and soon began building temples at Aihole.",
+    "story": "Around the turn of the sixth century, a family later known as the Chalukyas of Badami was gaining power in the Malaprabha valley. Within a few decades they ruled a substantial kingdom and began building temples at Aihole and Badami, experimenting with stone roofs and carved pillars. Those experiments led to some of the earliest large stone temples in South India.",
+    "sensoryNote": "Red sandstone dust, chisels on a temple platform, and heat shimmering over the valley.",
+    "evidence": "Early Chalukyan temples and inscriptions at Aihole and Badami, with dated foundation records.",
+    "comparePrompt": "In Italy, the Ostrogothic kingdom was giving way to Byzantine rule.",
+    "narration": "Around the year five hundred, a family in the Malaprabha valley was rising to power and would soon build some of South India's earliest stone temples.",
+    "plateSubject": "A small stone temple with carved pillars on a rocky platform",
+    "alt": "Illustration of a small stone temple with carved pillars on rocky ground",
+    "references": [
+      {
+        "label": "Wikipedia contributors — Chalukya dynasty",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "ASI excavation reports",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  },
+  {
+    "id": "ind-place-value-notation",
+    "year": 500,
+    "timeHorizon": "past",
+    "region": "india",
+    "title": "Numbers by Position",
+    "hook": "Indian mathematicians wrote numbers so that a digit's value depended on its place.",
+    "story": "Indian mathematical texts from this period work with a place-value system, where the position of a digit changes its value. The idea made long calculations far easier and eventually gave the world the decimal notation used today. The earliest surviving use of a separate zero sign comes later, in inscriptions, but the system was in use well before that.",
+    "sensoryNote": "A dust board wiped clean, fingers counting on a grid, and the soft rub of a cloth across numbers.",
+    "evidence": "Mathematical texts using positional notation, and later copper-plate and stone inscriptions with numerals.",
+    "comparePrompt": "In Europe, Roman numerals were still in use and made multiplication awkward.",
+    "narration": "By around five hundred of the common era, Indian mathematicians were using a place value system that became the numbers we use today.",
+    "plateSubject": "A dust-covered counting board with numerals in a row and one column left empty",
+    "alt": "Illustration of a counting board with numbers written in a row and an empty place",
+    "references": [
+      {
+        "label": "Encyclopaedia Britannica — Indian mathematics",
+        "note": "Background reference, rewritten in original prose"
+      },
+      {
+        "label": "Wikipedia contributors — Hindu-Arabic numerals",
+        "note": "Background reference, rewritten in original prose"
+      }
+    ]
+  }
+]
